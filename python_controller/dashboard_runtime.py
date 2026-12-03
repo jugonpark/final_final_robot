@@ -124,6 +124,10 @@ class VisionStream:
                 self.results.put(dict(frame=PerceptionFrame(timestamp,image.shape[1],image.shape[0],people,gesture),
                                       image=image,hands=hands,vision=recognizer.diagnostics,
                                       completed_at=completed,latency_ms=(completed-timestamp)*1000,
+                                      timestamps=dict(captured_at=timestamp,inference_started_at=started,
+                                          yolo_completed_at=None if hand_only or self.tracking_error else hand_started,
+                                          mediapipe_started_at=hand_started,mediapipe_completed_at=completed,
+                                          published_at=time.monotonic()),
                                       hand_only=hand_only,metrics=dict(capture_ms=capture_ms,queue_ms=max(0,(started-timestamp)*1000-capture_ms),
                                           capture_fps=(current-last_capture[0])/(timestamp-last_capture[1])
                                           if last_capture and timestamp>last_capture[1] else None,
@@ -1071,6 +1075,7 @@ class DashboardEngine:
             vision_metrics=r.get('metrics', {}) if r else {}, hand_control=hand_status,
             frame_age_s=max(0,now-f.timestamp) if r else None,perception_fresh=fresh,
             frame_at=f.timestamp if r else None,vision_completed_at=r['completed_at'] if r else None,
+            vision_consumed_at=now,
             program_mode=self.mode,evidence_source=self.source,notice=pipeline_error or self.notice,pipeline_health=pipeline_health,
             control_source=self.client_owner or ('LLM_COMMAND' if self.language.executing else 'VISION_SIMULATION'),
             active_control_mode=self.active_control_mode,controller_owner=self.active_control_mode,

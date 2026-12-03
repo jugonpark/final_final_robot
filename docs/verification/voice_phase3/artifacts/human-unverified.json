@@ -1,0 +1,260 @@
+{
+  "scope": "Offline literal feature assessment; no transcript repair or execution. Unit spelling aliases only.",
+  "limits": "Korean word numbers and paraphrases need human review. Missing feature labels are unscored. WER uses whitespace tokens.",
+  "rows": [
+    {
+      "case_id": "ko-01.wav",
+      "model": "base",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-02.wav",
+      "model": "base",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-03.wav",
+      "model": "base",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-04.wav",
+      "model": "base",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-05.wav",
+      "model": "base",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-06.wav",
+      "model": "base",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-07.wav",
+      "model": "base",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-08.wav",
+      "model": "base",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-09.wav",
+      "model": "base",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-10.wav",
+      "model": "base",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-11.wav",
+      "model": "base",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-12.wav",
+      "model": "base",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-13.wav",
+      "model": "base",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-14.wav",
+      "model": "base",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-01.wav",
+      "model": "small",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-02.wav",
+      "model": "small",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-03.wav",
+      "model": "small",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-04.wav",
+      "model": "small",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-05.wav",
+      "model": "small",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-06.wav",
+      "model": "small",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-07.wav",
+      "model": "small",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-08.wav",
+      "model": "small",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-09.wav",
+      "model": "small",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-10.wav",
+      "model": "small",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-11.wav",
+      "model": "small",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-12.wav",
+      "model": "small",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-13.wav",
+      "model": "small",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    },
+    {
+      "case_id": "ko-14.wav",
+      "model": "small",
+      "status": "UNVERIFIED",
+      "reason": "recording missing"
+    }
+  ],
+  "summary": {
+    "base": {
+      "n": 0,
+      "unverified": 14,
+      "http_or_stt_failures": 0,
+      "latency_seconds": {
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "sentence_error": {
+        "scored": 0,
+        "true": 0,
+        "rate": null
+      },
+      "directions_correct": {
+        "scored": 0,
+        "true": 0,
+        "rate": null
+      },
+      "distance_numbers_correct": {
+        "scored": 0,
+        "true": 0,
+        "rate": null
+      },
+      "units_correct": {
+        "scored": 0,
+        "true": 0,
+        "rate": null
+      },
+      "complex_order_correct": {
+        "scored": 0,
+        "true": 0,
+        "rate": null
+      },
+      "negation_preserved": {
+        "scored": 0,
+        "true": 0,
+        "rate": null
+      },
+      "cer_unit_equivalent": null,
+      "whitespace_wer": null
+    },
+    "small": {
+      "n": 0,
+      "unverified": 14,
+      "http_or_stt_failures": 0,
+      "latency_seconds": {
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "sentence_error": {
+        "scored": 0,
+        "true": 0,
+        "rate": null
+      },
+      "directions_correct": {
+        "scored": 0,
+        "true": 0,
+        "rate": null
+      },
+      "distance_numbers_correct": {
+        "scored": 0,
+        "true": 0,
+        "rate": null
+      },
+      "units_correct": {
+        "scored": 0,
+        "true": 0,
+        "rate": null
+      },
+      "complex_order_correct": {
+        "scored": 0,
+        "true": 0,
+        "rate": null
+      },
+      "negation_preserved": {
+        "scored": 0,
+        "true": 0,
+        "rate": null
+      },
+      "cer_unit_equivalent": null,
+      "whitespace_wer": null
+    }
+  }
+}

@@ -1,0 +1,382 @@
+[
+  {
+    "case": "idle_death_status",
+    "worker": {
+      "pid": 319460,
+      "alive": false,
+      "state": "dead"
+    }
+  },
+  {
+    "case": "idle_death_first_retry",
+    "http": 200,
+    "seconds": 11.035791500005871,
+    "result": {
+      "status": "ready",
+      "text": "앞으로 10cm 가고 뒤로 5cm 가"
+    }
+  },
+  {
+    "case": "one_slot_busy",
+    "http": 429,
+    "seconds": 0.007195799960754812,
+    "result": {
+      "status": "error",
+      "code": "BUSY",
+      "error": "다른 음성을 인식 중입니다. 잠시 후 다시 시도해 주세요."
+    }
+  },
+  {
+    "case": "active_death_request",
+    "http": 503,
+    "seconds": 0.1429441999644041,
+    "result": {
+      "status": "error",
+      "code": "MODEL_ERROR",
+      "error": "음성을 인식하지 못했습니다. 모델 준비 상태를 확인해 주세요."
+    }
+  },
+  {
+    "case": "services_after_active_death",
+    "state": {
+      "http": 200,
+      "seconds": 0.0038078000070527196,
+      "result": {
+        "source": "LIVE_CAMERA",
+        "owner": "DIRECT_CONTROL",
+        "pending_mode": null,
+        "auto_recovery": {
+          "state": "READY_NEW_INPUT",
+          "remaining_s": null
+        },
+        "shared_control": false,
+        "control_available": true,
+        "runtime_kind": "browser_control",
+        "operator_ready": true,
+        "session_open": true,
+        "movement_reason": null,
+        "movement_ready": true,
+        "radar_can_rearm": false,
+        "state": "DIRECT_CONTROL",
+        "stop_code": "EMERGENCY_STOP",
+        "stop_reason": "긴급 정지 (EMERGENCY_STOP)",
+        "connected": true,
+        "ready": true,
+        "stop_verified": true,
+        "estop_latched": false,
+        "radar": {
+          "state": "CLEAR",
+          "blocked": false,
+          "reason": "RADAR_CLEAR",
+          "fresh": true,
+          "warning": null,
+          "clear_for_s": 6.545311399968341,
+          "generation": 9,
+          "boot_id": 201,
+          "seq": 2101,
+          "age_s": 0.06159669999033213,
+          "min_distance_m": 3,
+          "danger_points": 0,
+          "detail": "RADAR_CLEAR"
+        },
+        "following": false,
+        "armed": false,
+        "target": null,
+        "people": null,
+        "fps": null,
+        "processing_ms": null,
+        "camera_status": "CAMERA_OFF",
+        "vision_status": "카메라 꺼짐 (CAMERA_OFF)",
+        "perception_fresh": false,
+        "vision": {},
+        "gesture": {},
+        "safe": {
+          "vx_cm_s": 0.0,
+          "vy_cm_s": 0.0,
+          "w_rad_s": 0.0
+        },
+        "motors": {
+          "target_cm_s": [
+            0,
+            0,
+            0
+          ],
+          "measured_cm_s": [
+            0,
+            0,
+            0
+          ],
+          "target_rpm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "measured_rpm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "pwm": [
+            0,
+            0,
+            0
+          ],
+          "encoder_count": [
+            0,
+            0,
+            0
+          ]
+        },
+        "validation": "OK",
+        "recovery": "NONE",
+        "hardware_profile_status": "MATCH",
+        "fault": "NONE",
+        "notice": "CLEAR 1초 및 장치 STOP 확인 · 자동 차단 해제 · 새 입력 필요",
+        "tests": [
+          {
+            "test": "Camera",
+            "result": "NOT TESTED",
+            "notes": "",
+            "recorded_at": null,
+            "mode": null,
+            "evidence_source": null
+          },
+          {
+            "test": "Target tracking",
+            "result": "NOT TESTED",
+            "notes": "",
+            "recorded_at": null,
+            "mode": null,
+            "evidence_source": null
+          },
+          {
+            "test": "Four gestures",
+            "result": "NOT TESTED",
+            "notes": "",
+            "recorded_at": null,
+            "mode": null,
+            "evidence_source": null
+          },
+          {
+            "test": "Follow command directions",
+            "result": "NOT TESTED",
+            "notes": "",
+            "recorded_at": null,
+            "mode": null,
+            "evidence_source": null
+          },
+          {
+            "test": "ESP32 communication",
+            "result": "NOT TESTED",
+            "notes": "",
+            "recorded_at": null,
+            "mode": null,
+            "evidence_source": null
+          },
+          {
+            "test": "Lifted-wheel motors",
+            "result": "NOT TESTED",
+            "notes": "",
+            "recorded_at": null,
+            "mode": null,
+            "evidence_source": null
+          },
+          {
+            "test": "Controlled floor drive",
+            "result": "NOT TESTED",
+            "notes": "",
+            "recorded_at": null,
+            "mode": null,
+            "evidence_source": null
+          }
+        ],
+        "plan": null,
+        "history_degraded": false,
+        "agent": {
+          "messages": [
+            {
+              "role": "assistant",
+              "content": "긴급 정지를 요청했습니다. 장치 STOP 응답은 별도로 확인합니다."
+            },
+            {
+              "role": "user",
+              "content": "현재 로봇 상태 알려줘"
+            },
+            {
+              "role": "assistant",
+              "content": "제어 모드 수동 제어 · ESP32 미연결 · STOP 미확인\n레이더 CLEAR · 이동 차단 · 레이더 첫 응답 대기 (RADAR_NO_DATA)\n카메라 실카메라 · 인식 미확인\n실행 상태 CANCELLED · 정지/보류 긴급 정지 (EMERGENCY_STOP)",
+              "answer_mode": "runtime",
+              "verification_status": "runtime_snapshot",
+              "speech_text": "제어 모드 수동 제어 · ESP32 미연결 · STOP 미확인\n레이더 CLEAR · 이동 차단 · 레이더 첫 응답 대기 (RADAR_NO_DATA)\n카메라 실카메라 · 인식 미확인\n실행 상태 CANCELLED · 정지/보류 긴급 정지 (EMERGENCY_STOP)"
+            },
+            {
+              "role": "assistant",
+              "content": "긴급 정지를 요청했습니다. 장치 STOP 응답은 별도로 확인합니다."
+            },
+            {
+              "role": "user",
+              "content": "현재 로봇 상태 알려줘"
+            },
+            {
+              "role": "assistant",
+              "content": "제어 모드 수동 제어 · ESP32 미연결 · STOP 미확인\n레이더 EVADE · 이동 차단 · 레이더 위험 감지 (RADAR_EVADE)\n카메라 실카메라 · 인식 미확인\n실행 상태 CANCELLED · 정지/보류 긴급 정지 (EMERGENCY_STOP)",
+              "answer_mode": "runtime",
+              "verification_status": "runtime_snapshot",
+              "speech_text": "제어 모드 수동 제어 · ESP32 미연결 · STOP 미확인\n레이더 EVADE · 이동 차단 · 레이더 위험 감지 (RADAR_EVADE)\n카메라 실카메라 · 인식 미확인\n실행 상태 CANCELLED · 정지/보류 긴급 정지 (EMERGENCY_STOP)"
+            },
+            {
+              "role": "assistant",
+              "content": "긴급 정지를 요청했습니다. 장치 STOP 응답은 별도로 확인합니다."
+            },
+            {
+              "role": "user",
+              "content": "현재 로봇 상태 알려줘"
+            },
+            {
+              "role": "assistant",
+              "content": "제어 모드 수동 제어 · ESP32 미연결 · STOP 미확인\n레이더 EVADE · 이동 차단 · 레이더 위험 감지 (RADAR_EVADE)\n카메라 꺼짐\n실행 상태 CANCELLED · 정지/보류 긴급 정지 (EMERGENCY_STOP)",
+              "answer_mode": "runtime",
+              "verification_status": "runtime_snapshot",
+              "speech_text": "제어 모드 수동 제어 · ESP32 미연결 · STOP 미확인\n레이더 EVADE · 이동 차단 · 레이더 위험 감지 (RADAR_EVADE)\n카메라 꺼짐\n실행 상태 CANCELLED · 정지/보류 긴급 정지 (EMERGENCY_STOP)"
+            },
+            {
+              "role": "assistant",
+              "content": "긴급 정지를 요청했습니다. 장치 STOP 응답은 별도로 확인합니다."
+            },
+            {
+              "role": "user",
+              "content": "현재 로봇 상태 알려줘"
+            },
+            {
+              "role": "assistant",
+              "content": "제어 모드 수동 제어 · ESP32 연결 · STOP 확인\n레이더 CLEAR · 이동 차단 · 레이더 위험 감지 (RADAR_EVADE)\n카메라 꺼짐\n실행 상태 CANCELLED · 정지/보류 긴급 정지 (EMERGENCY_STOP)",
+              "answer_mode": "runtime",
+              "verification_status": "runtime_snapshot",
+              "speech_text": "제어 모드 수동 제어 · ESP32 연결 · STOP 확인\n레이더 CLEAR · 이동 차단 · 레이더 위험 감지 (RADAR_EVADE)\n카메라 꺼짐\n실행 상태 CANCELLED · 정지/보류 긴급 정지 (EMERGENCY_STOP)"
+            },
+            {
+              "role": "assistant",
+              "content": "긴급 정지를 요청했습니다. 장치 STOP 응답은 별도로 확인합니다."
+            },
+            {
+              "role": "user",
+              "content": "현재 로봇 상태 알려줘"
+            },
+            {
+              "role": "assistant",
+              "content": "제어 모드 수동 제어 · ESP32 미연결 · STOP 미확인\n레이더 EVADE · 이동 차단 · 레이더 위험 감지 (RADAR_EVADE)\n카메라 꺼짐\n실행 상태 CANCELLED · 정지/보류 긴급 정지 (EMERGENCY_STOP)",
+              "answer_mode": "runtime",
+              "verification_status": "runtime_snapshot",
+              "speech_text": "제어 모드 수동 제어 · ESP32 미연결 · STOP 미확인\n레이더 EVADE · 이동 차단 · 레이더 위험 감지 (RADAR_EVADE)\n카메라 꺼짐\n실행 상태 CANCELLED · 정지/보류 긴급 정지 (EMERGENCY_STOP)"
+            },
+            {
+              "role": "assistant",
+              "content": "긴급 정지를 요청했습니다. 장치 STOP 응답은 별도로 확인합니다."
+            },
+            {
+              "role": "user",
+              "content": "현재 로봇 상태 알려줘"
+            },
+            {
+              "role": "assistant",
+              "content": "제어 모드 수동 제어 · ESP32 연결 · STOP 확인\n레이더 CLEAR · 차단 해제 · RADAR_CLEAR\n카메라 꺼짐\n실행 상태 CANCELLED · 정지/보류 긴급 정지 (EMERGENCY_STOP)",
+              "answer_mode": "runtime",
+              "verification_status": "runtime_snapshot",
+              "speech_text": "제어 모드 수동 제어 · ESP32 연결 · STOP 확인\n레이더 CLEAR · 차단 해제 · RADAR_CLEAR\n카메라 꺼짐\n실행 상태 CANCELLED · 정지/보류 긴급 정지 (EMERGENCY_STOP)"
+            }
+          ],
+          "partial_reply": "",
+          "chat_stream_id": null,
+          "busy": false,
+          "can_approve": false,
+          "card": null,
+          "page": null,
+          "navigation_id": 0,
+          "status": "제어 모드 수동 제어 · ESP32 연결 · STOP 확인\n레이더 CLEAR · 차단 해제 · RADAR_CLEAR\n카메라 꺼짐\n실행 상태 CANCELLED · 정지/보류 긴급 정지 (EMERGENCY_STOP)",
+          "execution": "CANCELLED",
+          "execution_detail": null,
+          "stop_result": null,
+          "history_degraded": false,
+          "progress": null,
+          "vision_facts": {
+            "source": "LIVE_CAMERA",
+            "fresh": false,
+            "people": null,
+            "hands": [],
+            "mapping": {},
+            "mode": "DIRECT_CONTROL",
+            "camera_status": "CAMERA_OFF"
+          },
+          "waiting_mode_plan": false,
+          "estop_latched": false,
+          "mode": "DIRECT_CONTROL",
+          "pending_mode": null
+        },
+        "settings": {
+          "esp32": "",
+          "radar": "",
+          "hardware_profile": "BREADBOARD",
+          "hand": {
+            "Open_Palm": "FORWARD",
+            "Thumb_Up": "LEFT",
+            "Thumb_Down": "RIGHT",
+            "Closed_Fist": "STOP",
+            "Victory": "BACKWARD"
+          },
+          "follow": {
+            "Open_Palm": "RESUME",
+            "Closed_Fist": "PAUSE",
+            "Thumb_Up": "CLOSER",
+            "Thumb_Down": "FARTHER"
+          },
+          "timeout_ms": 350,
+          "hold_s": 0.6,
+          "camera_index": 0,
+          "image_size": 480
+        }
+      }
+    },
+    "agent": {
+      "http": 200,
+      "seconds": 0.002175800036638975,
+      "result": {
+        "message": "메시지를 받았습니다."
+      }
+    },
+    "estop": {
+      "http": 200,
+      "seconds": 0.0014576999237760901,
+      "result": {
+        "message": "비상 정지를 요청했습니다."
+      }
+    }
+  },
+  {
+    "case": "active_death_retry",
+    "http": 200,
+    "seconds": 6.7844734999816865,
+    "result": {
+      "status": "ready",
+      "text": "앞으로 10cm 가고 뒤로 5cm 가"
+    }
+  },
+  {
+    "case": "injected_short_deadline",
+    "http": 504,
+    "seconds": 1.0769049999071285,
+    "result": {
+      "status": "error",
+      "code": "TIMEOUT",
+      "error": "음성 처리 시간이 초과되었습니다. 짧게 녹음하거나 Base 모델을 사용해 주세요."
+    }
+  },
+  {
+    "case": "timeout_retry",
+    "http": 200,
+    "seconds": 7.143545099999756,
+    "result": {
+      "status": "ready",
+      "text": "앞으로 10cm 가고 뒤로 5cm 가"
+    }
+  }
+]

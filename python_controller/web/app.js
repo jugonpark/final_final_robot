@@ -169,6 +169,7 @@ async function command(action, extra = {}) {
 }
 
 async function stop() {
+  window.DIGVoice?.cancel('긴급 정지 · 음성 입력과 재생을 취소했습니다.');
   if (stopPending) return;
   stopPending = true;
   try {
@@ -213,7 +214,7 @@ function renderPlan() {
   const waiting = Boolean(agent?.waiting_mode_plan);
   byId('plan-waiting').hidden = !waiting;
   byId('plan-empty').hidden = Boolean(plan) || waiting;
-  byId('plan-form').querySelector('button').disabled = planBusy || chatClearing || !online || !prompt.value.trim();
+  byId('plan-submit').disabled = planBusy || chatClearing || !online || !prompt.value.trim();
   byId('clear-chat').disabled = !online || planBusy || chatClearing || !(agent && (agent.messages.length || agent.busy || agent.card));
   byId('discard').disabled = !online || planBusy || (agent ? agent.busy || !agent.card : !state?.plan);
   byId('add-block').hidden = !agent;
@@ -804,6 +805,7 @@ function connectChatFeed(id) {
 }
 
 function renderAgent(agent) {
+  window.DIGVoice?.observeAgent(agent, Boolean(state?.estop_latched));
   const history = byId('agent-history');
   history.hidden = !agent;
   byId('clear-chat').hidden = !agent;
@@ -1245,6 +1247,7 @@ byId('clear-chat').addEventListener('click', () => {
 });
 clearDialog.addEventListener('close', async () => {
   if (clearDialog.returnValue !== 'clear') return;
+  window.DIGVoice?.cancel('대화를 삭제하며 음성 입력과 재생을 취소했습니다.');
   chatClearing = true;
   render();
   try {
@@ -1276,6 +1279,7 @@ for (const button of document.querySelectorAll('[data-command]')) {
   });
 }
 for (const button of document.querySelectorAll('[data-example]')) button.addEventListener('click', () => {
+  window.DIGVoice?.cancel('예시 문장을 선택했습니다.');
   prompt.value = button.dataset.example;
   prompt.focus();
   renderPlan();
@@ -1310,6 +1314,7 @@ byId('draft-dialog').addEventListener('close', () => {
 byId('plan-form').addEventListener('submit', async (event) => {
   event.preventDefault();
   if (planBusy || chatClearing || !online || !prompt.value.trim()) return;
+  window.DIGVoice?.cancel('메시지를 전송했습니다.');
   planBusy = true;
   renderPlan();
   try {

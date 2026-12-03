@@ -1,0 +1,262 @@
+I0000 00:00:1796230051.255337  324492 hand_gesture_recognizer_graph.cc:257] Custom gesture classifier is not defined.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1796230051.269287  300580 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796230051.277576  300580 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796230051.278497  321828 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796230051.278589  321828 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796230055.672990  325720 landmark_projection_calculator.cc:81] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+BROWSER 1 True 0.794
+BROWSER 2 True 0.252
+BROWSER 3 True 0.221
+BROWSER 4 True 0.232
+BROWSER 5 True 0.226
+BROWSER 6 True 0.238
+BROWSER 7 True 0.212
+BROWSER 8 True 0.229
+BROWSER 9 True 0.236
+BROWSER 10 True 0.26
+BROWSER 11 True 0.225
+BROWSER 12 True 0.197
+BROWSER 13 True 0.198
+BROWSER 14 True 0.22
+BROWSER 15 True 0.225
+BROWSER 16 True 0.207
+BROWSER 17 True 0.216
+BROWSER 18 True 0.204
+BROWSER 19 True 0.206
+BROWSER 20 True 0.21
+BROWSER 21 True 0.226
+BROWSER 22 True 0.218
+BROWSER 23 True 0.225
+BROWSER 24 True 0.215
+BROWSER 25 True 0.226
+BROWSER 26 True 0.214
+BROWSER 27 True 0.213
+BROWSER 28 True 0.22
+BROWSER 29 True 0.208
+BROWSER 30 True 0.195
+BROWSER 31 True 0.207
+BROWSER 32 True 0.224
+BROWSER 33 True 0.214
+BROWSER 34 True 0.262
+BROWSER 35 True 0.216
+BROWSER 36 True 0.193
+BROWSER 37 True 0.237
+BROWSER 38 True 0.214
+BROWSER 39 True 0.206
+BROWSER 40 True 0.21
+BROWSER 41 True 0.214
+BROWSER 42 True 0.233
+BROWSER 43 True 0.219
+BROWSER 44 True 0.213
+BROWSER 45 True 0.236
+BROWSER 46 True 0.215
+BROWSER 47 True 0.214
+BROWSER 48 True 0.205
+BROWSER 49 True 0.23
+BROWSER 50 True 0.215
+BROWSER 51 True 0.202
+BROWSER 52 True 0.223
+BROWSER 53 True 0.21
+BROWSER 54 True 0.222
+BROWSER 55 True 0.223
+BROWSER 56 True 0.218
+BROWSER 57 True 0.231
+BROWSER 58 True 0.217
+BROWSER 59 True 0.244
+BROWSER 60 True 0.231
+BROWSER 61 True 0.212
+BROWSER 62 True 0.207
+BROWSER 63 True 0.209
+BROWSER 64 True 0.234
+BROWSER 65 True 0.229
+BROWSER 66 True 0.324
+BROWSER 67 True 0.231
+BROWSER 68 True 0.21
+BROWSER 69 True 0.231
+BROWSER 70 True 0.224
+BROWSER 71 True 0.223
+BROWSER 72 True 0.243
+BROWSER 73 True 0.226
+BROWSER 74 True 0.248
+BROWSER 75 True 0.266
+BROWSER 76 True 0.23
+BROWSER 77 True 0.227
+BROWSER 78 True 0.22
+BROWSER 79 True 0.238
+BROWSER 80 True 0.217
+BROWSER 81 True 0.264
+BROWSER 82 True 0.269
+BROWSER 83 True 0.231
+BROWSER 84 True 0.223
+BROWSER 85 True 0.233
+BROWSER 86 True 0.257
+BROWSER 87 True 0.222
+BROWSER 88 True 0.245
+BROWSER 89 True 0.221
+BROWSER 90 True 0.243
+BROWSER 91 True 0.218
+BROWSER 92 True 0.243
+BROWSER 93 True 0.235
+BROWSER 94 True 0.242
+STT 10
+BROWSER 95 True 0.227
+BROWSER 96 True 0.234
+BROWSER 97 True 0.216
+BROWSER 98 True 0.199
+BROWSER 99 True 0.244
+BROWSER 100 True 0.229
+SOAK 43 follow STT 10 ERRORS 0
+STT 20
+SOAK 73 follow STT 23 ERRORS 0
+STT 30
+SOAK 103 follow STT 35 ERRORS 0
+STT 40
+E0000 00:00:1796230171.712474  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:03:31.696604508+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 133 follow STT 47 ERRORS 0
+STT 50
+SOAK 164 follow STT 58 ERRORS 0
+STT 60
+E0000 00:00:1796230231.736475  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:03:31.696604508+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+STT 70
+SOAK 194 follow STT 70 ERRORS 0
+STT 80
+SOAK 224 follow STT 82 ERRORS 0
+E0000 00:00:1796230291.748745  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:03:31.696604508+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+STT 90
+SOAK 254 follow STT 93 ERRORS 0
+STT 100
+E0000 00:00:1796230351.756052  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:03:31.696604508+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 305 follow STT 100 ERRORS 0
+SOAK 335 follow STT 100 ERRORS 0
+E0000 00:00:1796230411.767563  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:03:31.696604508+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 368 follow STT 100 ERRORS 0
+SOAK 398 follow STT 100 ERRORS 0
+E0000 00:00:1796230471.772122  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:03:31.696604508+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 431 follow STT 100 ERRORS 0
+SOAK 461 follow STT 100 ERRORS 0
+E0000 00:00:1796230531.778467  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:03:31.696604508+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 491 follow STT 100 ERRORS 0
+SOAK 521 follow STT 100 ERRORS 0
+E0000 00:00:1796230591.779767  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:03:31.696604508+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 551 follow STT 100 ERRORS 0
+SOAK 583 follow STT 100 ERRORS 0
+E0000 00:00:1796230651.786384  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:03:31.696604508+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 613 follow STT 100 ERRORS 0
+SOAK 646 follow STT 100 ERRORS 0
+E0000 00:00:1796230711.797445  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:03:31.696604508+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 676 follow STT 100 ERRORS 0
+SOAK 708 follow STT 100 ERRORS 0
+E0000 00:00:1796230771.799576  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:03:31.696604508+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 739 follow STT 100 ERRORS 0
+SOAK 769 follow STT 100 ERRORS 0
+E0000 00:00:1796230831.805048  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:03:31.696604508+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 799 follow STT 100 ERRORS 0
+SOAK 829 follow STT 100 ERRORS 0
+E0000 00:00:1796230891.814707  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:03:31.696604508+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 860 follow STT 100 ERRORS 0
+SOAK 890 follow STT 100 ERRORS 0
+E0000 00:00:1796230951.835698  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:03:31.696604508+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 920 direct STT 100 ERRORS 0
+SOAK 950 direct STT 100 ERRORS 0
+SOAK 981 direct STT 100 ERRORS 0
+SOAK 1011 direct STT 100 ERRORS 0
+E0000 00:00:1796231072.378912  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:18:32.368462787+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 1041 direct STT 100 ERRORS 0
+SOAK 1071 direct STT 100 ERRORS 0
+E0000 00:00:1796231132.381431  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:18:32.368462787+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 1101 direct STT 100 ERRORS 0
+SOAK 1131 direct STT 100 ERRORS 0
+E0000 00:00:1796231192.391785  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:18:32.368462787+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 1162 direct STT 100 ERRORS 0
+SOAK 1192 direct STT 100 ERRORS 0
+E0000 00:00:1796231252.399770  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:18:32.368462787+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 1223 direct STT 100 ERRORS 0
+SOAK 1253 direct STT 100 ERRORS 0
+E0000 00:00:1796231312.402318  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:18:32.368462787+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 1285 direct STT 100 ERRORS 0
+SOAK 1315 direct STT 100 ERRORS 0
+E0000 00:00:1796231372.410558  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:18:32.368462787+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 1345 direct STT 100 ERRORS 0
+SOAK 1375 direct STT 100 ERRORS 0
+E0000 00:00:1796231432.418965  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:18:32.368462787+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 1405 direct STT 100 ERRORS 0
+SOAK 1435 direct STT 100 ERRORS 0
+E0000 00:00:1796231492.420496  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:18:32.368462787+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 1465 direct STT 100 ERRORS 0
+E0000 00:00:1796231552.434485  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:18:32.368462787+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 1497 direct STT 100 ERRORS 0
+SOAK 1527 direct STT 100 ERRORS 0
+E0000 00:00:1796231612.443978  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:18:32.368462787+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 1558 direct STT 100 ERRORS 0
+SOAK 1588 direct STT 100 ERRORS 0
+E0000 00:00:1796231672.451511  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:18:32.368462787+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 1620 direct STT 100 ERRORS 0
+SOAK 1650 direct STT 100 ERRORS 0
+E0000 00:00:1796231732.459004  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:18:32.368462787+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 1681 direct STT 100 ERRORS 0
+SOAK 1712 direct STT 100 ERRORS 0
+E0000 00:00:1796231792.479854  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:18:32.368462787+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+SOAK 1742 direct STT 100 ERRORS 0
+SOAK 1772 direct STT 100 ERRORS 0
+E0000 00:00:1796231852.499007  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:18:32.368462787+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+E0000 00:00:1796231858.262995  324752 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T17:18:32.368462787+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+COMPLETED 1800.2646307999967

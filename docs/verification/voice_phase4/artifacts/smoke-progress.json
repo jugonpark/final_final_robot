@@ -1,0 +1,10 @@
+{
+  "elapsed_seconds": 11.410805699997582,
+  "primary": 0,
+  "loads": 1,
+  "errors": [],
+  "mode": "direct",
+  "url": "http://127.0.0.1:50078",
+  "human_ready": false,
+  "control_error": null
+}

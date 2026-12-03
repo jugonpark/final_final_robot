@@ -1,0 +1,37 @@
+{
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "pip_check": "No broken requirements found.",
+  "frozen_matches": {
+    "python_controller/web_dashboard.py": true,
+    "python_controller/voice/voice_service.py": true,
+    "python_controller/voice/transcriber.py": true,
+    "python_controller/web/voice.js": true,
+    "python_controller/web/app.js": true,
+    "python_controller/control/safety_supervisor.py": true,
+    "python_controller/execution/control_lease.py": true,
+    "tests/test_voice.py": true,
+    "tests/test_voice_api.py": true
+  },
+  "safety_head_diff_exit": {
+    "python_controller/control": 0,
+    "python_controller/execution": 0,
+    "python_controller/communication": 0,
+    "firmware": 0,
+    "esp32_firmware": 0,
+    "tests/test_firmware.py": 0
+  },
+  "note": "Existing uncommitted voice work preserved; no secret contents read; no push/firmware upload.",
+  "local_secret_metadata_only": {
+    "exists": true,
+    "bytes": 74,
+    "mtime_ns": 1794909578638887200,
+    "content_read": false,
+    "changed": false
+  },
+  "previous_voice_stage_hash_matches": {
+    "python_controller/web/app.js": true,
+    "python_controller/web/voice.js": true,
+    "python_controller/voice/transcriber.py": true
+  },
+  "soak_worker_pids_remaining": []
+}

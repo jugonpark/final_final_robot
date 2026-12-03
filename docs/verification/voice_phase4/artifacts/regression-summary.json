@@ -1,0 +1,11 @@
+{
+  "summary": "1 failed, 471 passed, 1 skipped, 1 warning, 505 subtests passed in 185.04s (0:03:05)",
+  "failures": [
+    [
+      "tests.test_firmware.FirmwareTests",
+      "test_reference_provenance_and_no_copied_credentials"
+    ]
+  ],
+  "exit_code": 1,
+  "baseline": "469 passed, 1 failed, 1 skipped, 505 subtests in 176.72s"
+}

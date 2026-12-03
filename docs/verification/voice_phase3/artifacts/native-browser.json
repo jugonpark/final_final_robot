@@ -1,0 +1,36 @@
+{
+  "scope": "native browser + actual microphone; live Phase 3 server has no robot client",
+  "devices": [
+    {
+      "kind": "audioinput",
+      "label": "기본값 - Microphone Array(4- SoundWire Audio)"
+    },
+    {
+      "kind": "audioinput",
+      "label": "커뮤니케이션 - Microphone Array(4- SoundWire Audio)"
+    },
+    {
+      "kind": "audioinput",
+      "label": "Microphone Array(4- SoundWire Audio)"
+    }
+  ],
+  "tab_hide": {
+    "document_hidden": false,
+    "state": "RECORDING",
+    "tracks_ended": false
+  },
+  "tab_reactivate": {
+    "hidden": false,
+    "state": "RECORDING"
+  },
+  "permission_revoke": {
+    "tracks_ended": true,
+    "state": "ERROR",
+    "permission": "denied"
+  },
+  "reload_ready": true,
+  "tts_started": false,
+  "tts_cancelled_by_mic": true,
+  "estop_capture_released": true,
+  "final_state": "IDLE"
+}

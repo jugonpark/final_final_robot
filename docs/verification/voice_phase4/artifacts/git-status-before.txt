@@ -1,0 +1,22 @@
+ M README.md
+ M python_controller/web/app.js
+ M python_controller/web/index.html
+ M python_controller/web/style.css
+ M python_controller/web_dashboard.py
+?? docs/VOICE_INTEGRATION.md
+?? docs/VOICE_INTEGRATION_PLAN.md
+?? docs/verification/VOICE_PHASE3_VALIDATION.md
+?? docs/verification/VOICE_VALIDATION.md
+?? docs/verification/voice/
+?? docs/verification/voice_phase2/
+?? docs/verification/voice_phase3/
+?? docs/verification/voice_ui/
+?? python_controller/voice/
+?? python_controller/web/voice.js
+?? requirements-voice.txt
+?? scripts/install_voice_models.py
+?? tests/test_voice.py
+?? tests/test_voice_api.py
+?? tests/test_voice_assets.py
+?? tests/test_voice_evaluation.py
+?? tests/voice_browser_harness.js

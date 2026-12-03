@@ -1,0 +1,14 @@
+{
+  "scope": "stationary protocol-v1 memory transport, existing radar rearm path, never armed",
+  "heartbeat_intervals_ms": {
+    "n": 48,
+    "p50": 113.01530001219362,
+    "p95": 125.57111494243145,
+    "p99": 130.6314760434907,
+    "max": 132.4218000518158
+  },
+  "motion_attempts": 0,
+  "transport_period_s": 0.02,
+  "actual_guard_timeout_s": 0.5,
+  "operator_ui_lease_s": 0.25
+}

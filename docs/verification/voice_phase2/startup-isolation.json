@@ -1,0 +1,30 @@
+{
+  "scope": "static assets only; default Python HTTP server; no camera/engine/socket guard",
+  "attempts": [
+    {
+      "attempt": 1,
+      "app_initialized": true
+    },
+    {
+      "attempt": 2,
+      "app_initialized": true
+    },
+    {
+      "attempt": 3,
+      "app_initialized": true
+    },
+    {
+      "attempt": 4,
+      "app_initialized": true
+    },
+    {
+      "attempt": 5,
+      "app_initialized": true
+    },
+    {
+      "attempt": 6,
+      "app_initialized": true
+    }
+  ],
+  "failed_requests": []
+}

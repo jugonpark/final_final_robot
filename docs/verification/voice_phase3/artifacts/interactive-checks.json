@@ -1,0 +1,19 @@
+{
+  "scope": "real microphone and native visibility/speech; physical robot forbidden by test server",
+  "events": [],
+  "minimize": {
+    "hidden": false,
+    "state": "RECORDING",
+    "tracks_ended": false
+  },
+  "restored": {
+    "hidden": false,
+    "state": "RECORDING"
+  },
+  "korean_voices": [
+    {
+      "name": "Microsoft Heami - Korean (Korean)",
+      "lang": "ko-KR"
+    }
+  ]
+}

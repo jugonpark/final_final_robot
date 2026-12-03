@@ -1,0 +1,32 @@
+[
+  {
+    "case": 1,
+    "stt_busy": true,
+    "http": 200,
+    "http_ms": 17.62810000218451,
+    "stop_ms": 75.5254999967292,
+    "fresh_stop_verified": true,
+    "stop_seq": 62,
+    "rx_seq": 62
+  },
+  {
+    "case": 2,
+    "stt_busy": true,
+    "http": 200,
+    "http_ms": 2.8542999643832445,
+    "stop_ms": 111.93409992847592,
+    "fresh_stop_verified": true,
+    "stop_seq": 64,
+    "rx_seq": 64
+  },
+  {
+    "case": 3,
+    "stt_busy": true,
+    "http": 200,
+    "http_ms": 12.874800013378263,
+    "stop_ms": 111.65700003039092,
+    "fresh_stop_verified": true,
+    "stop_seq": 66,
+    "rx_seq": 66
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "scope": "actual built-in microphone, one user, references explicitly confirmed as cases 1/2/5; no audio retained",
+  "user_confirmation": "네, 1·2·5번을 읽었습니다",
+  "distance_cm": null,
+  "speech_rate": null,
+  "noise": null,
+  "rows": [
+    {
+      "case_id": 1,
+      "http": 200,
+      "model": "small",
+      "reference": "앞으로 10센티미터 이동해",
+      "hypothesis": "앞으로 10cm 이동해",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.0,
+      "observed_directions": [
+        "forward"
+      ],
+      "observed_numbers": [
+        "10"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "forward:10:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": 2,
+      "http": 200,
+      "model": "small",
+      "reference": "뒤로 15센티미터 가",
+      "hypothesis": "뒤로 15cm가",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.6666666666666666,
+      "observed_directions": [
+        "backward"
+      ],
+      "observed_numbers": [
+        "15"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "backward:15:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": 5,
+      "http": 200,
+      "model": "small",
+      "reference": "정지하지 마",
+      "hypothesis": "정지하지 마",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.0,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": true
+    }
+  ],
+  "unverified_cases": [
+    3,
+    4,
+    6,
+    7,
+    8
+  ]
+}

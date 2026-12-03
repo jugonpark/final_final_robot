@@ -4,6 +4,7 @@ import binascii
 import json
 import re
 import sqlite3
+from contextlib import ExitStack
 from decimal import Decimal
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -13,7 +14,8 @@ from time import monotonic
 from urllib.parse import parse_qs
 
 from python_controller.communication.motor_test import load_connection
-from python_controller.dashboard_runtime import DashboardEngine, PreviewStream, VisionStream
+from python_controller.dashboard_runtime import DashboardEngine, PreviewStream
+from python_controller.vision.process_stream import ProcessVisionStream as VisionStream
 from python_controller.execution.history_store import HistoryUnavailable
 from python_controller.knowledge.library import KnowledgeError, MAX_DOCUMENT
 from python_controller.mission.draft_store import DraftConflict, DraftOperation
@@ -21,6 +23,8 @@ from python_controller.planning.dashboard_command import normalize_dashboard_com
 from python_controller.planning.schema import describe_action
 from python_controller.planning.validator import ValidatedPlan, parse_operator_command, strict_json_object
 from python_controller.visualization.korean import ko, movement_block
+from python_controller.voice.transcriber import MAX_AUDIO_BYTES, MODELS, VoiceError, audio_format
+from python_controller.voice.voice_service import VoiceService
 
 ROOT = Path(__file__).resolve().parent
 STATIC = ROOT / 'web'
@@ -28,10 +32,11 @@ ICONS = ROOT / 'visualization' / 'assets' / 'icons'
 CAMERA_VIEW_TIMEOUT_S = 3.0
 WEB_VISION_LEASE_S = 1.0
 OPERATOR_TIMEOUT_S = 1.5
+HTTP_REQUEST_BACKLOG = 64
 
 
 class WebDashboard:
-    def __init__(self, engine, stream_factory, agent=None, *, shared_stream=None, control_enabled=False, settings_dir=ROOT.parent / 'settings'):
+    def __init__(self, engine, stream_factory, agent=None, *, shared_stream=None, control_enabled=False, settings_dir=ROOT.parent / 'settings', voice=None):
         self.engine = engine
         self.stream_factory = stream_factory
         self.stream = shared_stream
@@ -49,6 +54,7 @@ class WebDashboard:
         self.camera_started_at = 0
         self.plan = None
         self.agent = agent
+        self.voice = voice if voice is not None else VoiceService()
 
     @property
     def operator_ready(self):
@@ -425,6 +431,7 @@ def handler(web, port):
     pages = {'/': ('index.html', 'text/html; charset=utf-8'),
              '/style.css': ('style.css', 'text/css; charset=utf-8'),
              '/app.js': ('app.js', 'text/javascript; charset=utf-8'),
+             '/voice.js': ('voice.js', 'text/javascript; charset=utf-8'),
              '/dig-avatar-smile.png': ('dig-avatar-smile.png', 'image/png'),
              '/dig-avatar-thinking.png': ('dig-avatar-thinking.png', 'image/png')}
 
@@ -447,6 +454,73 @@ def handler(web, port):
 
         def send_json(self, value, status=200):
             self.send(json.dumps(value, ensure_ascii=False, allow_nan=False).encode(), 'application/json; charset=utf-8', status)
+
+        def voice_origin(self, *, post=False):
+            if self.headers.get_all('Host', []) != [authority]:
+                raise VoiceError('FORBIDDEN')
+            origins = self.headers.get_all('Origin', [])
+            if ((post and origins != [f'http://{authority}']) or
+                    (not post and origins not in ([], [f'http://{authority}'])) or
+                    self.headers.get('Sec-Fetch-Site') == 'cross-site'):
+                raise VoiceError('FORBIDDEN')
+
+        def transcribe_voice(self):
+            # This path deliberately never calls web.command/state or takes control_lock.
+            self.close_connection = True
+            deadline = monotonic() + 30
+            try:
+                self.voice_origin(post=True)
+                kinds = self.headers.get_all('Content-Type', [])
+                if len(kinds) != 1:
+                    raise VoiceError('UNSUPPORTED_MEDIA')
+                kind = self.headers.get_content_type()
+                params = self.headers.get_params()[1:]
+                if (kind not in ('audio/webm', 'audio/ogg', 'audio/wav') or
+                        any(key != 'codecs' or value.lower() != 'opus' or kind == 'audio/wav'
+                            for key, value in params) or len(params) > 1):
+                    raise VoiceError('UNSUPPORTED_MEDIA')
+                lengths = self.headers.get_all('Content-Length', [])
+                if (len(lengths) != 1 or not re.fullmatch(r'[0-9]{1,10}', lengths[0]) or
+                        self.headers.get_all('Transfer-Encoding') or self.headers.get_all('Content-Disposition')):
+                    raise VoiceError('INVALID_AUDIO')
+                length = int(lengths[0])
+                if length > MAX_AUDIO_BYTES:
+                    raise VoiceError('TOO_LARGE')
+                if length == 0:
+                    raise VoiceError('INVALID_AUDIO')
+                models = self.headers.get_all('X-Voice-Model', ['small'])
+                if len(models) != 1 or models[0] not in MODELS:
+                    raise VoiceError('INVALID_MODEL')
+                parts, remaining = [], length
+                while remaining:
+                    budget = deadline - monotonic()
+                    if budget <= 0:
+                        raise VoiceError('TIMEOUT')
+                    self.connection.settimeout(min(3, budget))
+                    chunk = self.rfile.read1(min(65536, remaining))
+                    if not chunk:
+                        raise VoiceError('INVALID_AUDIO')
+                    remaining -= len(chunk)
+                    parts.append(chunk)
+                payload = b''.join(parts)
+                _, actual_mime = audio_format(payload)
+                if actual_mime != kind:
+                    raise VoiceError('INVALID_AUDIO')
+                budget = deadline - monotonic()
+                if budget <= 0:
+                    raise VoiceError('TIMEOUT')
+                self.send_json(web.voice.transcribe(payload, models[0], timeout_s=budget))
+            except VoiceError as exc:
+                self.send_json(exc.payload(), exc.http_status)
+            except TimeoutError:
+                exc = VoiceError('TIMEOUT')
+                self.send_json(exc.payload(), exc.http_status)
+            except (OSError, ValueError):
+                exc = VoiceError('INVALID_AUDIO')
+                self.send_json(exc.payload(), exc.http_status)
+            except Exception:
+                exc = VoiceError('MODEL_ERROR')
+                self.send_json(exc.payload(), exc.http_status)
 
         def stream_agent_reply(self, stream_id):
             self.close_connection = True
@@ -473,7 +547,13 @@ def handler(web, port):
                 return
 
         def do_GET(self):
-            if self.headers.get('Host') != authority:
+            if self.path == '/api/voice/status':
+                try:
+                    self.voice_origin()
+                    self.send_json(web.voice.status())
+                except VoiceError as exc:
+                    self.send_json(exc.payload(), exc.http_status)
+            elif self.headers.get('Host') != authority:
                 self.send_json({'error': '로컬 관제 주소를 사용하세요.'}, 403)
             elif self.path == '/api/state':
                 self.send_json(web.state())
@@ -538,6 +618,9 @@ def handler(web, port):
                     self.send_json({'error': '찾을 수 없습니다.'}, 404)
 
         def do_POST(self):
+            if self.path == '/api/voice/transcribe':
+                self.transcribe_voice()
+                return
             upload = self.path == '/api/knowledge/documents'
             if self.path not in ('/api/control', '/api/draft', '/api/knowledge/documents') or (self.path != '/api/control' and not web.agent):
                 self.send_json({'error': '찾을 수 없습니다.'}, 404)
@@ -581,6 +664,20 @@ def handler(web, port):
     return Handler
 
 
+class VoiceHTTPServer(ThreadingHTTPServer):
+    """The shared Qt ExitStack also reaches this cleanup via server_close."""
+    voice = None
+    request_queue_size = HTTP_REQUEST_BACKLOG
+
+    def server_close(self):
+        try:
+            if self.voice is not None:
+                self.voice.close()
+                self.voice = None
+        finally:
+            super().server_close()
+
+
 def run_web_dashboard(config, *, camera=False, port=8765, agent_enabled=False, control=False, open_web=False):
     if not 1 <= port <= 65535:
         raise ValueError('웹 관제 포트는 1~65535여야 합니다.')
@@ -594,7 +691,12 @@ def run_web_dashboard(config, *, camera=False, port=8765, agent_enabled=False, c
         if agent_enabled:
             from python_controller.llm.unified_agent import UnifiedAgent
             web.agent = UnifiedAgent(engine)
-        with ThreadingHTTPServer(('127.0.0.1', port), None) as server:
+        with ThreadingHTTPServer(('127.0.0.1', port), None, bind_and_activate=False) as server:
+            # Set the startup queue before listen; re-listening was ineffective on Windows.
+            server.request_queue_size = HTTP_REQUEST_BACKLOG
+            server.server_bind()
+            server.server_activate()
+            server.voice = web.voice
             server.RequestHandlerClass = handler(web, server.server_port)
             engine.start_control_loop(web.update_camera, on_exit=web.stop_camera_views)
             url = f'http://127.0.0.1:{server.server_port}/'
@@ -610,18 +712,21 @@ def run_web_dashboard(config, *, camera=False, port=8765, agent_enabled=False, c
     except KeyboardInterrupt:
         pass
     finally:
-        engine.request('ESTOP')
-        engine.close()
-        web.close_camera()
-        if web.agent:
-            web.agent.close()
+        # Stop control first; optional voice joins/errors cannot delay or skip it.
+        with ExitStack() as cleanup:
+            cleanup.callback(web.voice.close)
+            if web.agent:
+                cleanup.callback(web.agent.close)
+            cleanup.callback(web.close_camera)
+            cleanup.callback(engine.close)
+            engine.request('ESTOP')
     return 0
 
 
 def bind_shared_web(port):
     if not 1 <= port <= 65535:
         raise ValueError('웹 관제 포트는 1~65535여야 합니다.')
-    return ThreadingHTTPServer(('127.0.0.1', port), None)
+    return VoiceHTTPServer(('127.0.0.1', port), None)
 
 
 def start_shared_web(engine, stream, agent, server):
@@ -629,6 +734,7 @@ def start_shared_web(engine, stream, agent, server):
     if not engine.cfg['communication']['host']:
         engine.cfg['communication']['host'] = load_connection(ROOT.parent / 'settings' / 'connection.json')
     web = WebDashboard(engine, None, agent, shared_stream=stream)
+    server.voice = web.voice
     server.RequestHandlerClass = handler(web, port)
     Thread(target=server.serve_forever, name='qt-shared-web', daemon=True).start()
     url = f'http://127.0.0.1:{port}/'

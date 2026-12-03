@@ -1,0 +1,3029 @@
+{
+  "scope": "ACTUAL local STT, control loop and camera attempt; SIMULATED in-memory radar; no motor/UDP",
+  "logical_cpus": 12,
+  "phases": [
+    {
+      "name": "before_stt",
+      "wall_seconds": 6.033772700000554,
+      "cpu_tree_core_percent": 784.3869392029907,
+      "cpu_tree_host_percent": 65.36557826691589,
+      "rss_tree_peak_bytes": 650883072,
+      "host_cpu_percent": {
+        "n": 43,
+        "p50": 77.3,
+        "p95": 92.62,
+        "max": 98.2,
+        "mean": 79.18139534883721
+      },
+      "control_interval_ms": {
+        "n": 95,
+        "p50": 57.584900001529604,
+        "p95": 87.63575002085418,
+        "max": 90.3814000193961,
+        "mean": 63.12225263161389
+      },
+      "control_work_ms": {
+        "n": 96,
+        "p50": 0.22230000467970967,
+        "p95": 0.3359750407980755,
+        "max": 0.5133000086061656,
+        "mean": 0.23016770683170762
+      },
+      "heartbeat_interval_ms": {
+        "n": 59,
+        "p50": 99.75330001907423,
+        "p95": 118.32456999691203,
+        "max": 130.38420001976192,
+        "mean": 99.94575254307365
+      },
+      "heartbeat_http_ms": {
+        "n": 60,
+        "p50": 2.6621000142768025,
+        "p95": 19.155539997154797,
+        "max": 36.519299959763885,
+        "mean": 4.922990000341088
+      },
+      "heartbeat_http_errors": 0,
+      "camera_http_requests": 37,
+      "camera_http_images": 37,
+      "camera_http_ms": {
+        "n": 37,
+        "p50": 3.940100024919957,
+        "p95": 39.6958999801427,
+        "max": 42.178899981081486,
+        "mean": 8.924978377763182
+      },
+      "capture_fps": 30.329283037125876,
+      "inference_fps": 13.590170541225802
+    },
+    {
+      "name": "base_cold_stt",
+      "stt_active_during_checks": true,
+      "radar_evade_snapshot": {
+        "state": "EVADE",
+        "blocked": true,
+        "reason": "RADAR_EVADE",
+        "fresh": true,
+        "warning": null,
+        "clear_for_s": 0.0,
+        "generation": 2,
+        "boot_id": 101,
+        "seq": 147,
+        "age_s": 0.06009629997424781,
+        "min_distance_m": 0.2,
+        "danger_points": 1
+      },
+      "estop": {
+        "http": 200,
+        "seconds": 0.003095199994277209,
+        "latched": true
+      },
+      "agent": {
+        "http": 200,
+        "seconds": 0.04478759999619797,
+        "last": {
+          "role": "assistant",
+          "content": "제어 모드 SIMULATION · ESP32 미연결 · STOP 미확인\n레이더 EVADE · 이동 차단 · 레이더 위험 감지 (RADAR_EVADE)\n카메라 실카메라 · 인식 유효\n실행 상태 CANCELLED · 정지/보류 긴급 정지 (EMERGENCY_STOP)",
+          "answer_mode": "runtime",
+          "verification_status": "runtime_snapshot",
+          "speech_text": "제어 모드 SIMULATION · ESP32 미연결 · STOP 미확인\n레이더 EVADE · 이동 차단 · 레이더 위험 감지 (RADAR_EVADE)\n카메라 실카메라 · 인식 유효\n실행 상태 CANCELLED · 정지/보류 긴급 정지 (EMERGENCY_STOP)"
+        }
+      },
+      "stt": [
+        {
+          "http": 200,
+          "result": {
+            "status": "ready",
+            "text": "앞으로 10cm 이동해"
+          },
+          "seconds": 11.302773000032175
+        }
+      ],
+      "wall_seconds": 11.368889699981082,
+      "cpu_tree_core_percent": 833.8270271032513,
+      "cpu_tree_host_percent": 69.4855855919376,
+      "rss_tree_peak_bytes": 1120395264,
+      "host_cpu_percent": {
+        "n": 80,
+        "p50": 91.30000000000001,
+        "p95": 100.0,
+        "max": 100.0,
+        "mean": 90.875
+      },
+      "control_interval_ms": {
+        "n": 173,
+        "p50": 58.62660001730546,
+        "p95": 92.44588001165539,
+        "max": 98.39659999124706,
+        "mean": 65.54701676319024
+      },
+      "control_work_ms": {
+        "n": 174,
+        "p50": 0.17725001089274883,
+        "p95": 0.22840999299660325,
+        "max": 0.37679995875805616,
+        "mean": 0.18140517045401208
+      },
+      "heartbeat_interval_ms": {
+        "n": 112,
+        "p50": 99.05000001890585,
+        "p95": 130.64364496676708,
+        "max": 142.4175999709405,
+        "mean": 100.21134732180924
+      },
+      "heartbeat_http_ms": {
+        "n": 113,
+        "p50": 2.7879999834112823,
+        "p95": 8.818140020593939,
+        "max": 44.665299996268004,
+        "mean": 4.402323010938027
+      },
+      "heartbeat_http_errors": 0,
+      "camera_http_requests": 69,
+      "camera_http_images": 69,
+      "camera_http_ms": {
+        "n": 69,
+        "p50": 4.144700011238456,
+        "p95": 5.920660006813704,
+        "max": 48.39630000060424,
+        "mean": 5.37723043859275
+      },
+      "capture_fps": 30.170052577831832,
+      "inference_fps": 11.522673141970758
+    },
+    {
+      "name": "base_warm_stt",
+      "stt_active_during_checks": true,
+      "radar_evade_snapshot": {
+        "state": "EVADE",
+        "blocked": true,
+        "reason": "RADAR_EVADE",
+        "fresh": true,
+        "warning": null,
+        "clear_for_s": 0.0,
+        "generation": 4,
+        "boot_id": 101,
+        "seq": 239,
+        "age_s": 0.07473929994739592,
+        "min_distance_m": 0.2,
+        "danger_points": 1
+      },
+      "estop": {
+        "http": 200,
+        "seconds": 0.00284620001912117,
+        "latched": true
+      },
+      "agent": {
+        "http": 200,
+        "seconds": 0.003728899988345802,
+        "last": {
+          "role": "assistant",
+          "content": "제어 모드 SIMULATION · ESP32 미연결 · STOP 미확인\n레이더 EVADE · 이동 차단 · 레이더 위험 감지 (RADAR_EVADE)\n카메라 실카메라 · 인식 유효\n실행 상태 CANCELLED · 정지/보류 긴급 정지 (EMERGENCY_STOP)",
+          "answer_mode": "runtime",
+          "verification_status": "runtime_snapshot",
+          "speech_text": "제어 모드 SIMULATION · ESP32 미연결 · STOP 미확인\n레이더 EVADE · 이동 차단 · 레이더 위험 감지 (RADAR_EVADE)\n카메라 실카메라 · 인식 유효\n실행 상태 CANCELLED · 정지/보류 긴급 정지 (EMERGENCY_STOP)"
+        }
+      },
+      "stt": [
+        {
+          "http": 200,
+          "result": {
+            "status": "ready",
+            "text": "앞으로 10cm 이동해"
+          },
+          "seconds": 2.8507110999780707
+        }
+      ],
+      "wall_seconds": 2.9172632000409067,
+      "cpu_tree_core_percent": 907.8500355959869,
+      "cpu_tree_host_percent": 75.65416963299892,
+      "rss_tree_peak_bytes": 1123512320,
+      "host_cpu_percent": {
+        "n": 20,
+        "p50": 96.5,
+        "p95": 99.01,
+        "max": 99.2,
+        "mean": 95.76
+      },
+      "control_interval_ms": {
+        "n": 45,
+        "p50": 55.35019998205826,
+        "p95": 91.18249999592081,
+        "max": 95.19359999103472,
+        "mean": 63.010722221547944
+      },
+      "control_work_ms": {
+        "n": 46,
+        "p50": 0.19094996969215572,
+        "p95": 0.2496000233804807,
+        "max": 0.4266000469215214,
+        "mean": 0.2001087059793265
+      },
+      "heartbeat_interval_ms": {
+        "n": 29,
+        "p50": 98.95179996965453,
+        "p95": 136.14046002039683,
+        "max": 140.101799974218,
+        "mean": 97.55196896630564
+      },
+      "heartbeat_http_ms": {
+        "n": 30,
+        "p50": 3.3471000206191093,
+        "p95": 11.12234498432369,
+        "max": 46.99210001854226,
+        "mean": 5.381639996388306
+      },
+      "heartbeat_http_errors": 0,
+      "camera_http_requests": 18,
+      "camera_http_images": 18,
+      "camera_http_ms": {
+        "n": 18,
+        "p50": 4.210399987641722,
+        "p95": 18.41847499308638,
+        "max": 42.43649996351451,
+        "mean": 6.914749997021216
+      },
+      "capture_fps": 30.16525899986194,
+      "inference_fps": 8.912462886322846
+    },
+    {
+      "name": "after_base",
+      "wall_seconds": 6.03368260001298,
+      "cpu_tree_core_percent": 778.9604312281672,
+      "cpu_tree_host_percent": 64.91336926901393,
+      "rss_tree_peak_bytes": 927784960,
+      "host_cpu_percent": {
+        "n": 43,
+        "p50": 79.6,
+        "p95": 94.14,
+        "max": 99.1,
+        "mean": 81.64186046511627
+      },
+      "control_interval_ms": {
+        "n": 96,
+        "p50": 57.277350017102435,
+        "p95": 85.49870003480464,
+        "max": 101.96349996840581,
+        "mean": 62.6396208335791
+      },
+      "control_work_ms": {
+        "n": 97,
+        "p50": 0.179799972102046,
+        "p95": 0.24682000512257207,
+        "max": 0.534999999217689,
+        "mean": 0.18542680166872968
+      },
+      "heartbeat_interval_ms": {
+        "n": 60,
+        "p50": 98.5971000045538,
+        "p95": 131.09160001622513,
+        "max": 146.50000003166497,
+        "mean": 99.510528332515
+      },
+      "heartbeat_http_ms": {
+        "n": 61,
+        "p50": 2.873399993404746,
+        "p95": 4.671900009270757,
+        "max": 37.440999993123114,
+        "mean": 4.054111480086919
+      },
+      "heartbeat_http_errors": 0,
+      "camera_http_requests": 37,
+      "camera_http_images": 37,
+      "camera_http_ms": {
+        "n": 37,
+        "p50": 3.8187000318430364,
+        "p95": 5.6377600296400425,
+        "max": 40.32600001664832,
+        "mean": 4.926359457140033
+      },
+      "capture_fps": 30.329735939309487,
+      "inference_fps": 14.584791052782704
+    },
+    {
+      "name": "small_switch_stt",
+      "stt_active_during_checks": true,
+      "radar_evade_snapshot": {
+        "state": "EVADE",
+        "blocked": true,
+        "reason": "RADAR_EVADE",
+        "fresh": true,
+        "warning": null,
+        "clear_for_s": 0.0,
+        "generation": 6,
+        "boot_id": 101,
+        "seq": 317,
+        "age_s": 0.09749479999300092,
+        "min_distance_m": 0.2,
+        "danger_points": 1
+      },
+      "estop": {
+        "http": 200,
+        "seconds": 0.002770699968095869,
+        "latched": true
+      },
+      "agent": {
+        "http": 200,
+        "seconds": 0.0025895999860949814,
+        "last": {
+          "role": "assistant",
+          "content": "제어 모드 SIMULATION · ESP32 미연결 · STOP 미확인\n레이더 EVADE · 이동 차단 · 레이더 위험 감지 (RADAR_EVADE)\n카메라 실카메라 · 인식 유효\n실행 상태 CANCELLED · 정지/보류 긴급 정지 (EMERGENCY_STOP)",
+          "answer_mode": "runtime",
+          "verification_status": "runtime_snapshot",
+          "speech_text": "제어 모드 SIMULATION · ESP32 미연결 · STOP 미확인\n레이더 EVADE · 이동 차단 · 레이더 위험 감지 (RADAR_EVADE)\n카메라 실카메라 · 인식 유효\n실행 상태 CANCELLED · 정지/보류 긴급 정지 (EMERGENCY_STOP)"
+        }
+      },
+      "stt": [
+        {
+          "http": 200,
+          "result": {
+            "status": "ready",
+            "text": "앞으로 10cm 이동해"
+          },
+          "seconds": 4.426301700004842
+        }
+      ],
+      "wall_seconds": 4.489731099980418,
+      "cpu_tree_core_percent": 872.1290680453176,
+      "cpu_tree_host_percent": 72.6774223371098,
+      "rss_tree_peak_bytes": 1330561024,
+      "host_cpu_percent": {
+        "n": 32,
+        "p50": 93.25,
+        "p95": 99.505,
+        "max": 100.0,
+        "mean": 93.109375
+      },
+      "control_interval_ms": {
+        "n": 68,
+        "p50": 57.05785000463948,
+        "p95": 91.40431499981787,
+        "max": 105.46990000875667,
+        "mean": 65.08377647054765
+      },
+      "control_work_ms": {
+        "n": 69,
+        "p50": 0.17630000365898013,
+        "p95": 0.2641399973072111,
+        "max": 0.3749000024981797,
+        "mean": 0.1880434793892546
+      },
+      "heartbeat_interval_ms": {
+        "n": 44,
+        "p50": 98.4317499678582,
+        "p95": 130.05634000583086,
+        "max": 133.86149995494634,
+        "mean": 100.19530454486481
+      },
+      "heartbeat_http_ms": {
+        "n": 45,
+        "p50": 3.086900047492236,
+        "p95": 4.9095200025476515,
+        "max": 35.325300006661564,
+        "mean": 4.047460005515152
+      },
+      "heartbeat_http_errors": 0,
+      "camera_http_requests": 27,
+      "camera_http_images": 27,
+      "camera_http_ms": {
+        "n": 27,
+        "p50": 4.112700000405312,
+        "p95": 30.344709969358494,
+        "max": 56.33389996364713,
+        "mean": 7.490392586785472
+      },
+      "capture_fps": 29.845885425206077,
+      "inference_fps": 13.363829294868394
+    },
+    {
+      "name": "small_cold_stt",
+      "stt_active_during_checks": true,
+      "radar_evade_snapshot": {
+        "state": "EVADE",
+        "blocked": true,
+        "reason": "RADAR_EVADE",
+        "fresh": true,
+        "warning": null,
+        "clear_for_s": 0.0,
+        "generation": 8,
+        "boot_id": 101,
+        "seq": 355,
+        "age_s": 0.07708519999869168,
+        "min_distance_m": 0.2,
+        "danger_points": 1
+      },
+      "estop": {
+        "http": 200,
+        "seconds": 0.0029085000278428197,
+        "latched": true
+      },
+      "agent": {
+        "http": 200,
+        "seconds": 0.0022475000005215406,
+        "last": {
+          "role": "assistant",
+          "content": "제어 모드 SIMULATION · ESP32 미연결 · STOP 미확인\n레이더 EVADE · 이동 차단 · 레이더 위험 감지 (RADAR_EVADE)\n카메라 실카메라 · 인식 유효\n실행 상태 CANCELLED · 정지/보류 긴급 정지 (EMERGENCY_STOP)",
+          "answer_mode": "runtime",
+          "verification_status": "runtime_snapshot",
+          "speech_text": "제어 모드 SIMULATION · ESP32 미연결 · STOP 미확인\n레이더 EVADE · 이동 차단 · 레이더 위험 감지 (RADAR_EVADE)\n카메라 실카메라 · 인식 유효\n실행 상태 CANCELLED · 정지/보류 긴급 정지 (EMERGENCY_STOP)"
+        }
+      },
+      "stt": [
+        {
+          "http": 200,
+          "result": {
+            "status": "ready",
+            "text": "앞으로 10cm 이동해"
+          },
+          "seconds": 11.619792300043628
+        }
+      ],
+      "wall_seconds": 11.686564899981022,
+      "cpu_tree_core_percent": 825.7345150255119,
+      "cpu_tree_host_percent": 68.81120958545932,
+      "rss_tree_peak_bytes": 1353957376,
+      "host_cpu_percent": {
+        "n": 83,
+        "p50": 90.9,
+        "p95": 97.28999999999999,
+        "max": 99.2,
+        "mean": 90.52168674698795
+      },
+      "control_interval_ms": {
+        "n": 185,
+        "p50": 55.65319996094331,
+        "p95": 91.09797998098657,
+        "max": 98.98450004402548,
+        "mean": 62.96180918926021
+      },
+      "control_work_ms": {
+        "n": 186,
+        "p50": 0.17069999012164772,
+        "p95": 0.22757500119041651,
+        "max": 0.5197999998927116,
+        "mean": 0.1750360202339668
+      },
+      "heartbeat_interval_ms": {
+        "n": 116,
+        "p50": 101.82869998971,
+        "p95": 134.7679500177037,
+        "max": 145.83090000087395,
+        "mean": 100.03950775867922
+      },
+      "heartbeat_http_ms": {
+        "n": 117,
+        "p50": 2.7467000181786716,
+        "p95": 4.985100007615981,
+        "max": 45.24569999193773,
+        "mean": 4.215139313103456
+      },
+      "heartbeat_http_errors": 0,
+      "camera_http_requests": 71,
+      "camera_http_images": 71,
+      "camera_http_ms": {
+        "n": 71,
+        "p50": 3.8523999974131584,
+        "p95": 17.858500010333955,
+        "max": 46.37880000518635,
+        "mean": 5.929821127415701
+      },
+      "capture_fps": 30.120056921137845,
+      "inference_fps": 14.118776681783366
+    },
+    {
+      "name": "after_small",
+      "wall_seconds": 6.038674400013406,
+      "cpu_tree_core_percent": 780.1277545266461,
+      "cpu_tree_host_percent": 65.01064621055384,
+      "rss_tree_peak_bytes": 1110089728,
+      "host_cpu_percent": {
+        "n": 44,
+        "p50": 77.94999999999999,
+        "p95": 93.415,
+        "max": 96.4,
+        "mean": 79.65227272727275
+      },
+      "control_interval_ms": {
+        "n": 98,
+        "p50": 55.71185000007972,
+        "p95": 84.04927002848126,
+        "max": 99.73269997863099,
+        "mean": 60.96227959152406
+      },
+      "control_work_ms": {
+        "n": 99,
+        "p50": 0.1742999884299934,
+        "p95": 0.23028000141493973,
+        "max": 0.2807999844662845,
+        "mean": 0.17541818287825645
+      },
+      "heartbeat_interval_ms": {
+        "n": 59,
+        "p50": 99.73509999690577,
+        "p95": 115.8432699856348,
+        "max": 132.067599974107,
+        "mean": 99.86192033866863
+      },
+      "heartbeat_http_ms": {
+        "n": 60,
+        "p50": 2.4964999756775796,
+        "p95": 34.93760998535436,
+        "max": 46.22289998224005,
+        "mean": 5.62266166768192
+      },
+      "heartbeat_http_errors": 0,
+      "camera_http_requests": 37,
+      "camera_http_images": 37,
+      "camera_http_ms": {
+        "n": 37,
+        "p50": 3.702400019392371,
+        "p95": 18.753820017445744,
+        "max": 38.03270001662895,
+        "mean": 5.958278381857215
+      },
+      "capture_fps": 29.973465699624107,
+      "inference_fps": 15.897528768861404
+    }
+  ],
+  "blocked_network_attempts": [
+    {
+      "kind": "non_loopback_TCP",
+      "blocked": true,
+      "host": "142.250.199.238",
+      "port": 443,
+      "stack": [
+        "client.py:endheaders:1362",
+        "client.py:_send_output:1122",
+        "client.py:send:1066",
+        "client.py:connect:1501",
+        "client.py:connect:1032",
+        "socket.py:create_connection:853",
+        "runtime_measure.py:connect:65"
+      ]
+    },
+    {
+      "kind": "non_loopback_TCP",
+      "blocked": true,
+      "host": "142.250.199.238",
+      "port": 443,
+      "stack": [
+        "client.py:endheaders:1362",
+        "client.py:_send_output:1122",
+        "client.py:send:1066",
+        "client.py:connect:1501",
+        "client.py:connect:1032",
+        "socket.py:create_connection:853",
+        "runtime_measure.py:connect:65"
+      ]
+    }
+  ],
+  "cloud_llm_exercised": false,
+  "camera": {
+    "actual_status": "RUNNING",
+    "actual_camera_status": "CAPTURING",
+    "error": null,
+    "tracking_error": null,
+    "actual_capture_frames": 251,
+    "actual_inference_frames": 15,
+    "measurement_mode": "actual existing VisionStream camera + MediaPipe/YOLO"
+  },
+  "actions": [
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "camera_power",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "before_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "estop",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "agent_message",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "estop",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "agent_message",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "base_warm_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_base"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "estop",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "agent_message",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_switch_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "estop",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "agent_message",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "small_cold_stt"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "after_small"
+    }
+  ],
+  "final": {
+    "client_is_none": true,
+    "executing": false,
+    "estop_latched": true,
+    "control_error": null,
+    "radar": {
+      "state": "CLEAR",
+      "blocked": true,
+      "reason": "RADAR_EVADE",
+      "fresh": true,
+      "warning": null,
+      "clear_for_s": 6.08361650002189,
+      "generation": 8,
+      "boot_id": 101,
+      "seq": 505,
+      "age_s": 0.008588700031396002,
+      "min_distance_m": 3,
+      "danger_points": 0
+    },
+    "approval_calls": 0
+  }
+}

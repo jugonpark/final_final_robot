@@ -1,0 +1,31 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+________ test_cpu_predictor_initialization_preserves_two_thread_budget ________
+
+tmp_path = WindowsPath('C:/Users/jugon/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{410578f0-69ca-44bb-8655-c24cb7d61667}/Temp/pytest-of-jugon/pytest-0/test_cpu_predictor_initializat0')
+
+    def test_cpu_predictor_initialization_preserves_two_thread_budget(tmp_path):
+        torch=pytest.importorskip('torch')
+        pytest.importorskip('ultralytics')
+        from ultralytics.utils.torch_utils import select_device
+        from python_controller.vision.person_detector import PersonDetector
+        weights=tmp_path/'weights.pt';weights.write_bytes(b'test-only model factory')
+        settings={'model_path':str(weights),'device':'cpu','tracker':'bytetrack.yaml','confidence':.35,'image_size':480}
+        def track(image,**kwargs):
+            # Exercise the real library initializer that formerly reset CPU threads to 8.
+            select_device(kwargs['device'],verbose=False)
+            return [SimpleNamespace(boxes=None)]
+        previous=torch.get_num_threads()
+        try:
+            torch.set_num_threads(3)
+            with patch('ultralytics.YOLO',return_value=SimpleNamespace(track=track)):
+                detector=PersonDetector(settings);assert detector.detect(None,1)==()
+>           assert torch.get_num_threads()==2
+E           AssertionError: assert 8 == 2
+E            +  where 8 = <built-in function get_num_threads>()
+E            +    where <built-in function get_num_threads> = <module 'torch' from 'C:\\Users\\jugon\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\torch\\__init__.py'>.get_num_threads
+
+tests\test_vision_cpu_budget.py:24: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_vision_cpu_budget.py::test_cpu_predictor_initialization_preserves_two_thread_budget
+1 failed in 16.54s

@@ -1,0 +1,147 @@
+[
+  {
+    "cycle": 1,
+    "off_http": 200,
+    "on_http": 200,
+    "stopped_before_restart": true,
+    "before": {
+      "status": "INFERENCING_YOLO",
+      "error": null,
+      "capture_version": 10,
+      "inference_version": 3,
+      "frame_age_ms": 109.49130001245067
+    },
+    "after": {
+      "status": "INFERENCING_YOLO",
+      "error": null,
+      "capture_version": 206,
+      "inference_version": 90,
+      "frame_age_ms": 143.41009996132925
+    },
+    "inference_advanced": true,
+    "stt": {
+      "http": 200,
+      "seconds": 7.154378699953668,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 이동해"
+      }
+    }
+  },
+  {
+    "cycle": 2,
+    "off_http": 200,
+    "on_http": 200,
+    "stopped_before_restart": true,
+    "before": {
+      "status": "INFERENCING_YOLO",
+      "error": null,
+      "capture_version": 13,
+      "inference_version": 4,
+      "frame_age_ms": 115.22510001668707
+    },
+    "after": {
+      "status": "INFERENCING_YOLO",
+      "error": null,
+      "capture_version": 98,
+      "inference_version": 39,
+      "frame_age_ms": 140.37189999362454
+    },
+    "inference_advanced": true,
+    "stt": {
+      "http": 200,
+      "seconds": 3.05014210002264,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 이동해"
+      }
+    }
+  },
+  {
+    "cycle": 3,
+    "off_http": 200,
+    "on_http": 200,
+    "stopped_before_restart": true,
+    "before": {
+      "status": "INFERENCING_YOLO",
+      "error": null,
+      "capture_version": 9,
+      "inference_version": 3,
+      "frame_age_ms": 105.74009997071698
+    },
+    "after": {
+      "status": "INFERENCING_YOLO",
+      "error": null,
+      "capture_version": 96,
+      "inference_version": 43,
+      "frame_age_ms": 144.10229999339208
+    },
+    "inference_advanced": true,
+    "stt": {
+      "http": 200,
+      "seconds": 2.9028547999914736,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 이동해"
+      }
+    }
+  },
+  {
+    "cycle": 4,
+    "off_http": 200,
+    "on_http": 200,
+    "stopped_before_restart": true,
+    "before": {
+      "status": "INFERENCING_YOLO",
+      "error": null,
+      "capture_version": 10,
+      "inference_version": 4,
+      "frame_age_ms": 113.09900000924245
+    },
+    "after": {
+      "status": "INFERENCING_YOLO",
+      "error": null,
+      "capture_version": 98,
+      "inference_version": 41,
+      "frame_age_ms": 253.58329998562112
+    },
+    "inference_advanced": true,
+    "stt": {
+      "http": 200,
+      "seconds": 2.973525699984748,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 이동해"
+      }
+    }
+  },
+  {
+    "cycle": 5,
+    "off_http": 200,
+    "on_http": 200,
+    "stopped_before_restart": true,
+    "before": {
+      "status": "INFERENCING_YOLO",
+      "error": null,
+      "capture_version": 13,
+      "inference_version": 3,
+      "frame_age_ms": 117.90010001277551
+    },
+    "after": {
+      "status": "INFERENCING_YOLO",
+      "error": null,
+      "capture_version": 106,
+      "inference_version": 31,
+      "frame_age_ms": 343.5675000073388
+    },
+    "inference_advanced": true,
+    "stt": {
+      "http": 200,
+      "seconds": 3.188731700007338,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 이동해"
+      }
+    }
+  }
+]

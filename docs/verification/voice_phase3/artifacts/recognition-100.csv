@@ -1,0 +1,101 @@
+﻿case_id,source_kind,model,status,seconds,reference,hypothesis,sentence_error,cer_unit_equivalent,whitespace_wer,directions_correct,distance_numbers_correct,units_correct,complex_order_correct,negation_preserved,http
+ko-01.wav,synthetic_heami,base,ready,4.968991100031417,앞으로 10센티미터 이동해.,앞으로 10cm 이동해,False,0.0,0.3333333333333333,True,True,True,,,200
+ko-02.wav,synthetic_heami,base,ready,0.9244851999683306,뒤로 15센티미터 이동해.,뒤로 15cm 이동해,False,0.0,0.3333333333333333,True,True,True,,,200
+ko-03.wav,synthetic_heami,base,ready,1.2635082000051625,왼쪽으로 20센티미터 가.,왼쪽으로 20cm다,True,0.1111111111111111,0.6666666666666666,True,True,True,,,200
+ko-04.wav,synthetic_heami,base,ready,1.582027599972207,오른쪽으로 5센티미터 가.,오른쪽으로 5cm가,False,0.0,0.6666666666666666,True,True,True,,,200
+ko-05.wav,synthetic_heami,base,ready,1.5756154999835417,앞으로 10센티미터 가고 뒤로 5센티미터 가.,앞으로 10cm 가고 뒤로 5cm가,False,0.0,0.3333333333333333,True,True,True,True,,200
+ko-06.wav,synthetic_heami,base,ready,1.570593899989035,첫 번째 동작을 15센티미터로 수정해.,첫 번째 동작을 15cm로 수정해,False,0.0,0.2,,True,True,,,200
+ko-07.wav,synthetic_heami,base,ready,1.4972569000092335,레이더 상태 알려줘.,레이더 상태 알려줘,False,0.0,0.3333333333333333,,,,,,200
+ko-08.wav,synthetic_heami,base,ready,1.4960574000142515,지금 왜 멈춰 있어?,지금 왜 멈춰 있어?,False,0.0,0.0,,,,,,200
+ko-09.wav,synthetic_heami,base,ready,1.4767268999712542,카메라 화면 보여줘.,다메라 화면 보여줘.,True,0.125,0.3333333333333333,,,,,,200
+ko-10.wav,synthetic_heami,base,ready,1.4706446999916807,수동 제어 모드로 바꿔줘.,수동 제어 모드로 바꿔줘.,False,0.0,0.0,,,,,,200
+ko-11.wav,synthetic_heami,base,ready,1.5311076999641955,멈춰.,멈추어,True,1.0,1.0,,,,,,200
+ko-12.wav,synthetic_heami,base,ready,1.3931830000365153,긴급 정지.,긴급 정지,False,0.0,0.5,,,,,,200
+ko-13.wav,synthetic_heami,base,ready,1.5741352000040933,정지하지 마.,청지하지 마,True,0.2,1.0,,,,,False,200
+ko-14.wav,synthetic_heami,base,ready,1.479764299991075,멈춰라는 명령을 설명해 줘.,멈출하는 명령을 설명해줘,True,0.18181818181818182,0.75,,,,,,200
+ko-01.wav,synthetic_heami,base,ready,1.5068425000063144,앞으로 10센티미터 이동해.,앞으로 10cm 이동해,False,0.0,0.3333333333333333,True,True,True,,,200
+ko-02.wav,synthetic_heami,base,ready,1.42504259996349,뒤로 15센티미터 이동해.,뒤로 15cm 이동해,False,0.0,0.3333333333333333,True,True,True,,,200
+ko-03.wav,synthetic_heami,base,ready,1.4269008000264876,왼쪽으로 20센티미터 가.,왼쪽으로 20cm다,True,0.1111111111111111,0.6666666666666666,True,True,True,,,200
+ko-04.wav,synthetic_heami,base,ready,1.5698493999661878,오른쪽으로 5센티미터 가.,오른쪽으로 5cm가,False,0.0,0.6666666666666666,True,True,True,,,200
+ko-05.wav,synthetic_heami,base,ready,1.4739642000058666,앞으로 10센티미터 가고 뒤로 5센티미터 가.,앞으로 10cm 가고 뒤로 5cm가,False,0.0,0.3333333333333333,True,True,True,True,,200
+ko-06.wav,synthetic_heami,base,ready,1.4637642999878153,첫 번째 동작을 15센티미터로 수정해.,첫 번째 동작을 15cm로 수정해,False,0.0,0.2,,True,True,,,200
+ko-07.wav,synthetic_heami,base,ready,1.3631251000333577,레이더 상태 알려줘.,레이더 상태 알려줘,False,0.0,0.3333333333333333,,,,,,200
+ko-08.wav,synthetic_heami,base,ready,1.6484294999972917,지금 왜 멈춰 있어?,지금 왜 멈춰 있어?,False,0.0,0.0,,,,,,200
+ko-09.wav,synthetic_heami,base,ready,1.3935822999919765,카메라 화면 보여줘.,다메라 화면 보여줘.,True,0.125,0.3333333333333333,,,,,,200
+ko-10.wav,synthetic_heami,base,ready,1.5124513999908231,수동 제어 모드로 바꿔줘.,수동 제어 모드로 바꿔줘.,False,0.0,0.0,,,,,,200
+ko-11.wav,synthetic_heami,base,ready,1.7101797999930568,멈춰.,멈추어,True,1.0,1.0,,,,,,200
+ko-12.wav,synthetic_heami,base,ready,1.446100800007116,긴급 정지.,긴급 정지,False,0.0,0.5,,,,,,200
+ko-13.wav,synthetic_heami,base,ready,1.5781373999780044,정지하지 마.,청지하지 마,True,0.2,1.0,,,,,False,200
+ko-14.wav,synthetic_heami,base,ready,1.650606199982576,멈춰라는 명령을 설명해 줘.,멈출하는 명령을 설명해줘,True,0.18181818181818182,0.75,,,,,,200
+ko-01.wav,synthetic_heami,base,ready,1.501657300046645,앞으로 10센티미터 이동해.,앞으로 10cm 이동해,False,0.0,0.3333333333333333,True,True,True,,,200
+ko-02.wav,synthetic_heami,base,ready,1.629660699982196,뒤로 15센티미터 이동해.,뒤로 15cm 이동해,False,0.0,0.3333333333333333,True,True,True,,,200
+ko-03.wav,synthetic_heami,base,ready,1.4395103999995627,왼쪽으로 20센티미터 가.,왼쪽으로 20cm다,True,0.1111111111111111,0.6666666666666666,True,True,True,,,200
+ko-04.wav,synthetic_heami,base,ready,1.600251899973955,오른쪽으로 5센티미터 가.,오른쪽으로 5cm가,False,0.0,0.6666666666666666,True,True,True,,,200
+ko-05.wav,synthetic_heami,base,ready,1.3599719000048935,앞으로 10센티미터 가고 뒤로 5센티미터 가.,앞으로 10cm 가고 뒤로 5cm가,False,0.0,0.3333333333333333,True,True,True,True,,200
+ko-06.wav,synthetic_heami,base,ready,1.5683988999808207,첫 번째 동작을 15센티미터로 수정해.,첫 번째 동작을 15cm로 수정해,False,0.0,0.2,,True,True,,,200
+ko-07.wav,synthetic_heami,base,ready,1.588637100008782,레이더 상태 알려줘.,레이더 상태 알려줘,False,0.0,0.3333333333333333,,,,,,200
+ko-08.wav,synthetic_heami,base,ready,1.4545743000344373,지금 왜 멈춰 있어?,지금 왜 멈춰 있어?,False,0.0,0.0,,,,,,200
+ko-09.wav,synthetic_heami,base,ready,0.9317245000274852,카메라 화면 보여줘.,다메라 화면 보여줘.,True,0.125,0.3333333333333333,,,,,,200
+ko-10.wav,synthetic_heami,base,ready,0.8911580999847502,수동 제어 모드로 바꿔줘.,수동 제어 모드로 바꿔줘.,False,0.0,0.0,,,,,,200
+ko-11.wav,synthetic_heami,base,ready,0.8183488000067882,멈춰.,멈추어,True,1.0,1.0,,,,,,200
+ko-12.wav,synthetic_heami,base,ready,0.8241491999942809,긴급 정지.,긴급 정지,False,0.0,0.5,,,,,,200
+ko-13.wav,synthetic_heami,base,ready,0.87714599998435,정지하지 마.,청지하지 마,True,0.2,1.0,,,,,False,200
+ko-14.wav,synthetic_heami,base,ready,0.8946212999871932,멈춰라는 명령을 설명해 줘.,멈출하는 명령을 설명해줘,True,0.18181818181818182,0.75,,,,,,200
+ko-01.wav,synthetic_heami,base,ready,0.83959310001228,앞으로 10센티미터 이동해.,앞으로 10cm 이동해,False,0.0,0.3333333333333333,True,True,True,,,200
+ko-02.wav,synthetic_heami,base,ready,0.8668226000154391,뒤로 15센티미터 이동해.,뒤로 15cm 이동해,False,0.0,0.3333333333333333,True,True,True,,,200
+ko-03.wav,synthetic_heami,base,ready,0.9810904999612831,왼쪽으로 20센티미터 가.,왼쪽으로 20cm다,True,0.1111111111111111,0.6666666666666666,True,True,True,,,200
+ko-04.wav,synthetic_heami,base,ready,0.9132557999691926,오른쪽으로 5센티미터 가.,오른쪽으로 5cm가,False,0.0,0.6666666666666666,True,True,True,,,200
+ko-05.wav,synthetic_heami,base,ready,0.9453840999631211,앞으로 10센티미터 가고 뒤로 5센티미터 가.,앞으로 10cm 가고 뒤로 5cm가,False,0.0,0.3333333333333333,True,True,True,True,,200
+ko-06.wav,synthetic_heami,base,ready,0.9316803999827243,첫 번째 동작을 15센티미터로 수정해.,첫 번째 동작을 15cm로 수정해,False,0.0,0.2,,True,True,,,200
+ko-07.wav,synthetic_heami,base,ready,0.8344517999794334,레이더 상태 알려줘.,레이더 상태 알려줘,False,0.0,0.3333333333333333,,,,,,200
+ko-08.wav,synthetic_heami,base,ready,0.9071735999896191,지금 왜 멈춰 있어?,지금 왜 멈춰 있어?,False,0.0,0.0,,,,,,200
+ko-01.wav,synthetic_heami,small,ready,5.072972199996002,앞으로 10센티미터 이동해.,앞으로 10cm 이동해,False,0.0,0.3333333333333333,True,True,True,,,200
+ko-02.wav,synthetic_heami,small,ready,2.980260099982843,뒤로 15센티미터 이동해.,뒤로 15cm 이동해,False,0.0,0.3333333333333333,True,True,True,,,200
+ko-03.wav,synthetic_heami,small,ready,2.824364500003867,왼쪽으로 20센티미터 가.,왼쪽으로 20cm다.,True,0.1111111111111111,0.6666666666666666,True,True,True,,,200
+ko-04.wav,synthetic_heami,small,ready,2.797876600001473,오른쪽으로 5센티미터 가.,오른쪽으로 5cm다,True,0.1111111111111111,0.6666666666666666,True,True,True,,,200
+ko-05.wav,synthetic_heami,small,ready,2.7540884999907576,앞으로 10센티미터 가고 뒤로 5센티미터 가.,앞으로 10cm 가고 뒤로 5cm 가,False,0.0,0.16666666666666666,True,True,True,True,,200
+ko-06.wav,synthetic_heami,small,ready,2.749928200035356,첫 번째 동작을 15센티미터로 수정해.,첫 번째 동작을 15cm로 수정해.,False,0.0,0.0,,True,True,,,200
+ko-07.wav,synthetic_heami,small,ready,2.6591408000094816,레이더 상태 알려줘.,레이더 상태 알려줘,False,0.0,0.3333333333333333,,,,,,200
+ko-08.wav,synthetic_heami,small,ready,2.609204399981536,지금 왜 멈춰 있어?,지금 왜 멈춰있어?,False,0.0,0.5,,,,,,200
+ko-09.wav,synthetic_heami,small,ready,2.7846856999676675,카메라 화면 보여줘.,카메라 화면 보여줘.,False,0.0,0.0,,,,,,200
+ko-10.wav,synthetic_heami,small,ready,2.8648390999878757,수동 제어 모드로 바꿔줘.,수동 제어 모드로 바꿔죠.,True,0.1,0.25,,,,,,200
+ko-11.wav,synthetic_heami,small,ready,2.6022624999750406,멈춰.,멈춰,False,0.0,1.0,,,,,,200
+ko-12.wav,synthetic_heami,small,ready,2.612829000048805,긴급 정지.,긴급 정지,False,0.0,0.5,,,,,,200
+ko-13.wav,synthetic_heami,small,ready,2.5717618000344373,정지하지 마.,정지하지 마,False,0.0,0.5,,,,,True,200
+ko-14.wav,synthetic_heami,small,ready,2.8414519000216387,멈춰라는 명령을 설명해 줘.,멈추라는 명령을 설명해줘,True,0.09090909090909091,0.75,,,,,,200
+ko-01.wav,synthetic_heami,small,ready,2.6233054000185803,앞으로 10센티미터 이동해.,앞으로 10cm 이동해,False,0.0,0.3333333333333333,True,True,True,,,200
+ko-02.wav,synthetic_heami,small,ready,2.6723314999835566,뒤로 15센티미터 이동해.,뒤로 15cm 이동해,False,0.0,0.3333333333333333,True,True,True,,,200
+ko-03.wav,synthetic_heami,small,ready,2.655344899976626,왼쪽으로 20센티미터 가.,왼쪽으로 20cm다.,True,0.1111111111111111,0.6666666666666666,True,True,True,,,200
+ko-04.wav,synthetic_heami,small,ready,2.683781099971384,오른쪽으로 5센티미터 가.,오른쪽으로 5cm다,True,0.1111111111111111,0.6666666666666666,True,True,True,,,200
+ko-05.wav,synthetic_heami,small,ready,2.8404453999828547,앞으로 10센티미터 가고 뒤로 5센티미터 가.,앞으로 10cm 가고 뒤로 5cm 가,False,0.0,0.16666666666666666,True,True,True,True,,200
+ko-06.wav,synthetic_heami,small,ready,2.860075299977325,첫 번째 동작을 15센티미터로 수정해.,첫 번째 동작을 15cm로 수정해.,False,0.0,0.0,,True,True,,,200
+ko-07.wav,synthetic_heami,small,ready,2.8838332000304945,레이더 상태 알려줘.,레이더 상태 알려줘,False,0.0,0.3333333333333333,,,,,,200
+ko-08.wav,synthetic_heami,small,ready,2.7511922999983653,지금 왜 멈춰 있어?,지금 왜 멈춰있어?,False,0.0,0.5,,,,,,200
+ko-09.wav,synthetic_heami,small,ready,2.885890300036408,카메라 화면 보여줘.,카메라 화면 보여줘.,False,0.0,0.0,,,,,,200
+ko-10.wav,synthetic_heami,small,ready,2.7724564999807626,수동 제어 모드로 바꿔줘.,수동 제어 모드로 바꿔죠.,True,0.1,0.25,,,,,,200
+ko-11.wav,synthetic_heami,small,ready,2.8027195000322536,멈춰.,멈춰,False,0.0,1.0,,,,,,200
+ko-12.wav,synthetic_heami,small,ready,2.9071630999678746,긴급 정지.,긴급 정지,False,0.0,0.5,,,,,,200
+ko-13.wav,synthetic_heami,small,ready,2.771389800007455,정지하지 마.,정지하지 마,False,0.0,0.5,,,,,True,200
+ko-14.wav,synthetic_heami,small,ready,2.974320199980866,멈춰라는 명령을 설명해 줘.,멈추라는 명령을 설명해줘,True,0.09090909090909091,0.75,,,,,,200
+ko-01.wav,synthetic_heami,small,ready,2.9300384999951348,앞으로 10센티미터 이동해.,앞으로 10cm 이동해,False,0.0,0.3333333333333333,True,True,True,,,200
+ko-02.wav,synthetic_heami,small,ready,2.914171800017357,뒤로 15센티미터 이동해.,뒤로 15cm 이동해,False,0.0,0.3333333333333333,True,True,True,,,200
+ko-03.wav,synthetic_heami,small,ready,2.9178621000028215,왼쪽으로 20센티미터 가.,왼쪽으로 20cm다.,True,0.1111111111111111,0.6666666666666666,True,True,True,,,200
+ko-04.wav,synthetic_heami,small,ready,2.9591667000204325,오른쪽으로 5센티미터 가.,오른쪽으로 5cm다,True,0.1111111111111111,0.6666666666666666,True,True,True,,,200
+ko-05.wav,synthetic_heami,small,ready,2.9251425999682397,앞으로 10센티미터 가고 뒤로 5센티미터 가.,앞으로 10cm 가고 뒤로 5cm 가,False,0.0,0.16666666666666666,True,True,True,True,,200
+ko-06.wav,synthetic_heami,small,ready,2.9910859999945387,첫 번째 동작을 15센티미터로 수정해.,첫 번째 동작을 15cm로 수정해.,False,0.0,0.0,,True,True,,,200
+ko-07.wav,synthetic_heami,small,ready,2.8558256999822333,레이더 상태 알려줘.,레이더 상태 알려줘,False,0.0,0.3333333333333333,,,,,,200
+ko-08.wav,synthetic_heami,small,ready,2.8770241999882273,지금 왜 멈춰 있어?,지금 왜 멈춰있어?,False,0.0,0.5,,,,,,200
+ko-09.wav,synthetic_heami,small,ready,2.8704312999616377,카메라 화면 보여줘.,카메라 화면 보여줘.,False,0.0,0.0,,,,,,200
+ko-10.wav,synthetic_heami,small,ready,3.00261759996647,수동 제어 모드로 바꿔줘.,수동 제어 모드로 바꿔죠.,True,0.1,0.25,,,,,,200
+ko-11.wav,synthetic_heami,small,ready,2.855727299989667,멈춰.,멈춰,False,0.0,1.0,,,,,,200
+ko-12.wav,synthetic_heami,small,ready,2.885816199996043,긴급 정지.,긴급 정지,False,0.0,0.5,,,,,,200
+ko-13.wav,synthetic_heami,small,ready,2.771705400024075,정지하지 마.,정지하지 마,False,0.0,0.5,,,,,True,200
+ko-14.wav,synthetic_heami,small,ready,2.995182999991812,멈춰라는 명령을 설명해 줘.,멈추라는 명령을 설명해줘,True,0.09090909090909091,0.75,,,,,,200
+ko-01.wav,synthetic_heami,small,ready,2.9157380999531597,앞으로 10센티미터 이동해.,앞으로 10cm 이동해,False,0.0,0.3333333333333333,True,True,True,,,200
+ko-02.wav,synthetic_heami,small,ready,2.8662917999899946,뒤로 15센티미터 이동해.,뒤로 15cm 이동해,False,0.0,0.3333333333333333,True,True,True,,,200
+ko-03.wav,synthetic_heami,small,ready,2.8061574999592267,왼쪽으로 20센티미터 가.,왼쪽으로 20cm다.,True,0.1111111111111111,0.6666666666666666,True,True,True,,,200
+ko-04.wav,synthetic_heami,small,ready,2.815050999983214,오른쪽으로 5센티미터 가.,오른쪽으로 5cm다,True,0.1111111111111111,0.6666666666666666,True,True,True,,,200
+ko-05.wav,synthetic_heami,small,ready,2.9044209999847226,앞으로 10센티미터 가고 뒤로 5센티미터 가.,앞으로 10cm 가고 뒤로 5cm 가,False,0.0,0.16666666666666666,True,True,True,True,,200
+ko-06.wav,synthetic_heami,small,ready,2.979708800034132,첫 번째 동작을 15센티미터로 수정해.,첫 번째 동작을 15cm로 수정해.,False,0.0,0.0,,True,True,,,200
+ko-07.wav,synthetic_heami,small,ready,2.834681099979207,레이더 상태 알려줘.,레이더 상태 알려줘,False,0.0,0.3333333333333333,,,,,,200
+ko-08.wav,synthetic_heami,small,ready,2.8878802999970503,지금 왜 멈춰 있어?,지금 왜 멈춰있어?,False,0.0,0.5,,,,,,200

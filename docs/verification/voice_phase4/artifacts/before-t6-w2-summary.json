@@ -1,0 +1,659 @@
+{
+  "source": ".tmp\\voice-phase4\\before-t6-w2\\events.jsonl",
+  "modes": {
+    "follow": {
+      "vision_frames": 436,
+      "inference_interval_ms": {
+        "n": 435,
+        "p50": 56.15319998469204,
+        "p95": 193.0347599205561,
+        "p99": 225.3080500662324,
+        "max": 273.3705999562517
+      },
+      "inference_fps": {
+        "n": 435,
+        "p50": 17.80842410178958,
+        "p95": 20.53925552964787,
+        "p99": 21.524504898073534,
+        "max": 22.387992838633824
+      },
+      "stage_ms": {
+        "capture_to_inference": {
+          "n": 436,
+          "p50": 47.20184998586774,
+          "p95": 86.40125003876165,
+          "p99": 134.44868502556346,
+          "max": 159.11100001540035
+        },
+        "yolo": {
+          "n": 436,
+          "p50": 41.76639998331666,
+          "p95": 177.0244250074029,
+          "p99": 198.43825499410724,
+          "max": 256.2275999225676
+        },
+        "mediapipe": {
+          "n": 436,
+          "p50": 13.769950019195676,
+          "p95": 17.690474982373416,
+          "p99": 134.09451996558346,
+          "max": 188.00790002569556
+        },
+        "publish_delay": {
+          "n": 436,
+          "p50": 0.024200009647756815,
+          "p95": 0.03112500417046249,
+          "p99": 0.04010499687865372,
+          "max": 0.39579998701810837
+        },
+        "publish_age": {
+          "n": 436,
+          "p50": 105.84479995304719,
+          "p95": 243.78600003547035,
+          "p99": 284.7973300318699,
+          "max": 319.1589000634849
+        }
+      },
+      "capture_read_ms": {
+        "n": 436,
+        "p50": 31.849400023929775,
+        "p95": 49.76847497164272,
+        "p99": 97.20343998633312,
+        "max": 157.27820002939552
+      },
+      "capture_fps": {
+        "n": 436,
+        "p50": 31.21269235838316,
+        "p95": 402.5160266239203,
+        "p99": 578.0474807040509,
+        "max": 1049.428019746012
+      },
+      "consume_age_ms": {
+        "n": 503,
+        "p50": 149.93249997496605,
+        "p95": 294.13777000736445,
+        "p99": 345.1439320761711,
+        "max": 378.3989999210462
+      },
+      "consume_after_completion_ms": {
+        "n": 503,
+        "p50": 33.85799995157868,
+        "p95": 160.7423799927346,
+        "p99": 192.24642601795512,
+        "max": 254.01629996486008
+      },
+      "fresh": 500,
+      "consumes": 503,
+      "stale_nonzero_safe": [],
+      "stt_status": {
+        "200": 10
+      },
+      "stt_seconds": {
+        "n": 10,
+        "p50": 2.6886494999635033,
+        "p95": 5.522185045015062,
+        "p99": 7.296146929021925,
+        "max": 7.739637400023639
+      },
+      "core_cpu_percent": [
+        {
+          "n": 29,
+          "p50": 98.6,
+          "p95": 100.0,
+          "p99": 100.0,
+          "max": 100.0
+        },
+        {
+          "n": 29,
+          "p50": 100.0,
+          "p95": 100.0,
+          "p99": 100.0,
+          "max": 100.0
+        },
+        {
+          "n": 29,
+          "p50": 100.0,
+          "p95": 100.0,
+          "p99": 100.0,
+          "max": 100.0
+        },
+        {
+          "n": 29,
+          "p50": 100.0,
+          "p95": 100.0,
+          "p99": 100.0,
+          "max": 100.0
+        },
+        {
+          "n": 29,
+          "p50": 83.8,
+          "p95": 94.94,
+          "p99": 97.764,
+          "max": 98.8
+        },
+        {
+          "n": 29,
+          "p50": 89.3,
+          "p95": 97.36,
+          "p99": 97.47200000000001,
+          "max": 97.5
+        },
+        {
+          "n": 29,
+          "p50": 93.2,
+          "p95": 98.18,
+          "p99": 99.636,
+          "max": 100.0
+        },
+        {
+          "n": 29,
+          "p50": 88.5,
+          "p95": 97.4,
+          "p99": 99.272,
+          "max": 100.0
+        },
+        {
+          "n": 29,
+          "p50": 95.9,
+          "p95": 98.7,
+          "p99": 99.636,
+          "max": 100.0
+        },
+        {
+          "n": 29,
+          "p50": 95.8,
+          "p95": 98.7,
+          "p99": 99.636,
+          "max": 100.0
+        },
+        {
+          "n": 29,
+          "p50": 95.8,
+          "p95": 99.44,
+          "p99": 100.0,
+          "max": 100.0
+        },
+        {
+          "n": 29,
+          "p50": 97.3,
+          "p95": 100.0,
+          "p99": 100.0,
+          "max": 100.0
+        }
+      ],
+      "process_cpu_one_core_percent": {
+        "n": 57,
+        "p50": 199.35081475322932,
+        "p95": 760.7589331312596,
+        "p99": 778.0866488620441,
+        "max": 785.3183624563356
+      },
+      "rss_tree_MiB": {
+        "n": 29,
+        "p50": 1040.99609375,
+        "p95": 1126.2703125,
+        "p99": 1126.6946875,
+        "max": 1126.85546875
+      }
+    },
+    "direct": {
+      "vision_frames": 735,
+      "inference_interval_ms": {
+        "n": 734,
+        "p50": 33.01760007161647,
+        "p95": 123.13360495609233,
+        "p99": 256.5873800183171,
+        "max": 362.71650006528944
+      },
+      "inference_fps": {
+        "n": 734,
+        "p50": 30.28687730723225,
+        "p95": 80.2924346311639,
+        "p99": 93.52211955050528,
+        "max": 98.16047348402022
+      },
+      "stage_ms": {
+        "capture_to_inference": {
+          "n": 735,
+          "p50": 40.45079997740686,
+          "p95": 75.08645000634712,
+          "p99": 134.09509200602758,
+          "max": 321.6594000114128
+        },
+        "yolo": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "mediapipe": {
+          "n": 735,
+          "p50": 12.27659999858588,
+          "p95": 19.361540011595935,
+          "p99": 149.2072620196265,
+          "max": 275.21990006789565
+        },
+        "publish_delay": {
+          "n": 735,
+          "p50": 0.02420006785541773,
+          "p95": 0.033930025529116385,
+          "p99": 0.04445402882993215,
+          "max": 0.07509998977184296
+        },
+        "publish_age": {
+          "n": 735,
+          "p50": 52.97800002153963,
+          "p95": 121.30421998444879,
+          "p99": 261.5462120273149,
+          "max": 341.42539999447763
+        }
+      },
+      "capture_read_ms": {
+        "n": 735,
+        "p50": 31.88529994804412,
+        "p95": 64.37173001468182,
+        "p99": 111.2739259889346,
+        "max": 238.64939995110035
+      },
+      "capture_fps": {
+        "n": 735,
+        "p50": 31.32076531687786,
+        "p95": 580.2686065812097,
+        "p99": 675.4160668122086,
+        "max": 766.4009574464004
+      },
+      "consume_age_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "consume_after_completion_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "fresh": 0,
+      "consumes": 0,
+      "stale_nonzero_safe": [],
+      "stt_status": {
+        "200": 14
+      },
+      "stt_seconds": {
+        "n": 14,
+        "p50": 2.141322549956385,
+        "p95": 2.415027164941421,
+        "p99": 2.526612872927217,
+        "max": 2.554509299923666
+      },
+      "core_cpu_percent": [
+        {
+          "n": 26,
+          "p50": 65.55000000000001,
+          "p95": 78.30000000000001,
+          "p99": 81.325,
+          "max": 82.3
+        },
+        {
+          "n": 26,
+          "p50": 71.9,
+          "p95": 79.925,
+          "p99": 85.625,
+          "max": 87.5
+        },
+        {
+          "n": 26,
+          "p50": 71.7,
+          "p95": 80.475,
+          "p99": 82.825,
+          "max": 83.5
+        },
+        {
+          "n": 26,
+          "p50": 73.2,
+          "p95": 82.475,
+          "p99": 83.375,
+          "max": 83.6
+        },
+        {
+          "n": 26,
+          "p50": 45.8,
+          "p95": 56.375,
+          "p99": 57.3,
+          "max": 57.6
+        },
+        {
+          "n": 26,
+          "p50": 33.8,
+          "p95": 49.35,
+          "p99": 51.425,
+          "max": 51.9
+        },
+        {
+          "n": 26,
+          "p50": 40.0,
+          "p95": 52.625,
+          "p99": 62.325,
+          "max": 65.5
+        },
+        {
+          "n": 26,
+          "p50": 32.45,
+          "p95": 47.6,
+          "p99": 53.525,
+          "max": 55.3
+        },
+        {
+          "n": 26,
+          "p50": 41.25,
+          "p95": 56.275,
+          "p99": 60.425,
+          "max": 61.4
+        },
+        {
+          "n": 26,
+          "p50": 35.8,
+          "p95": 52.5,
+          "p99": 56.0,
+          "max": 57.1
+        },
+        {
+          "n": 26,
+          "p50": 43.2,
+          "p95": 57.075,
+          "p99": 62.5,
+          "max": 64.1
+        },
+        {
+          "n": 26,
+          "p50": 39.5,
+          "p95": 61.1,
+          "p99": 62.525000000000006,
+          "max": 62.7
+        }
+      ],
+      "process_cpu_one_core_percent": {
+        "n": 52,
+        "p50": 178.69271533353296,
+        "p95": 200.45685202294808,
+        "p99": 254.02247449164588,
+        "max": 307.85826696411084
+      },
+      "rss_tree_MiB": {
+        "n": 26,
+        "p50": 1117.30078125,
+        "p95": 1141.576171875,
+        "p99": 1141.693359375,
+        "max": 1141.703125
+      }
+    }
+  },
+  "settings": [
+    {
+      "event": "settings",
+      "mono": 525855.552752,
+      "wall": 1796228134.8941393,
+      "torch_threads": null,
+      "whisper_threads": 2,
+      "torch_actual": 6,
+      "torch_interop": 6,
+      "cv_threads": 12,
+      "config": {
+        "camera": {
+          "index": 0,
+          "width": 640,
+          "height": 480,
+          "backend": "AUTO",
+          "mirror": false
+        },
+        "vision": {
+          "model_path": "models/yolo11n.pt",
+          "model_version": "YOLO11 nano COCO",
+          "tracker": "bytetrack.yaml",
+          "confidence": 0.35,
+          "image_size": 480,
+          "device": "cpu",
+          "gesture_model_path": "models/gesture_recognizer.task",
+          "max_hands": 4
+        },
+        "follow": {
+          "desired_height_ratio": 0.6,
+          "height_deadband": 0.06,
+          "horizontal_deadband": 0.1,
+          "turn_gain": 0.6,
+          "distance_gain": 15.0,
+          "max_linear_cm_s": 5.0,
+          "max_angular_rad_s": 0.5,
+          "linear_accel_cm_s2": 5.0,
+          "angular_accel_rad_s2": 0.8,
+          "filter_alpha": 0.4,
+          "size_min": 0.15,
+          "size_max": 0.9,
+          "size_jump_ratio": 0.5,
+          "center_jump_ratio": 0.45,
+          "overlap_iou": 0.1,
+          "forward_sign": 1,
+          "turn_sign": -1,
+          "distance_step": 0.08
+        },
+        "gesture": {
+          "confidence": 0.75,
+          "hold_s": 0.6,
+          "min_frames": 3,
+          "max_gap_s": 0.25,
+          "release_s": 0.3,
+          "mapping": {
+            "Open_Palm": "RESUME",
+            "Closed_Fist": "PAUSE",
+            "Thumb_Up": "CLOSER",
+            "Thumb_Down": "FARTHER"
+          }
+        },
+        "safety": {
+          "perception_timeout_s": 0.35,
+          "telemetry_timeout_s": 0.7,
+          "person_confidence": 0.35,
+          "require_radar": false
+        },
+        "communication": {
+          "host": "",
+          "command_port": 8888,
+          "telemetry_port": 8889,
+          "send_period_s": 0.05,
+          "signs_verified": false,
+          "wheel_radius_cm": 2.9,
+          "hardware_profile": "BREADBOARD"
+        },
+        "radar": {
+          "source_ip": "",
+          "timeout_s": 0.3
+        },
+        "motor_test": {
+          "linear_cm_s": 2.5,
+          "angular_rad_s": 0.2,
+          "duration_s": 0.8,
+          "max_duration_s": 2.0,
+          "send_period_s": 0.1,
+          "ui_lease_s": 0.25,
+          "telemetry_timeout_s": 0.5,
+          "stop_feedback_timeout_s": 2.0,
+          "body_radius_cm": 9.0,
+          "min_encoder_delta": 2,
+          "min_wheel_speed_cm_s": 0.3
+        }
+      }
+    }
+  ],
+  "events": 4907,
+  "control_period_ms": {
+    "n": 502,
+    "p50": 58.19414998404682,
+    "p95": 104.36616998631506,
+    "p99": 141.69031504541636,
+    "max": 183.94620006438345
+  },
+  "control_work_ms": {
+    "n": 503,
+    "p50": 0.2410999732092023,
+    "p95": 0.48888999735936506,
+    "p99": 0.7838960341177884,
+    "max": 2.827000105753541
+  },
+  "lock_wait_ms": {
+    "n": 3384,
+    "p50": 0.003500026650726795,
+    "p95": 0.01309998333454132,
+    "p99": 0.08683896274306002,
+    "max": 3.0356000643223524
+  },
+  "heartbeat_rtt_ms": {
+    "n": 638,
+    "p50": 3.4702499979175627,
+    "p95": 88.32556498236954,
+    "p99": 180.8682299999054,
+    "max": 254.34430001769215
+  },
+  "heartbeat_probe_interval_ms": {
+    "n": 637,
+    "p50": 98.58109999913722,
+    "p95": 212.47644000686702,
+    "p99": 294.5829639676956,
+    "max": 360.6820999411866
+  },
+  "heartbeat_http": {
+    "200": 638
+  },
+  "server_exceptions": [],
+  "control_errors": [
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError",
+    "CONTROL_SUPERVISOR_FAILED: KeyError"
+  ],
+  "browser_heartbeat": {
+    "n": 0,
+    "interval_ms": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null
+    }
+  },
+  "operator_updated": {
+    "n": 0,
+    "interval_ms": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null
+    }
+  },
+  "mock_tx": {
+    "n": 0,
+    "interval_ms": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null
+    }
+  },
+  "mock_rx": {
+    "n": 0,
+    "interval_ms": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null
+    }
+  },
+  "mock_stop": {
+    "n": 0,
+    "interval_ms": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null
+    },
+    "rtt_ms": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null
+    }
+  },
+  "display": {
+    "n": 0,
+    "interval_ms": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null
+    },
+    "fps": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null
+    }
+  },
+  "end": [
+    {
+      "event": "trial_end",
+      "mono": 525928.9779534,
+      "wall": 1796228208.3193388,
+      "elapsed": 62.770139100030065,
+      "stt": 24
+    }
+  ],
+  "closed": [
+    {
+      "event": "closed",
+      "mono": 525929.9800962,
+      "wall": 1796228209.3214824,
+      "actions": {
+        "operator_heartbeat": 735,
+        "camera_power": 1,
+        "agent_message": 24
+      },
+      "audit_blocks": {
+        "external_TCP": 20
+      },
+      "client_none": true,
+      "executing": false
+    }
+  ]
+}

@@ -4,16 +4,23 @@ from python_controller.models import PersonObservation
 
 class PersonDetector:
     def __init__(self, config):
+        import torch
         from ultralytics import YOLO
         path = Path(config['model_path'])
         if not path.is_file():
             raise FileNotFoundError(f'Missing YOLO weights: {path}. Run python scripts/download_models.py')
-        self.model, self.c = YOLO(str(path)), config
+        self.c=config
+        self.device=config['device']
+        if self.device == 'cpu':
+            torch.set_num_threads(2)
+            # A device object prevents Ultralytics from resetting the measured CPU budget.
+            self.device=torch.device('cpu')
+        self.model=YOLO(str(path))
 
     def detect(self, image, timestamp):
         results = self.model.track(image,persist=True,tracker=self.c['tracker'],classes=[0],
                                   conf=self.c['confidence'],imgsz=self.c['image_size'],
-                                  device=self.c['device'],verbose=False)
+                                  device=self.device,verbose=False)
         boxes = results[0].boxes
         if boxes is None or boxes.id is None:
             return ()

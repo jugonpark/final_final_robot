@@ -1,0 +1,39 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+____ test_shared_server_queues_browser_connections_before_http_loop_starts ____
+
+    def test_shared_server_queues_browser_connections_before_http_loop_starts():
+        from python_controller.web_dashboard import bind_shared_web
+        with socket.socket() as reservation:
+            reservation.bind(('127.0.0.1',0))
+            port=reservation.getsockname()[1]
+        web=SimpleNamespace(voice=SimpleNamespace(status=lambda:{'status':'ready'}))
+        clients=[];errors=[];statuses=[]
+        with bind_shared_web(port) as server:
+            server.RequestHandlerClass=handler(web,port)
+            try:
+                # Qt initialization can precede serve_forever; a browser opens several sockets at once.
+                for _ in range(8):
+                    connection=HTTPConnection('127.0.0.1',port,timeout=.4)
+                    clients.append(connection)
+                    try:connection.request('GET','/api/voice/status')
+                    except OSError as exc:errors.append(type(exc).__name__)
+            finally:
+                worker=Thread(target=server.serve_forever,daemon=True);worker.start()
+                for connection in clients:
+                    if connection.sock:
+                        try:
+                            response=connection.getresponse();statuses.append(response.status);response.read()
+                        except OSError:pass
+                    connection.close()
+                server.shutdown();worker.join(2)
+>       assert errors==[]
+E       AssertionError: assert ['TimeoutErro...TimeoutError'] == []
+E         
+E         Left contains 3 more items, first extra item: 'TimeoutError'
+E         Use -v to get more diff
+
+tests\test_voice_api.py:47: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_voice_api.py::test_shared_server_queues_browser_connections_before_http_loop_starts
+1 failed, 33 deselected in 2.37s

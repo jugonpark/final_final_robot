@@ -15,7 +15,8 @@ from PySide6.QtWidgets import (QApplication,QMainWindow,QWidget,QVBoxLayout,QHBo
     QMessageBox,QTableWidget,QTableWidgetItem,QHeaderView,QComboBox,QPlainTextEdit,QProgressBar,QDoubleSpinBox,QSpinBox,QSizePolicy)
 
 from python_controller.control.hand_drive import DEFAULT_MAPPING, DIRECTIONS, HandDrive
-from python_controller.dashboard_runtime import DashboardEngine,VisionStream,PreviewStream
+from python_controller.dashboard_runtime import DashboardEngine,PreviewStream
+from python_controller.vision.process_stream import ProcessVisionStream as VisionStream
 from python_controller.monitoring import motor_feedback
 from python_controller.visualization.korean import ko,add_choices,MEANINGS,movement_block
 from python_controller.visualization.natural_control import NaturalControlPanel

@@ -1,0 +1,75 @@
+{
+  "scope": "ACTUAL mic and Windows/Chrome speech; REAL local STT; SIMULATED dashboard/control; no robot",
+  "raw_microphone_saved": false,
+  "audio_inputs": [
+    {
+      "label": "기본값 - Microphone Array(4- SoundWire Audio)",
+      "kind": "audioinput"
+    },
+    {
+      "label": "커뮤니케이션 - Microphone Array(4- SoundWire Audio)",
+      "kind": "audioinput"
+    },
+    {
+      "label": "Microphone Array(4- SoundWire Audio)",
+      "kind": "audioinput"
+    }
+  ],
+  "recording_started": true,
+  "meter": {
+    "samples": 30,
+    "min": 0,
+    "max": 1,
+    "mean": 0.10091539738396592
+  },
+  "tracks_ended": true,
+  "korean_voices": [
+    {
+      "name": "Microsoft Heami - Korean (Korean)",
+      "lang": "ko-KR",
+      "localService": true
+    }
+  ],
+  "tts_events": [
+    {
+      "type": "start",
+      "error": null,
+      "at": 17089.30000001192
+    },
+    {
+      "type": "end",
+      "error": null,
+      "at": 20659.5
+    }
+  ],
+  "denied_permission": {
+    "name": "NotAllowedError"
+  },
+  "interactive_submission_received": true,
+  "human_reference": "UNVERIFIED until user confirms spoken phrase",
+  "no_approval_or_motor_actions": true,
+  "command_counts": {
+    "operator_heartbeat": 2351
+  },
+  "stt": [
+    {
+      "kind": "automatic environment, reference unknown",
+      "http": 200,
+      "status": "ready",
+      "text_characters": 8
+    },
+    {
+      "kind": "interactive microphone, prompted reference not verbally confirmed",
+      "http": 200,
+      "status": "ready",
+      "text_characters": 12,
+      "text": "앞으로 10cm 이동해"
+    }
+  ],
+  "actual_browser_heartbeat": {
+    "n": 2351,
+    "median_interval_ms": 98.46765000838786,
+    "max_interval_ms": 374.02230000589043,
+    "scope": "browser-only probe with simulated state/control and real microphone/STT"
+  }
+}

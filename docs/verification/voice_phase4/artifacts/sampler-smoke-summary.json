@@ -1,0 +1,96 @@
+{
+  "errors": [],
+  "primary": [
+    {
+      "index": 1,
+      "mode": "follow",
+      "model": "small",
+      "case": "ko-01.wav",
+      "reference": "앞으로 10센티미터 이동해.",
+      "http": 200,
+      "seconds": 12.61519889999181,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 이동해"
+      }
+    }
+  ],
+  "required_seconds": 45,
+  "loads": [
+    {
+      "attempt": 1,
+      "seconds": 0.6873725999612361,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "console_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:50868/",
+          "start": 527677.762982,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 10.233000037260354
+        },
+        {
+          "url": "http://127.0.0.1:50868/voice.js",
+          "start": 527677.784506,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:50868/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 248.38999996427447
+        },
+        {
+          "url": "http://127.0.0.1:50868/app.js",
+          "start": 527677.78475,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:50868/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 254.6279999660328
+        }
+      ]
+    }
+  ],
+  "operator_expiry": {
+    "before_until": 527710.1787967,
+    "operator_ready": false,
+    "operator_until_cleared": true,
+    "estop_latched": true,
+    "active": false,
+    "armed": false,
+    "reason": "EMERGENCY_STOP"
+  },
+  "elapsed_seconds": 45.19743229995947,
+  "source_hashes_match": true,
+  "control_error": null,
+  "motion_command_attempts": 0,
+  "mock_release": {
+    "host": "127.0.0.1",
+    "socket_closed": true,
+    "active_control_mode": "DIRECT_CONTROL",
+    "controller_owner": "DIRECT_CONTROL",
+    "tx_session_id": 184823719,
+    "tx_seq": 224,
+    "rx_session_id": 184823719,
+    "boot_id": 42,
+    "last_seq": 224,
+    "telemetry_state": "STOPPED",
+    "fault": "NONE",
+    "session_mismatch_reason": null,
+    "stop_sent": true,
+    "stop_verified": true
+  }
+}

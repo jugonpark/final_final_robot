@@ -1,0 +1,72 @@
+{
+  "scope": "cross-process monotonic alignment; nearest arrival is evidence, not a request-id match; persistent browser CDP request ids were not recorded",
+  "failures": [
+    {
+      "browser_start": 529117.6488346,
+      "browser_ms": 723.3000000119209,
+      "error": "TimeoutError: signal timed out",
+      "nearest_browser_arrival_offset_ms": -59.77930000517517,
+      "control_responses_during_timeout": 7,
+      "server_handler_max_ms_during_timeout": 11.722899973392487,
+      "statuses": [
+        200
+      ]
+    },
+    {
+      "browser_start": 529118.4492346001,
+      "browser_ms": 705.1999999880791,
+      "error": "TimeoutError: signal timed out",
+      "nearest_browser_arrival_offset_ms": -860.1793000707403,
+      "control_responses_during_timeout": 7,
+      "server_handler_max_ms_during_timeout": 13.069399981759489,
+      "statuses": [
+        200
+      ]
+    },
+    {
+      "browser_start": 529416.6483346,
+      "browser_ms": 729.3000000119209,
+      "error": "TimeoutError: signal timed out",
+      "nearest_browser_arrival_offset_ms": -49.619400058873,
+      "control_responses_during_timeout": 7,
+      "server_handler_max_ms_during_timeout": 23.143799975514412,
+      "statuses": [
+        200
+      ]
+    },
+    {
+      "browser_start": 529417.4481346,
+      "browser_ms": 707,
+      "error": "TimeoutError: signal timed out",
+      "nearest_browser_arrival_offset_ms": -849.4193999795243,
+      "control_responses_during_timeout": 7,
+      "server_handler_max_ms_during_timeout": 22.316699963994324,
+      "statuses": [
+        200
+      ]
+    },
+    {
+      "browser_start": 529460.6501346,
+      "browser_ms": 703.4000000357628,
+      "error": "TimeoutError: signal timed out",
+      "nearest_browser_arrival_offset_ms": -66.35259999893606,
+      "control_responses_during_timeout": 7,
+      "server_handler_max_ms_during_timeout": 14.463900006376207,
+      "statuses": [
+        200
+      ]
+    },
+    {
+      "browser_start": 529461.4496346,
+      "browser_ms": 705.1999999880791,
+      "error": "TimeoutError: signal timed out",
+      "nearest_browser_arrival_offset_ms": -865.8525999635458,
+      "control_responses_during_timeout": 7,
+      "server_handler_max_ms_during_timeout": 12.280700029805303,
+      "statuses": [
+        200
+      ]
+    }
+  ],
+  "conclusion": "Cause not fully established; do not raise the 700ms timeout. Server remained responsive to other requests. Requires browser network/CDP trace in a further reproduction."
+}

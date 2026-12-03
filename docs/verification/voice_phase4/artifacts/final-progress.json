@@ -1,0 +1,10 @@
+{
+  "elapsed_seconds": 672.5863254000433,
+  "primary": 100,
+  "loads": 100,
+  "errors": [],
+  "mode": "follow",
+  "url": "http://127.0.0.1:50560",
+  "human_ready": true,
+  "control_error": null
+}

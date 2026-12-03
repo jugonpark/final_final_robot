@@ -1,0 +1,22 @@
+{
+  "exit_code": 1,
+  "passed": 462,
+  "failed": 1,
+  "skipped": 1,
+  "subtests_passed": 505,
+  "seconds": 139.55,
+  "new_voice": {
+    "test_voice": {
+      "count": 19,
+      "failed": 0
+    },
+    "test_voice_api": {
+      "count": 33,
+      "failed": 0
+    },
+    "test_voice_assets": {
+      "count": 1,
+      "failed": 0
+    }
+  }
+}

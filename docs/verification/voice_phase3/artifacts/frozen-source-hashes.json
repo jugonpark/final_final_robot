@@ -1,0 +1,11 @@
+{
+  "python_controller/web_dashboard.py": "cd263add9fbe7bd31e2e5926ae14b24361044040d8625daad640c00f7d41c2a2",
+  "python_controller/voice/voice_service.py": "544bf59431e35d65333c2802daa5313b407207e48295995a4a2cd06288d512cb",
+  "python_controller/voice/transcriber.py": "887b92f043f6b935f5a65bac422acf8a1948204d35595d14b7afc8b29fde0677",
+  "python_controller/web/voice.js": "068a08efe69bb30b088076505d3bb6c0fbb4476eaae8c4cc1c059450b5fb660a",
+  "python_controller/web/app.js": "f30c48ac009d557390baf9e85076c3ac370154146772aeb2ca32b8f97e3c49bb",
+  "python_controller/control/safety_supervisor.py": "03f8baea70623a292ea241e5e2a86dc993d5394e335e34dedc615f0984779c57",
+  "python_controller/execution/control_lease.py": "d716e426cf080adcdda4d5ac8052cf8f5a83e00a56968ecf49cf91d7f8dd143f",
+  "tests/test_voice.py": "e19e41171d599110bb86a37db57f70faec18ac2b1d05899f7272ef630a1e9e41",
+  "tests/test_voice_api.py": "50304f0b1a1e6abf227f333db9824baabc4c9f364055894cff57913519545534"
+}

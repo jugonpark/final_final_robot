@@ -1,0 +1,10 @@
+[
+  {"id":1,"reference":"앞으로 10센티미터 이동해","expected_directions":["forward"],"expected_numbers":["10"],"expected_units":["cm"],"kind":"movement"},
+  {"id":2,"reference":"뒤로 15센티미터 가","expected_directions":["backward"],"expected_numbers":["15"],"expected_units":["cm"],"kind":"movement"},
+  {"id":3,"reference":"왼쪽으로 5센티미터 가","expected_directions":["left"],"expected_numbers":["5"],"expected_units":["cm"],"kind":"movement"},
+  {"id":4,"reference":"앞으로 10센티미터 가고 뒤로 5센티미터 가","expected_directions":["forward","backward"],"expected_numbers":["10","5"],"expected_units":["cm","cm"],"expected_order":["forward:10:cm","backward:5:cm"],"kind":"movement"},
+  {"id":5,"reference":"정지하지 마","expected_negation_fragments":["정지","하지마"],"kind":"negation"},
+  {"id":6,"reference":"앞으로 가지 마","expected_directions":["forward"],"expected_negation_fragments":["앞으로","가지마"],"kind":"negation"},
+  {"id":7,"reference":"현재 로봇 상태 알려줘","kind":"status_question"},
+  {"id":8,"reference":"카메라는 어떻게 사용해","kind":"general_question"}
+]

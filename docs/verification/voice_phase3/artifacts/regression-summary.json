@@ -1,0 +1,26 @@
+{
+  "exit_code": 1,
+  "pytest_summary": "1 failed, 469 passed, 1 skipped, 1 warning, 505 subtests passed in 131.37s (0:02:11)",
+  "failed_tests": [
+    {
+      "class": "tests.test_firmware.FirmwareTests",
+      "name": "test_reference_provenance_and_no_copied_credentials",
+      "message": "AssertionError: True is not false"
+    }
+  ],
+  "new_voice_tests": 57,
+  "new_evaluation_tests": 3,
+  "baseline": "462 passed, 1 failed, 1 skipped, 505 subtests passed in 120.15s",
+  "xml_counts": [
+    {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "1",
+      "skipped": "1",
+      "tests": "976",
+      "time": "131.352",
+      "timestamp": "2026-12-02T21:57:50.780372+09:00",
+      "hostname": "jugon"
+    }
+  ]
+}

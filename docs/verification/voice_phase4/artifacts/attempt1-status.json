@@ -1,0 +1,8 @@
+{
+  "status": "ABORTED_INVALID_NOT_30MIN_PASS",
+  "reason": "camera viewing lease expired; instrumentation Windows resource queries blocked controller interpreter",
+  "first_off_seconds_after_start": 187.05306770000607,
+  "observed_seconds": 678.7095001999987,
+  "partial_json_lines": 0,
+  "scope": "preserve original data; exclude from accepted 1800-second result; contains 3 separately confirmed human microphone results"
+}

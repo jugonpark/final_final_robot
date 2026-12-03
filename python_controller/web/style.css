@@ -259,3 +259,33 @@ details .card-body,.archive-detail{overflow-wrap:anywhere}
   .examples{gap:4px}
 }
 @media(prefers-reduced-motion:reduce){button{transition:none}}
+
+.voice-toolbar,.voice-test-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.voice-toolbar button{min-height:34px;padding:5px 9px;font-size:12px}
+.voice-time{font-size:12px;font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap}
+.voice-toolbar meter,.voice-test-row meter{width:56px;min-width:36px;height:10px;accent-color:var(--cyan)}
+.voice-status,.voice-hint{font-size:12px;overflow-wrap:anywhere}
+.voice-status[data-state=RECORDING]{color:var(--cyan)}
+.voice-status[data-state=ERROR]{color:#ffb0b9}
+.voice-status[data-state=TRANSCRIBING]{color:var(--warning)}
+.voice-result-review{display:grid;gap:8px;max-height:190px;overflow:auto;font-size:12px}
+.voice-result-review button{justify-self:start;min-height:34px}
+.voice-result-review textarea{width:100%;min-width:0;resize:vertical;max-height:100px;background:var(--app);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px;font:inherit}
+.voice-settings{margin:16px 0}
+.voice-settings-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.voice-settings-group{display:grid;align-content:start;gap:8px;min-width:0}
+.voice-settings-group label{font-weight:700}
+.voice-settings-group p{font-size:12px;overflow-wrap:anywhere}
+.voice-settings-group>button{justify-self:start}
+.voice-settings-group select{width:100%;min-width:0}
+.voice-toggle{display:flex;align-items:center;gap:8px;min-height:36px}
+.voice-toggle input{width:18px;flex:none;margin:0;accent-color:var(--cyan)}
+.voice-settings-group input[type=range]{padding:0;accent-color:var(--cyan);min-height:30px}
+.voice-settings select:focus-visible,.voice-result-review textarea:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.conversation{height:clamp(380px,calc(100dvh - 380px),770px)}
+.conversation .compose{gap:6px}
+.chat-header{flex-wrap:wrap;gap:8px 12px}
+.chat-header h2,.chat-mode{white-space:nowrap}
+#clear-chat{margin-left:auto}
+@media(max-width:1050px){.mission-layout{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.voice-settings-grid{grid-template-columns:minmax(0,1fr)}}

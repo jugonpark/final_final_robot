@@ -1,0 +1,120 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+______ test_dead_idle_worker_recovers_first_request_without_status_poll _______
+
+self = <python_controller.voice.voice_service.VoiceService object at 0x0000021C8B040EC0>
+raw = b'audio', model = 'small', timeout_s = None
+
+    def transcribe(self, raw, model='small', *, timeout_s=None):
+        validate_request(raw, model)
+        if self._closed.is_set():
+            raise VoiceError('CLOSED')
+        if not self._slot.acquire(blocking=False):
+            raise VoiceError('BUSY')
+        release = True
+        try:
+            ready = self._readiness(model) if self._readiness else model_status(self.model_root, model)['ready']
+            if not ready:
+                raise VoiceError('NOT_READY')
+            deadline = monotonic() + (self.timeout_s if timeout_s is None else min(timeout_s, self.timeout_s))
+            process, pipe, memory = self._start()
+            token = uuid4().hex
+            with self._lifecycle:
+                if self._closed.is_set():
+                    raise VoiceError('CLOSED')
+                memory.buf[:len(raw)] = raw
+                # Only this small descriptor uses IPC. Audio never blocks a pipe send.
+>               pipe.send((token, len(raw), model))
+
+python_controller\voice\voice_service.py:124: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+..\..\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py:211: in send
+    self._send_bytes(_ForkingPickler.dumps(obj))
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <multiprocessing.connection.PipeConnection object at 0x0000021CA23A92B0>
+buf = <memory at 0x0000021CA23F8A00>
+
+    def _send_bytes(self, buf):
+        if self._send_ov is not None:
+            # A connection should only be used by a single thread
+            raise ValueError("concurrent send_bytes() calls "
+                             "are not supported")
+>       ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       BrokenPipeError: [WinError 232] 파이프가 닫히는 중입니다
+
+..\..\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py:294: BrokenPipeError
+
+The above exception was the direct cause of the following exception:
+
+    def test_dead_idle_worker_recovers_first_request_without_status_poll():
+        with service(timeout_s=10) as current:
+            current.transcribe(b'audio')
+            current._process.terminate()
+            current._process.join(2)
+>           assert current.transcribe(b'audio')['status']=='ready'
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_voice.py:292: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <python_controller.voice.voice_service.VoiceService object at 0x0000021C8B040EC0>
+raw = b'audio', model = 'small', timeout_s = None
+
+    def transcribe(self, raw, model='small', *, timeout_s=None):
+        validate_request(raw, model)
+        if self._closed.is_set():
+            raise VoiceError('CLOSED')
+        if not self._slot.acquire(blocking=False):
+            raise VoiceError('BUSY')
+        release = True
+        try:
+            ready = self._readiness(model) if self._readiness else model_status(self.model_root, model)['ready']
+            if not ready:
+                raise VoiceError('NOT_READY')
+            deadline = monotonic() + (self.timeout_s if timeout_s is None else min(timeout_s, self.timeout_s))
+            process, pipe, memory = self._start()
+            token = uuid4().hex
+            with self._lifecycle:
+                if self._closed.is_set():
+                    raise VoiceError('CLOSED')
+                memory.buf[:len(raw)] = raw
+                # Only this small descriptor uses IPC. Audio never blocks a pipe send.
+                pipe.send((token, len(raw), model))
+            while True:
+                if self._closed.is_set():
+                    raise VoiceError('CLOSED')
+                remaining = deadline - monotonic()
+                if remaining <= 0:
+                    raise VoiceError('TIMEOUT')
+                if pipe.poll(min(.05, remaining)):
+                    response_token, result = pipe.recv()
+                    with self._lifecycle:
+                        if self._memory is not None:
+                            self._memory.buf[:len(raw)] = b'\0' * len(raw)
+                    if response_token != token or monotonic() > deadline:
+                        raise VoiceError('TIMEOUT')
+                    if result.get('status') == 'error':
+                        raise VoiceError(result.get('code', 'MODEL_ERROR'))
+                    text = result.get('text')
+                    if not isinstance(text, str) or not 0 < len(text.strip()) <= 350:
+                        raise VoiceError('MODEL_ERROR')
+                    return {'status': 'ready', 'text': text}
+                if not process.is_alive():
+                    raise VoiceError('MODEL_ERROR')
+        except VoiceError as exc:
+            if exc.code in ('TIMEOUT', 'CLOSED', 'MODEL_ERROR'):
+                release = self._stop()
+            raise
+        except (EOFError, OSError, ValueError) as exc:
+            release = self._stop()
+>           raise VoiceError('CLOSED' if self._closed.is_set() else 'MODEL_ERROR') from exc
+E           python_controller.voice.transcriber.VoiceError: 음성을 인식하지 못했습니다. 모델 준비 상태를 확인해 주세요.
+
+python_controller\voice\voice_service.py:152: VoiceError
+=========================== short test summary info ===========================
+FAILED tests/test_voice.py::test_dead_idle_worker_recovers_first_request_without_status_poll
+1 failed, 21 deselected in 1.54s
+Exception ignored in: <_io.BytesIO object at 0x0000021CA241AAC0>
+BufferError: Existing exports of data: object cannot be re-sized

@@ -1,0 +1,176 @@
+FFFFFF                                                                   [100%]
+================================== FAILURES ===================================
+_________ test_shutdown_stops_engine_before_waiting_for_voice_cleanup _________
+
+    def test_shutdown_stops_engine_before_waiting_for_voice_cleanup():
+        from python_controller.config import load_config
+        from python_controller.web_dashboard import run_web_dashboard
+        events, results = [], []
+        entered, release = Event(), Event()
+        def close_voice():
+            events.append('voice.close')
+            entered.set()
+            assert release.wait(3)
+        with shutdown_console(events) as (engine, web):
+            web.voice.close.side_effect = close_voice
+            job = Thread(target=lambda: results.append(run_web_dashboard(load_config())))
+            job.start()
+            try:
+                assert entered.wait(2)
+>               assert events[:2] == ['ESTOP', 'engine.close']
+E               AssertionError: assert ['voice.close'] == ['ESTOP', 'engine.close']
+E                 
+E                 At index 0 diff: 'voice.close' != 'ESTOP'
+E                 Right contains one more item: 'engine.close'
+E                 Use -v to get more diff
+
+tests\test_voice_api.py:211: AssertionError
+---------------------------- Captured stdout call -----------------------------
+D.I.G. Web �� http://127.0.0.1:8765/
+_ test_shutdown_cleanup_failure_never_skips_stop_engine_or_other_resources[ESTOP] _
+
+failure = 'ESTOP'
+
+    @pytest.mark.parametrize('failure', ['ESTOP', 'engine.close', 'camera.close', 'agent.close', 'voice.close'])
+    def test_shutdown_cleanup_failure_never_skips_stop_engine_or_other_resources(failure):
+        from python_controller.config import load_config
+        from python_controller.web_dashboard import run_web_dashboard
+        events = []
+        with shutdown_console(events) as (engine, web):
+            target = {'ESTOP': engine.request, 'engine.close': engine.close, 'camera.close': web.close_camera,
+                      'agent.close': web.agent.close, 'voice.close': web.voice.close}[failure]
+            def fail(*args):
+                events.append(failure)
+                raise RuntimeError(failure)
+            target.side_effect = fail
+            with pytest.raises(RuntimeError, match=failure):
+                run_web_dashboard(load_config())
+>           assert events == ['ESTOP', 'engine.close', 'camera.close', 'agent.close', 'voice.close']
+E           AssertionError: assert ['voice.close', 'ESTOP'] == ['ESTOP', 'en...'voice.close']
+E             
+E             At index 0 diff: 'voice.close' != 'ESTOP'
+E             Right contains 3 more items, first extra item: 'camera.close'
+E             Use -v to get more diff
+
+tests\test_voice_api.py:235: AssertionError
+---------------------------- Captured stdout call -----------------------------
+D.I.G. Web �� http://127.0.0.1:8765/
+_ test_shutdown_cleanup_failure_never_skips_stop_engine_or_other_resources[engine.close] _
+
+failure = 'engine.close'
+
+    @pytest.mark.parametrize('failure', ['ESTOP', 'engine.close', 'camera.close', 'agent.close', 'voice.close'])
+    def test_shutdown_cleanup_failure_never_skips_stop_engine_or_other_resources(failure):
+        from python_controller.config import load_config
+        from python_controller.web_dashboard import run_web_dashboard
+        events = []
+        with shutdown_console(events) as (engine, web):
+            target = {'ESTOP': engine.request, 'engine.close': engine.close, 'camera.close': web.close_camera,
+                      'agent.close': web.agent.close, 'voice.close': web.voice.close}[failure]
+            def fail(*args):
+                events.append(failure)
+                raise RuntimeError(failure)
+            target.side_effect = fail
+            with pytest.raises(RuntimeError, match=failure):
+                run_web_dashboard(load_config())
+>           assert events == ['ESTOP', 'engine.close', 'camera.close', 'agent.close', 'voice.close']
+E           AssertionError: assert ['voice.close...engine.close'] == ['ESTOP', 'en...'voice.close']
+E             
+E             At index 0 diff: 'voice.close' != 'ESTOP'
+E             Right contains 2 more items, first extra item: 'agent.close'
+E             Use -v to get more diff
+
+tests\test_voice_api.py:235: AssertionError
+---------------------------- Captured stdout call -----------------------------
+D.I.G. Web �� http://127.0.0.1:8765/
+_ test_shutdown_cleanup_failure_never_skips_stop_engine_or_other_resources[camera.close] _
+
+failure = 'camera.close'
+
+    @pytest.mark.parametrize('failure', ['ESTOP', 'engine.close', 'camera.close', 'agent.close', 'voice.close'])
+    def test_shutdown_cleanup_failure_never_skips_stop_engine_or_other_resources(failure):
+        from python_controller.config import load_config
+        from python_controller.web_dashboard import run_web_dashboard
+        events = []
+        with shutdown_console(events) as (engine, web):
+            target = {'ESTOP': engine.request, 'engine.close': engine.close, 'camera.close': web.close_camera,
+                      'agent.close': web.agent.close, 'voice.close': web.voice.close}[failure]
+            def fail(*args):
+                events.append(failure)
+                raise RuntimeError(failure)
+            target.side_effect = fail
+            with pytest.raises(RuntimeError, match=failure):
+                run_web_dashboard(load_config())
+>           assert events == ['ESTOP', 'engine.close', 'camera.close', 'agent.close', 'voice.close']
+E           AssertionError: assert ['voice.close...camera.close'] == ['ESTOP', 'en...'voice.close']
+E             
+E             At index 0 diff: 'voice.close' != 'ESTOP'
+E             Right contains one more item: 'voice.close'
+E             Use -v to get more diff
+
+tests\test_voice_api.py:235: AssertionError
+---------------------------- Captured stdout call -----------------------------
+D.I.G. Web �� http://127.0.0.1:8765/
+_ test_shutdown_cleanup_failure_never_skips_stop_engine_or_other_resources[agent.close] _
+
+failure = 'agent.close'
+
+    @pytest.mark.parametrize('failure', ['ESTOP', 'engine.close', 'camera.close', 'agent.close', 'voice.close'])
+    def test_shutdown_cleanup_failure_never_skips_stop_engine_or_other_resources(failure):
+        from python_controller.config import load_config
+        from python_controller.web_dashboard import run_web_dashboard
+        events = []
+        with shutdown_console(events) as (engine, web):
+            target = {'ESTOP': engine.request, 'engine.close': engine.close, 'camera.close': web.close_camera,
+                      'agent.close': web.agent.close, 'voice.close': web.voice.close}[failure]
+            def fail(*args):
+                events.append(failure)
+                raise RuntimeError(failure)
+            target.side_effect = fail
+            with pytest.raises(RuntimeError, match=failure):
+                run_web_dashboard(load_config())
+>           assert events == ['ESTOP', 'engine.close', 'camera.close', 'agent.close', 'voice.close']
+E           AssertionError: assert ['voice.close...'agent.close'] == ['ESTOP', 'en...'voice.close']
+E             
+E             At index 0 diff: 'voice.close' != 'ESTOP'
+E             Use -v to get more diff
+
+tests\test_voice_api.py:235: AssertionError
+---------------------------- Captured stdout call -----------------------------
+D.I.G. Web �� http://127.0.0.1:8765/
+_ test_shutdown_cleanup_failure_never_skips_stop_engine_or_other_resources[voice.close] _
+
+failure = 'voice.close'
+
+    @pytest.mark.parametrize('failure', ['ESTOP', 'engine.close', 'camera.close', 'agent.close', 'voice.close'])
+    def test_shutdown_cleanup_failure_never_skips_stop_engine_or_other_resources(failure):
+        from python_controller.config import load_config
+        from python_controller.web_dashboard import run_web_dashboard
+        events = []
+        with shutdown_console(events) as (engine, web):
+            target = {'ESTOP': engine.request, 'engine.close': engine.close, 'camera.close': web.close_camera,
+                      'agent.close': web.agent.close, 'voice.close': web.voice.close}[failure]
+            def fail(*args):
+                events.append(failure)
+                raise RuntimeError(failure)
+            target.side_effect = fail
+            with pytest.raises(RuntimeError, match=failure):
+                run_web_dashboard(load_config())
+>           assert events == ['ESTOP', 'engine.close', 'camera.close', 'agent.close', 'voice.close']
+E           AssertionError: assert ['voice.close'] == ['ESTOP', 'en...'voice.close']
+E             
+E             At index 0 diff: 'voice.close' != 'ESTOP'
+E             Right contains 4 more items, first extra item: 'engine.close'
+E             Use -v to get more diff
+
+tests\test_voice_api.py:235: AssertionError
+---------------------------- Captured stdout call -----------------------------
+D.I.G. Web �� http://127.0.0.1:8765/
+=========================== short test summary info ===========================
+FAILED tests/test_voice_api.py::test_shutdown_stops_engine_before_waiting_for_voice_cleanup
+FAILED tests/test_voice_api.py::test_shutdown_cleanup_failure_never_skips_stop_engine_or_other_resources[ESTOP]
+FAILED tests/test_voice_api.py::test_shutdown_cleanup_failure_never_skips_stop_engine_or_other_resources[engine.close]
+FAILED tests/test_voice_api.py::test_shutdown_cleanup_failure_never_skips_stop_engine_or_other_resources[camera.close]
+FAILED tests/test_voice_api.py::test_shutdown_cleanup_failure_never_skips_stop_engine_or_other_resources[agent.close]
+FAILED tests/test_voice_api.py::test_shutdown_cleanup_failure_never_skips_stop_engine_or_other_resources[voice.close]
+6 failed, 27 deselected in 1.20s

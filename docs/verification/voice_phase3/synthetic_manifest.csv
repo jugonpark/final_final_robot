@@ -1,0 +1,15 @@
+﻿case_id,audio,reference,source_kind,speaker_id,speech_rate,mic_distance_cm,noise,expected_directions,expected_numbers,expected_units,expected_order,expected_negation_fragments
+ko-01.wav,../../../.tmp/voice-phase2/tts/ko-01.wav,앞으로 10센티미터 이동해.,synthetic_heami,windows_heami,SAPI_default,N/A,generated_clean,"[""forward""]","[""10""]","[""cm""]",[],[]
+ko-02.wav,../../../.tmp/voice-phase2/tts/ko-02.wav,뒤로 15센티미터 이동해.,synthetic_heami,windows_heami,SAPI_default,N/A,generated_clean,"[""backward""]","[""15""]","[""cm""]",[],[]
+ko-03.wav,../../../.tmp/voice-phase2/tts/ko-03.wav,왼쪽으로 20센티미터 가.,synthetic_heami,windows_heami,SAPI_default,N/A,generated_clean,"[""left""]","[""20""]","[""cm""]",[],[]
+ko-04.wav,../../../.tmp/voice-phase2/tts/ko-04.wav,오른쪽으로 5센티미터 가.,synthetic_heami,windows_heami,SAPI_default,N/A,generated_clean,"[""right""]","[""5""]","[""cm""]",[],[]
+ko-05.wav,../../../.tmp/voice-phase2/tts/ko-05.wav,앞으로 10센티미터 가고 뒤로 5센티미터 가.,synthetic_heami,windows_heami,SAPI_default,N/A,generated_clean,"[""forward"", ""backward""]","[""10"", ""5""]","[""cm"", ""cm""]","[""forward:10:cm"", ""backward:5:cm""]",[]
+ko-06.wav,../../../.tmp/voice-phase2/tts/ko-06.wav,첫 번째 동작을 15센티미터로 수정해.,synthetic_heami,windows_heami,SAPI_default,N/A,generated_clean,[],"[""15""]","[""cm""]",[],[]
+ko-07.wav,../../../.tmp/voice-phase2/tts/ko-07.wav,레이더 상태 알려줘.,synthetic_heami,windows_heami,SAPI_default,N/A,generated_clean,[],[],[],[],[]
+ko-08.wav,../../../.tmp/voice-phase2/tts/ko-08.wav,지금 왜 멈춰 있어?,synthetic_heami,windows_heami,SAPI_default,N/A,generated_clean,[],[],[],[],[]
+ko-09.wav,../../../.tmp/voice-phase2/tts/ko-09.wav,카메라 화면 보여줘.,synthetic_heami,windows_heami,SAPI_default,N/A,generated_clean,[],[],[],[],[]
+ko-10.wav,../../../.tmp/voice-phase2/tts/ko-10.wav,수동 제어 모드로 바꿔줘.,synthetic_heami,windows_heami,SAPI_default,N/A,generated_clean,[],[],[],[],[]
+ko-11.wav,../../../.tmp/voice-phase2/tts/ko-11.wav,멈춰.,synthetic_heami,windows_heami,SAPI_default,N/A,generated_clean,[],[],[],[],[]
+ko-12.wav,../../../.tmp/voice-phase2/tts/ko-12.wav,긴급 정지.,synthetic_heami,windows_heami,SAPI_default,N/A,generated_clean,[],[],[],[],[]
+ko-13.wav,../../../.tmp/voice-phase2/tts/ko-13.wav,정지하지 마.,synthetic_heami,windows_heami,SAPI_default,N/A,generated_clean,[],[],[],[],"[""정지"", ""하지마""]"
+ko-14.wav,../../../.tmp/voice-phase2/tts/ko-14.wav,멈춰라는 명령을 설명해 줘.,synthetic_heami,windows_heami,SAPI_default,N/A,generated_clean,[],[],[],[],[]

@@ -1,0 +1,521 @@
+{
+  "source": ".tmp\\voice-phase4\\candidate-t2-w2\\events.jsonl",
+  "modes": {
+    "follow": {
+      "vision_frames": 413,
+      "inference_interval_ms": {
+        "n": 412,
+        "p50": 57.54195002373308,
+        "p95": 202.24950495758085,
+        "p99": 247.47626793803641,
+        "max": 567.6917000673711
+      },
+      "inference_fps": {
+        "n": 412,
+        "p50": 17.37864318686062,
+        "p95": 20.88228296124179,
+        "p99": 21.739839511805982,
+        "max": 23.476768558959364
+      },
+      "stage_ms": {
+        "capture_to_inference": {
+          "n": 413,
+          "p50": 48.487699939869344,
+          "p95": 77.19920000527053,
+          "p99": 132.86025599576516,
+          "max": 159.70519999973476
+        },
+        "yolo": {
+          "n": 413,
+          "p50": 42.98130003735423,
+          "p95": 179.62570004165173,
+          "p99": 227.6270719524473,
+          "max": 551.3724000193179
+        },
+        "mediapipe": {
+          "n": 413,
+          "p50": 13.753200066275895,
+          "p95": 16.771599953062832,
+          "p99": 143.27593996655196,
+          "max": 173.71530004311353
+        },
+        "publish_delay": {
+          "n": 413,
+          "p50": 0.024499953724443913,
+          "p95": 0.029959995299577703,
+          "p99": 0.03998005762696265,
+          "max": 0.052299932576715946
+        },
+        "publish_age": {
+          "n": 413,
+          "p50": 108.91609999816865,
+          "p95": 250.62602001708,
+          "p99": 310.4890920361504,
+          "max": 611.6662999847904
+        }
+      },
+      "capture_read_ms": {
+        "n": 413,
+        "p50": 31.992900068871677,
+        "p95": 54.17240005917821,
+        "p99": 130.24437199812357,
+        "max": 159.24110007472336
+      },
+      "capture_fps": {
+        "n": 413,
+        "p50": 31.123173003749827,
+        "p95": 62.216775348230854,
+        "p99": 113.72551923686922,
+        "max": 529.6890567134191
+      },
+      "consume_age_ms": {
+        "n": 489,
+        "p50": 150.35719994921237,
+        "p95": 341.01758005563164,
+        "p99": 465.2543640742081,
+        "max": 682.9670999431983
+      },
+      "consume_after_completion_ms": {
+        "n": 489,
+        "p50": 34.58540001884103,
+        "p95": 174.76211995817715,
+        "p99": 233.29534402582794,
+        "max": 531.0225998982787
+      },
+      "fresh": 468,
+      "consumes": 489,
+      "stale_nonzero_safe": [],
+      "stt_status": {
+        "200": 9
+      },
+      "stt_seconds": {
+        "n": 9,
+        "p50": 2.7672791000222787,
+        "p95": 5.431896619987672,
+        "p99": 6.817744364035315,
+        "max": 7.164206300047226
+      },
+      "core_cpu_percent": [
+        {
+          "n": 28,
+          "p50": 98.75,
+          "p95": 100.0,
+          "p99": 100.0,
+          "max": 100.0
+        },
+        {
+          "n": 28,
+          "p50": 100.0,
+          "p95": 100.0,
+          "p99": 100.0,
+          "max": 100.0
+        },
+        {
+          "n": 28,
+          "p50": 100.0,
+          "p95": 100.0,
+          "p99": 100.0,
+          "max": 100.0
+        },
+        {
+          "n": 28,
+          "p50": 100.0,
+          "p95": 100.0,
+          "p99": 100.0,
+          "max": 100.0
+        },
+        {
+          "n": 28,
+          "p50": 87.4,
+          "p95": 95.16,
+          "p99": 97.782,
+          "max": 98.7
+        },
+        {
+          "n": 28,
+          "p50": 91.44999999999999,
+          "p95": 100.0,
+          "p99": 100.0,
+          "max": 100.0
+        },
+        {
+          "n": 28,
+          "p50": 93.25,
+          "p95": 99.545,
+          "p99": 100.0,
+          "max": 100.0
+        },
+        {
+          "n": 28,
+          "p50": 95.30000000000001,
+          "p95": 98.765,
+          "p99": 99.676,
+          "max": 100.0
+        },
+        {
+          "n": 28,
+          "p50": 95.4,
+          "p95": 100.0,
+          "p99": 100.0,
+          "max": 100.0
+        },
+        {
+          "n": 28,
+          "p50": 96.75,
+          "p95": 100.0,
+          "p99": 100.0,
+          "max": 100.0
+        },
+        {
+          "n": 28,
+          "p50": 96.0,
+          "p95": 100.0,
+          "p99": 100.0,
+          "max": 100.0
+        },
+        {
+          "n": 28,
+          "p50": 96.05,
+          "p95": 100.0,
+          "p99": 100.0,
+          "max": 100.0
+        }
+      ],
+      "process_cpu_one_core_percent": {
+        "n": 56,
+        "p50": 204.17378128140535,
+        "p95": 759.9400805735123,
+        "p99": 772.3347309053443,
+        "max": 772.6344300806945
+      },
+      "rss_tree_MiB": {
+        "n": 28,
+        "p50": 1048.650390625,
+        "p95": 1130.4072265625,
+        "p99": 1140.7620703125,
+        "max": 1143.75
+      }
+    },
+    "direct": {
+      "vision_frames": 0,
+      "inference_interval_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "inference_fps": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "stage_ms": {
+        "capture_to_inference": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "yolo": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "mediapipe": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "publish_delay": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "publish_age": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "capture_read_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "capture_fps": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "consume_age_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "consume_after_completion_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "fresh": 0,
+      "consumes": 0,
+      "stale_nonzero_safe": [],
+      "stt_status": {},
+      "stt_seconds": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "core_cpu_percent": [],
+      "process_cpu_one_core_percent": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "rss_tree_MiB": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      }
+    }
+  },
+  "settings": [
+    {
+      "event": "settings",
+      "mono": 525944.1092626,
+      "wall": 1796228223.450652,
+      "torch_threads": 2,
+      "whisper_threads": 2,
+      "torch_actual": 2,
+      "torch_interop": 6,
+      "cv_threads": 12,
+      "config": {
+        "camera": {
+          "index": 0,
+          "width": 640,
+          "height": 480,
+          "backend": "AUTO",
+          "mirror": false
+        },
+        "vision": {
+          "model_path": "models/yolo11n.pt",
+          "model_version": "YOLO11 nano COCO",
+          "tracker": "bytetrack.yaml",
+          "confidence": 0.35,
+          "image_size": 480,
+          "device": "cpu",
+          "gesture_model_path": "models/gesture_recognizer.task",
+          "max_hands": 4
+        },
+        "follow": {
+          "desired_height_ratio": 0.6,
+          "height_deadband": 0.06,
+          "horizontal_deadband": 0.1,
+          "turn_gain": 0.6,
+          "distance_gain": 15.0,
+          "max_linear_cm_s": 5.0,
+          "max_angular_rad_s": 0.5,
+          "linear_accel_cm_s2": 5.0,
+          "angular_accel_rad_s2": 0.8,
+          "filter_alpha": 0.4,
+          "size_min": 0.15,
+          "size_max": 0.9,
+          "size_jump_ratio": 0.5,
+          "center_jump_ratio": 0.45,
+          "overlap_iou": 0.1,
+          "forward_sign": 1,
+          "turn_sign": -1,
+          "distance_step": 0.08
+        },
+        "gesture": {
+          "confidence": 0.75,
+          "hold_s": 0.6,
+          "min_frames": 3,
+          "max_gap_s": 0.25,
+          "release_s": 0.3,
+          "mapping": {
+            "Open_Palm": "RESUME",
+            "Closed_Fist": "PAUSE",
+            "Thumb_Up": "CLOSER",
+            "Thumb_Down": "FARTHER"
+          }
+        },
+        "safety": {
+          "perception_timeout_s": 0.35,
+          "telemetry_timeout_s": 0.7,
+          "person_confidence": 0.35,
+          "require_radar": false
+        },
+        "communication": {
+          "host": "",
+          "command_port": 8888,
+          "telemetry_port": 8889,
+          "send_period_s": 0.05,
+          "signs_verified": false,
+          "wheel_radius_cm": 2.9,
+          "hardware_profile": "BREADBOARD"
+        },
+        "radar": {
+          "source_ip": "",
+          "timeout_s": 0.3
+        },
+        "motor_test": {
+          "linear_cm_s": 2.5,
+          "angular_rad_s": 0.2,
+          "duration_s": 0.8,
+          "max_duration_s": 2.0,
+          "send_period_s": 0.1,
+          "ui_lease_s": 0.25,
+          "telemetry_timeout_s": 0.5,
+          "stop_feedback_timeout_s": 2.0,
+          "body_radius_cm": 9.0,
+          "min_encoder_delta": 2,
+          "min_wheel_speed_cm_s": 0.3
+        }
+      }
+    }
+  ],
+  "events": 2700,
+  "control_period_ms": {
+    "n": 477,
+    "p50": 58.172899996861815,
+    "p95": 123.2581000542268,
+    "p99": 152.65016000717904,
+    "max": 221.77340008784086
+  },
+  "control_work_ms": {
+    "n": 478,
+    "p50": 0.2101999707520008,
+    "p95": 0.36052996874786913,
+    "p99": 0.5139910452999175,
+    "max": 0.7944999961182475
+  },
+  "lock_wait_ms": {
+    "n": 2407,
+    "p50": 0.003200024366378784,
+    "p95": 0.013870024122297746,
+    "p99": 0.05510406335815796,
+    "max": 13.936999952420592
+  },
+  "heartbeat_rtt_ms": {
+    "n": 327,
+    "p50": 3.4135000314563513,
+    "p95": 86.53143997071311,
+    "p99": 125.95307806273931,
+    "max": 176.63420003373176
+  },
+  "heartbeat_probe_interval_ms": {
+    "n": 326,
+    "p50": 99.72209995612502,
+    "p95": 207.9350000130944,
+    "p99": 264.1105750517454,
+    "max": 285.53490003105253
+  },
+  "heartbeat_http": {
+    "200": 327
+  },
+  "server_exceptions": [],
+  "control_errors": [],
+  "browser_heartbeat": {
+    "n": 0,
+    "interval_ms": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null
+    }
+  },
+  "operator_updated": {
+    "n": 0,
+    "interval_ms": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null
+    }
+  },
+  "mock_tx": {
+    "n": 0,
+    "interval_ms": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null
+    }
+  },
+  "mock_rx": {
+    "n": 0,
+    "interval_ms": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null
+    }
+  },
+  "mock_stop": {
+    "n": 0,
+    "interval_ms": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null
+    },
+    "rtt_ms": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null
+    }
+  },
+  "display": {
+    "n": 0,
+    "interval_ms": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null
+    },
+    "fps": {
+      "n": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null
+    }
+  },
+  "end": [],
+  "closed": []
+}

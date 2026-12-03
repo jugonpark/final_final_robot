@@ -1,0 +1,38 @@
+{
+  "base": {
+    "load_seconds": 1.9052171999937855,
+    "process_peak_mib": 447.0703125,
+    "conditions": {
+      "tts_clean": {
+        "n": 14,
+        "median_seconds": 1.3497961500252131,
+        "mean_literal_cer": 0.263787309182046,
+        "mean_unit_equivalent_cer": 0.11556637806637807
+      },
+      "tts_generated_noise_10dB": {
+        "n": 14,
+        "median_seconds": 1.6169051500037313,
+        "mean_literal_cer": 0.6117973505191551,
+        "mean_unit_equivalent_cer": 0.5746624407338693
+      }
+    }
+  },
+  "small": {
+    "load_seconds": 3.311523800017312,
+    "process_peak_mib": 904.00390625,
+    "conditions": {
+      "tts_clean": {
+        "n": 14,
+        "median_seconds": 4.493321699992521,
+        "mean_literal_cer": 0.17628730918204602,
+        "mean_unit_equivalent_cer": 0.02950937950937951
+      },
+      "tts_generated_noise_10dB": {
+        "n": 14,
+        "median_seconds": 2.4873317999881692,
+        "mean_literal_cer": 0.3987826709631221,
+        "mean_unit_equivalent_cer": 0.3198258091115234
+      }
+    }
+  }
+}

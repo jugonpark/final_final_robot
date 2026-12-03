@@ -1,0 +1,31 @@
+{
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "source_matches_before": {
+    "python_controller/dashboard_runtime.py": false,
+    "python_controller/web_dashboard.py": true,
+    "python_controller/web/app.js": true,
+    "python_controller/vision/person_detector.py": false,
+    "python_controller/vision/camera.py": true,
+    "python_controller/vision/gesture_recognizer.py": true,
+    "python_controller/voice/voice_service.py": true,
+    "python_controller/voice/transcriber.py": true,
+    "python_controller/control/safety_supervisor.py": true,
+    "python_controller/communication/robot_session.py": true,
+    "python_controller/communication/timing.py": true,
+    "python_controller/config/default.json": true
+  },
+  "changed_production": [
+    "python_controller/dashboard_runtime.py",
+    "python_controller/vision/person_detector.py"
+  ],
+  "safety_head_diff": {
+    "python_controller/control": 0,
+    "python_controller/execution": 0,
+    "python_controller/communication": 0,
+    "esp32_firmware": 0,
+    "python_controller/config/default.json": 0,
+    "tests/test_firmware.py": 0
+  },
+  "pip_check": "No broken requirements found.",
+  "note": "No secret contents read/created/modified; no physical ESP32/motor or push."
+}

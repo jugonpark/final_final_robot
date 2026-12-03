@@ -21,8 +21,10 @@ MODEL_REPLY = json.dumps(dict(needs_clarification=False, explanation="not for th
 class CLITests(unittest.TestCase):
     def run_cli(self, *args, reply=MODEL_REPLY, api_error=None, answers=()):
         with TemporaryDirectory() as folder, redirect_stdout(StringIO()) as stdout:
-            with (patch.dict(os.environ, {"NVIDIA_API_KEY": "test-secret", "NVIDIA_MODEL": "qwen/fixture",
-                                         "ESP32_IP": "127.0.0.1"}, clear=True),
+            # Mock Python readers without clearing/restoring the native Windows
+            # environment: restoring empty Git config values can delete them.
+            with (patch.object(os, 'environ', {"NVIDIA_API_KEY": "test-secret", "NVIDIA_MODEL": "qwen/fixture",
+                                             "ESP32_IP": "127.0.0.1"}),
                   patch("python_controller.llm_cli.NvidiaPlanner") as planner,
                   patch("python_controller.llm_cli.LLMMotionExecutor") as executor,
                   patch("python_controller.llm_cli.sys.stdin.isatty", return_value=True),
@@ -97,7 +99,7 @@ class CLITests(unittest.TestCase):
         override = {"NVIDIA_MODEL": "qwen/process-override", "NVIDIA_BASE_URL": "https://configured.example.test/v1"}
         with (TemporaryDirectory() as folder, redirect_stdout(StringIO()) as stdout,
               httpx.Client(transport=httpx.MockTransport(reply)) as http,
-              patch.dict(os.environ, override, clear=True),
+              patch.object(os, 'environ', override),
               patch("python_controller.llm_cli.dotenv_values", return_value=local),
               patch("python_controller.llm.nvidia_client.OpenAI", side_effect=lambda **kw: OpenAI(http_client=http, **kw)),
               patch("python_controller.llm_cli.LLMMotionExecutor") as executor):
@@ -112,7 +114,7 @@ class CLITests(unittest.TestCase):
 
     def test_unset_model_does_not_fall_back_to_another_endpoint(self):
         with (TemporaryDirectory() as folder, redirect_stdout(StringIO()) as stdout,
-              patch.dict(os.environ, {}, clear=True),
+              patch.object(os, 'environ', {}),
               patch("python_controller.llm_cli.dotenv_values", return_value={"NVIDIA_API_KEY": "fixture-secret"}),
               patch("python_controller.llm.nvidia_client.OpenAI") as sdk,
               patch("python_controller.llm_cli.LLMMotionExecutor") as executor):

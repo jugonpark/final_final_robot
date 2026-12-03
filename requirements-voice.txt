@@ -1,0 +1,10 @@
+# Optional. Windows x64 Python 3.13.14 binary wheels + isolated imports validated 2026-12-02.
+# No speech model is installed by pip. Keep the controller's existing numpy pin.
+faster-whisper==1.2.1
+ctranslate2==4.9.1
+av==19.0.2
+onnxruntime==1.32.0
+tokenizers==0.23.3
+# Share the existing RAG fastembed requirement (huggingface-hub < 2).
+huggingface-hub==1.33.0
+numpy==2.5.3

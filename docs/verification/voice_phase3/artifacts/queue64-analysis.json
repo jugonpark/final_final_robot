@@ -1,0 +1,321 @@
+{
+  "source": ".tmp\\voice-phase3\\queue64\\events.jsonl",
+  "events": 1718,
+  "observed_seconds": 23.41818650002824,
+  "browser": {
+    "attempts": 20,
+    "initialized": 20,
+    "load_seconds": {
+      "n": 20,
+      "p50": 0.25231505002011545,
+      "p95": 0.6250483549607453,
+      "max": 0.7817747000372037
+    },
+    "js_errors": [],
+    "navigation_errors": [],
+    "network_failures": [],
+    "app_statuses": {
+      "200": 20
+    },
+    "app_headers_ms": {
+      "n": 20,
+      "p50": 89.09399999538437,
+      "p95": 460.0300500023877,
+      "max": 490.27900001965463
+    }
+  },
+  "resources": {
+    "samples": 8,
+    "cpu_tree_host_percent": {
+      "n": 8,
+      "p50": 55.015603372334795,
+      "p95": 68.24552815783136,
+      "max": 72.09563900337967
+    },
+    "rss_tree_MiB": {
+      "n": 8,
+      "p50": 1373.546875,
+      "p95": 1614.1322265625,
+      "max": 1622.40234375
+    },
+    "capture_fps_from_version": {
+      "n": 7,
+      "p50": 24.51774815199104,
+      "p95": 28.763634247640425,
+      "max": 29.356489732565187
+    },
+    "inference_fps_from_version": {
+      "n": 7,
+      "p50": 4.192059484767814,
+      "p95": 14.934764757659252,
+      "max": 15.123040165260853
+    }
+  },
+  "primary_model_resources": {
+    "base": {
+      "samples": 0,
+      "cpu_tree_host_percent": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "rss_tree_MiB": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "capture_fps_from_version": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "inference_fps_from_version": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "control_tick_period_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "frame_age_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "perception_fresh_rate": null
+    },
+    "small": {
+      "samples": 0,
+      "cpu_tree_host_percent": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "rss_tree_MiB": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "capture_fps_from_version": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "inference_fps_from_version": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "control_tick_period_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "frame_age_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "perception_fresh_rate": null
+    }
+  },
+  "http": {
+    "/app.js": {
+      "statuses": {
+        "200": 20
+      },
+      "handler_ms": {
+        "n": 20,
+        "p50": 3.2290999952238053,
+        "p95": 7.49501500395127,
+        "max": 11.910900007933378
+      }
+    },
+    "/voice.js": {
+      "statuses": {
+        "200": 20
+      },
+      "handler_ms": {
+        "n": 20,
+        "p50": 2.594749996205792,
+        "p95": 14.49417999247089,
+        "max": 15.683199977502227
+      }
+    },
+    "/style.css": {
+      "statuses": {
+        "200": 20
+      },
+      "handler_ms": {
+        "n": 20,
+        "p50": 1.5306000132113695,
+        "p95": 273.6371300008614,
+        "max": 366.0251999972388
+      }
+    },
+    "/api/state": {
+      "statuses": {
+        "200": 22
+      },
+      "handler_ms": {
+        "n": 22,
+        "p50": 1.4880499802529812,
+        "p95": 5.112139962147921,
+        "max": 6.193699955474585
+      }
+    },
+    "/api/control": {
+      "statuses": {
+        "200": 261
+      },
+      "handler_ms": {
+        "n": 261,
+        "p50": 1.0991999879479408,
+        "p95": 6.940399995073676,
+        "max": 137.14000000618398
+      }
+    },
+    "/api/camera": {
+      "statuses": {
+        "200": 124
+      },
+      "handler_ms": {
+        "n": 124,
+        "p50": 1.7058999801520258,
+        "p95": 6.148380035301669,
+        "max": 93.66350003983825
+      }
+    },
+    "/api/voice/transcribe": {
+      "statuses": {},
+      "handler_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      }
+    }
+  },
+  "control": {
+    "tick_period_ms": {
+      "n": 157,
+      "p50": 59.56830002833158,
+      "p95": 88.28136001247897,
+      "max": 175.064500013832
+    },
+    "tick_work_ms": {
+      "n": 158,
+      "p50": 0.2209999947808683,
+      "p95": 0.384800010942854,
+      "max": 2.070799993816763
+    },
+    "lock_wait_ms": {
+      "n": 881,
+      "p50": 0.002500019036233425,
+      "p95": 0.011399970389902592,
+      "max": 3.2197999535128474
+    },
+    "errors": [],
+    "frame_age_ms": {
+      "n": 158,
+      "p50": 341.7895500024315,
+      "p95": 919.3266350048362,
+      "max": 1193.3220999781042
+    },
+    "perception_fresh_count": 83,
+    "ticks": 158,
+    "new_inference_observed_interval_ms": {
+      "n": 60,
+      "p50": 64.84970002202317,
+      "p95": 593.0022999906214,
+      "max": 838.411399978213
+    }
+  },
+  "heartbeat": {
+    "probe_interval_ms": {
+      "n": 224,
+      "p50": 98.28969999216497,
+      "p95": 143.00775502633763,
+      "max": 635.740400000941
+    },
+    "all_server_action_interval_ms": {
+      "n": 259,
+      "p50": 96.60189994610846,
+      "p95": 137.48550000018435,
+      "max": 636.8416000041179
+    },
+    "probe_response_ms": {
+      "n": 225,
+      "p50": 3.7470999523065984,
+      "p95": 34.70528001198537,
+      "max": 403.43069995287806
+    },
+    "statuses": {
+      "200": 225
+    }
+  },
+  "threads": {
+    "python": {
+      "n": 8,
+      "p50": 14.0,
+      "p95": 15.299999999999999,
+      "max": 16
+    },
+    "native_tree": {
+      "n": 8,
+      "p50": 330.5,
+      "p95": 356.55,
+      "max": 359
+    },
+    "active_http": {
+      "n": 8,
+      "p50": 1.5,
+      "p95": 2.6499999999999995,
+      "max": 3
+    }
+  },
+  "soak_stt": {
+    "n": 0,
+    "statuses": {}
+  },
+  "periodic_estop": {
+    "n": 0,
+    "statuses": {}
+  },
+  "periodic_agent": {
+    "n": 0,
+    "statuses": {}
+  },
+  "server_exceptions": [],
+  "end": [],
+  "closed": [
+    {
+      "event": "closed",
+      "mono": 511737.5076385,
+      "wall": 1796214016.849056,
+      "actions": {
+        "operator_heartbeat": 260,
+        "camera_power": 1
+      },
+      "audit_blocks": {
+        "external_TCP": 4
+      },
+      "client_none": true,
+      "executing": false
+    }
+  ]
+}

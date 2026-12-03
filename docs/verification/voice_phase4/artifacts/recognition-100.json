@@ -1,0 +1,2401 @@
+{
+  "scope": "actual Small on 14 repeated synthetic Heami sentences, 100 calls; human results separate",
+  "rows": [
+    {
+      "case_id": "ko-01.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 9.640503300004639,
+      "reference": "앞으로 10센티미터 이동해.",
+      "hypothesis": "앞으로 10cm 이동해",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [
+        "forward"
+      ],
+      "observed_numbers": [
+        "10"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "forward:10:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-02.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 3.1025909000309184,
+      "reference": "뒤로 15센티미터 이동해.",
+      "hypothesis": "뒤로 15cm 이동해",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [
+        "backward"
+      ],
+      "observed_numbers": [
+        "15"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "backward:15:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-03.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 3.390884599997662,
+      "reference": "왼쪽으로 20센티미터 가.",
+      "hypothesis": "왼쪽으로 20cm다.",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.1111111111111111,
+      "whitespace_wer": 0.6666666666666666,
+      "observed_directions": [
+        "left"
+      ],
+      "observed_numbers": [
+        "20"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "left:20:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-04.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 3.156426499946974,
+      "reference": "오른쪽으로 5센티미터 가.",
+      "hypothesis": "오른쪽으로 5cm다",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.1111111111111111,
+      "whitespace_wer": 0.6666666666666666,
+      "observed_directions": [
+        "right"
+      ],
+      "observed_numbers": [
+        "5"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "right:5:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-05.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 3.1880452999612316,
+      "reference": "앞으로 10센티미터 가고 뒤로 5센티미터 가.",
+      "hypothesis": "앞으로 10cm 가고 뒤로 5cm 가",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.16666666666666666,
+      "observed_directions": [
+        "forward",
+        "backward"
+      ],
+      "observed_numbers": [
+        "10",
+        "5"
+      ],
+      "observed_units": [
+        "cm",
+        "cm"
+      ],
+      "observed_order": [
+        "forward:10:cm",
+        "backward:5:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": true,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-06.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 3.391513800015673,
+      "reference": "첫 번째 동작을 15센티미터로 수정해.",
+      "hypothesis": "첫 번째 동작을 15cm로 수정해.",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.0,
+      "observed_directions": [],
+      "observed_numbers": [
+        "15"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-07.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 3.2418681000126526,
+      "reference": "레이더 상태 알려줘.",
+      "hypothesis": "레이더 상태 알려줘",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-08.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 3.640384699916467,
+      "reference": "지금 왜 멈춰 있어?",
+      "hypothesis": "지금 왜 멈춰있어?",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.5,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-09.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 3.486217200057581,
+      "reference": "카메라 화면 보여줘.",
+      "hypothesis": "카메라 화면 보여줘.",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.0,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-10.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 3.712459599948488,
+      "reference": "수동 제어 모드로 바꿔줘.",
+      "hypothesis": "수동 제어 모드로 바꿔죠.",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.1,
+      "whitespace_wer": 0.25,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-11.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.922436499968171,
+      "reference": "멈춰.",
+      "hypothesis": "멈춰",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 1.0,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-12.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.2766346000134945,
+      "reference": "긴급 정지.",
+      "hypothesis": "긴급 정지",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.5,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-13.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.3504976999247447,
+      "reference": "정지하지 마.",
+      "hypothesis": "정지하지 마",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.5,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": true
+    },
+    {
+      "case_id": "ko-14.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.437165599898435,
+      "reference": "멈춰라는 명령을 설명해 줘.",
+      "hypothesis": "멈추라는 명령을 설명해줘",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.09090909090909091,
+      "whitespace_wer": 0.75,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-01.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.439691500039771,
+      "reference": "앞으로 10센티미터 이동해.",
+      "hypothesis": "앞으로 10cm 이동해",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [
+        "forward"
+      ],
+      "observed_numbers": [
+        "10"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "forward:10:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-02.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.4470455999253318,
+      "reference": "뒤로 15센티미터 이동해.",
+      "hypothesis": "뒤로 15cm 이동해",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [
+        "backward"
+      ],
+      "observed_numbers": [
+        "15"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "backward:15:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-03.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.5265026999404654,
+      "reference": "왼쪽으로 20센티미터 가.",
+      "hypothesis": "왼쪽으로 20cm다.",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.1111111111111111,
+      "whitespace_wer": 0.6666666666666666,
+      "observed_directions": [
+        "left"
+      ],
+      "observed_numbers": [
+        "20"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "left:20:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-04.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.398325000074692,
+      "reference": "오른쪽으로 5센티미터 가.",
+      "hypothesis": "오른쪽으로 5cm다",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.1111111111111111,
+      "whitespace_wer": 0.6666666666666666,
+      "observed_directions": [
+        "right"
+      ],
+      "observed_numbers": [
+        "5"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "right:5:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-05.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.458202000008896,
+      "reference": "앞으로 10센티미터 가고 뒤로 5센티미터 가.",
+      "hypothesis": "앞으로 10cm 가고 뒤로 5cm 가",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.16666666666666666,
+      "observed_directions": [
+        "forward",
+        "backward"
+      ],
+      "observed_numbers": [
+        "10",
+        "5"
+      ],
+      "observed_units": [
+        "cm",
+        "cm"
+      ],
+      "observed_order": [
+        "forward:10:cm",
+        "backward:5:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": true,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-06.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.5196902999887243,
+      "reference": "첫 번째 동작을 15센티미터로 수정해.",
+      "hypothesis": "첫 번째 동작을 15cm로 수정해.",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.0,
+      "observed_directions": [],
+      "observed_numbers": [
+        "15"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-07.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.4508247999474406,
+      "reference": "레이더 상태 알려줘.",
+      "hypothesis": "레이더 상태 알려줘",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-08.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.6609662000555545,
+      "reference": "지금 왜 멈춰 있어?",
+      "hypothesis": "지금 왜 멈춰있어?",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.5,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-09.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.4313486999599263,
+      "reference": "카메라 화면 보여줘.",
+      "hypothesis": "카메라 화면 보여줘.",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.0,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-10.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.5101532000117004,
+      "reference": "수동 제어 모드로 바꿔줘.",
+      "hypothesis": "수동 제어 모드로 바꿔죠.",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.1,
+      "whitespace_wer": 0.25,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-11.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.396445200080052,
+      "reference": "멈춰.",
+      "hypothesis": "멈춰",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 1.0,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-12.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.5914021000498906,
+      "reference": "긴급 정지.",
+      "hypothesis": "긴급 정지",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.5,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-13.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.3914566000457853,
+      "reference": "정지하지 마.",
+      "hypothesis": "정지하지 마",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.5,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": true
+    },
+    {
+      "case_id": "ko-14.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.5359376000706106,
+      "reference": "멈춰라는 명령을 설명해 줘.",
+      "hypothesis": "멈추라는 명령을 설명해줘",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.09090909090909091,
+      "whitespace_wer": 0.75,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-01.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.4591331999981776,
+      "reference": "앞으로 10센티미터 이동해.",
+      "hypothesis": "앞으로 10cm 이동해",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [
+        "forward"
+      ],
+      "observed_numbers": [
+        "10"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "forward:10:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-02.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.5697344000218436,
+      "reference": "뒤로 15센티미터 이동해.",
+      "hypothesis": "뒤로 15cm 이동해",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [
+        "backward"
+      ],
+      "observed_numbers": [
+        "15"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "backward:15:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-03.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.6028742999769747,
+      "reference": "왼쪽으로 20센티미터 가.",
+      "hypothesis": "왼쪽으로 20cm다.",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.1111111111111111,
+      "whitespace_wer": 0.6666666666666666,
+      "observed_directions": [
+        "left"
+      ],
+      "observed_numbers": [
+        "20"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "left:20:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-04.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.539323099888861,
+      "reference": "오른쪽으로 5센티미터 가.",
+      "hypothesis": "오른쪽으로 5cm다",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.1111111111111111,
+      "whitespace_wer": 0.6666666666666666,
+      "observed_directions": [
+        "right"
+      ],
+      "observed_numbers": [
+        "5"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "right:5:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-05.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.5897548999637365,
+      "reference": "앞으로 10센티미터 가고 뒤로 5센티미터 가.",
+      "hypothesis": "앞으로 10cm 가고 뒤로 5cm 가",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.16666666666666666,
+      "observed_directions": [
+        "forward",
+        "backward"
+      ],
+      "observed_numbers": [
+        "10",
+        "5"
+      ],
+      "observed_units": [
+        "cm",
+        "cm"
+      ],
+      "observed_order": [
+        "forward:10:cm",
+        "backward:5:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": true,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-06.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.6867924999678507,
+      "reference": "첫 번째 동작을 15센티미터로 수정해.",
+      "hypothesis": "첫 번째 동작을 15cm로 수정해.",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.0,
+      "observed_directions": [],
+      "observed_numbers": [
+        "15"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-07.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.4891560999676585,
+      "reference": "레이더 상태 알려줘.",
+      "hypothesis": "레이더 상태 알려줘",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-08.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.5269212001003325,
+      "reference": "지금 왜 멈춰 있어?",
+      "hypothesis": "지금 왜 멈춰있어?",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.5,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-09.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.4593290999764577,
+      "reference": "카메라 화면 보여줘.",
+      "hypothesis": "카메라 화면 보여줘.",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.0,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-10.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.5317290000384673,
+      "reference": "수동 제어 모드로 바꿔줘.",
+      "hypothesis": "수동 제어 모드로 바꿔죠.",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.1,
+      "whitespace_wer": 0.25,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-11.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.401521399966441,
+      "reference": "멈춰.",
+      "hypothesis": "멈춰",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 1.0,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-12.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.434345400077291,
+      "reference": "긴급 정지.",
+      "hypothesis": "긴급 정지",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.5,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-13.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.482969200005755,
+      "reference": "정지하지 마.",
+      "hypothesis": "정지하지 마",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.5,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": true
+    },
+    {
+      "case_id": "ko-14.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.5841045998968184,
+      "reference": "멈춰라는 명령을 설명해 줘.",
+      "hypothesis": "멈추라는 명령을 설명해줘",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.09090909090909091,
+      "whitespace_wer": 0.75,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-01.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.5103741000639275,
+      "reference": "앞으로 10센티미터 이동해.",
+      "hypothesis": "앞으로 10cm 이동해",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [
+        "forward"
+      ],
+      "observed_numbers": [
+        "10"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "forward:10:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-02.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.493229900021106,
+      "reference": "뒤로 15센티미터 이동해.",
+      "hypothesis": "뒤로 15cm 이동해",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [
+        "backward"
+      ],
+      "observed_numbers": [
+        "15"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "backward:15:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-03.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.512006300035864,
+      "reference": "왼쪽으로 20센티미터 가.",
+      "hypothesis": "왼쪽으로 20cm다.",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.1111111111111111,
+      "whitespace_wer": 0.6666666666666666,
+      "observed_directions": [
+        "left"
+      ],
+      "observed_numbers": [
+        "20"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "left:20:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-04.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.4869864999782294,
+      "reference": "오른쪽으로 5센티미터 가.",
+      "hypothesis": "오른쪽으로 5cm다",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.1111111111111111,
+      "whitespace_wer": 0.6666666666666666,
+      "observed_directions": [
+        "right"
+      ],
+      "observed_numbers": [
+        "5"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "right:5:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-05.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.686253400053829,
+      "reference": "앞으로 10센티미터 가고 뒤로 5센티미터 가.",
+      "hypothesis": "앞으로 10cm 가고 뒤로 5cm 가",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.16666666666666666,
+      "observed_directions": [
+        "forward",
+        "backward"
+      ],
+      "observed_numbers": [
+        "10",
+        "5"
+      ],
+      "observed_units": [
+        "cm",
+        "cm"
+      ],
+      "observed_order": [
+        "forward:10:cm",
+        "backward:5:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": true,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-06.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.6020735000493005,
+      "reference": "첫 번째 동작을 15센티미터로 수정해.",
+      "hypothesis": "첫 번째 동작을 15cm로 수정해.",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.0,
+      "observed_directions": [],
+      "observed_numbers": [
+        "15"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-07.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.516871399944648,
+      "reference": "레이더 상태 알려줘.",
+      "hypothesis": "레이더 상태 알려줘",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-08.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.5041715999832377,
+      "reference": "지금 왜 멈춰 있어?",
+      "hypothesis": "지금 왜 멈춰있어?",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.5,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-09.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.533651400008239,
+      "reference": "카메라 화면 보여줘.",
+      "hypothesis": "카메라 화면 보여줘.",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.0,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-10.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.5806801000144333,
+      "reference": "수동 제어 모드로 바꿔줘.",
+      "hypothesis": "수동 제어 모드로 바꿔죠.",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.1,
+      "whitespace_wer": 0.25,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-11.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.4304879000410438,
+      "reference": "멈춰.",
+      "hypothesis": "멈춰",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 1.0,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-12.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.4812342000659555,
+      "reference": "긴급 정지.",
+      "hypothesis": "긴급 정지",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.5,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-13.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.498710099956952,
+      "reference": "정지하지 마.",
+      "hypothesis": "정지하지 마",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.5,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": true
+    },
+    {
+      "case_id": "ko-14.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.567666899994947,
+      "reference": "멈춰라는 명령을 설명해 줘.",
+      "hypothesis": "멈추라는 명령을 설명해줘",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.09090909090909091,
+      "whitespace_wer": 0.75,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-01.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.573669199948199,
+      "reference": "앞으로 10센티미터 이동해.",
+      "hypothesis": "앞으로 10cm 이동해",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [
+        "forward"
+      ],
+      "observed_numbers": [
+        "10"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "forward:10:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-02.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.503411499899812,
+      "reference": "뒤로 15센티미터 이동해.",
+      "hypothesis": "뒤로 15cm 이동해",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [
+        "backward"
+      ],
+      "observed_numbers": [
+        "15"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "backward:15:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-03.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.545210500014946,
+      "reference": "왼쪽으로 20센티미터 가.",
+      "hypothesis": "왼쪽으로 20cm다.",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.1111111111111111,
+      "whitespace_wer": 0.6666666666666666,
+      "observed_directions": [
+        "left"
+      ],
+      "observed_numbers": [
+        "20"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "left:20:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-04.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.549975800095126,
+      "reference": "오른쪽으로 5센티미터 가.",
+      "hypothesis": "오른쪽으로 5cm다",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.1111111111111111,
+      "whitespace_wer": 0.6666666666666666,
+      "observed_directions": [
+        "right"
+      ],
+      "observed_numbers": [
+        "5"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "right:5:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-05.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.5297739999368787,
+      "reference": "앞으로 10센티미터 가고 뒤로 5센티미터 가.",
+      "hypothesis": "앞으로 10cm 가고 뒤로 5cm 가",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.16666666666666666,
+      "observed_directions": [
+        "forward",
+        "backward"
+      ],
+      "observed_numbers": [
+        "10",
+        "5"
+      ],
+      "observed_units": [
+        "cm",
+        "cm"
+      ],
+      "observed_order": [
+        "forward:10:cm",
+        "backward:5:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": true,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-06.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.582249099970795,
+      "reference": "첫 번째 동작을 15센티미터로 수정해.",
+      "hypothesis": "첫 번째 동작을 15cm로 수정해.",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.0,
+      "observed_directions": [],
+      "observed_numbers": [
+        "15"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-07.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.473950000014156,
+      "reference": "레이더 상태 알려줘.",
+      "hypothesis": "레이더 상태 알려줘",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-08.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.496331000002101,
+      "reference": "지금 왜 멈춰 있어?",
+      "hypothesis": "지금 왜 멈춰있어?",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.5,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-09.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.434521099901758,
+      "reference": "카메라 화면 보여줘.",
+      "hypothesis": "카메라 화면 보여줘.",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.0,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-10.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.514621799928136,
+      "reference": "수동 제어 모드로 바꿔줘.",
+      "hypothesis": "수동 제어 모드로 바꿔죠.",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.1,
+      "whitespace_wer": 0.25,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-11.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.4577363999560475,
+      "reference": "멈춰.",
+      "hypothesis": "멈춰",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 1.0,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-12.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.5265921000391245,
+      "reference": "긴급 정지.",
+      "hypothesis": "긴급 정지",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.5,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-13.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.427446600049734,
+      "reference": "정지하지 마.",
+      "hypothesis": "정지하지 마",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.5,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": true
+    },
+    {
+      "case_id": "ko-14.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.600356000009924,
+      "reference": "멈춰라는 명령을 설명해 줘.",
+      "hypothesis": "멈추라는 명령을 설명해줘",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.09090909090909091,
+      "whitespace_wer": 0.75,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-01.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.5682513000210747,
+      "reference": "앞으로 10센티미터 이동해.",
+      "hypothesis": "앞으로 10cm 이동해",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [
+        "forward"
+      ],
+      "observed_numbers": [
+        "10"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "forward:10:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-02.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.812613300047815,
+      "reference": "뒤로 15센티미터 이동해.",
+      "hypothesis": "뒤로 15cm 이동해",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [
+        "backward"
+      ],
+      "observed_numbers": [
+        "15"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "backward:15:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-03.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.6634687000187114,
+      "reference": "왼쪽으로 20센티미터 가.",
+      "hypothesis": "왼쪽으로 20cm다.",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.1111111111111111,
+      "whitespace_wer": 0.6666666666666666,
+      "observed_directions": [
+        "left"
+      ],
+      "observed_numbers": [
+        "20"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "left:20:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-04.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.566878499928862,
+      "reference": "오른쪽으로 5센티미터 가.",
+      "hypothesis": "오른쪽으로 5cm다",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.1111111111111111,
+      "whitespace_wer": 0.6666666666666666,
+      "observed_directions": [
+        "right"
+      ],
+      "observed_numbers": [
+        "5"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "right:5:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-05.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.651165199931711,
+      "reference": "앞으로 10센티미터 가고 뒤로 5센티미터 가.",
+      "hypothesis": "앞으로 10cm 가고 뒤로 5cm 가",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.16666666666666666,
+      "observed_directions": [
+        "forward",
+        "backward"
+      ],
+      "observed_numbers": [
+        "10",
+        "5"
+      ],
+      "observed_units": [
+        "cm",
+        "cm"
+      ],
+      "observed_order": [
+        "forward:10:cm",
+        "backward:5:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": true,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-06.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.7915257000131533,
+      "reference": "첫 번째 동작을 15센티미터로 수정해.",
+      "hypothesis": "첫 번째 동작을 15cm로 수정해.",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.0,
+      "observed_directions": [],
+      "observed_numbers": [
+        "15"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-07.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.5469996000174433,
+      "reference": "레이더 상태 알려줘.",
+      "hypothesis": "레이더 상태 알려줘",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-08.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.6603432000847533,
+      "reference": "지금 왜 멈춰 있어?",
+      "hypothesis": "지금 왜 멈춰있어?",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.5,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-09.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.583225699956529,
+      "reference": "카메라 화면 보여줘.",
+      "hypothesis": "카메라 화면 보여줘.",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.0,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-10.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.746604899992235,
+      "reference": "수동 제어 모드로 바꿔줘.",
+      "hypothesis": "수동 제어 모드로 바꿔죠.",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.1,
+      "whitespace_wer": 0.25,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-11.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.495949100004509,
+      "reference": "멈춰.",
+      "hypothesis": "멈춰",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 1.0,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-12.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.493497099960223,
+      "reference": "긴급 정지.",
+      "hypothesis": "긴급 정지",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.5,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-13.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.650004200055264,
+      "reference": "정지하지 마.",
+      "hypothesis": "정지하지 마",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.5,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": true
+    },
+    {
+      "case_id": "ko-14.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.675656999927014,
+      "reference": "멈춰라는 명령을 설명해 줘.",
+      "hypothesis": "멈추라는 명령을 설명해줘",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.09090909090909091,
+      "whitespace_wer": 0.75,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-01.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.537008799961768,
+      "reference": "앞으로 10센티미터 이동해.",
+      "hypothesis": "앞으로 10cm 이동해",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [
+        "forward"
+      ],
+      "observed_numbers": [
+        "10"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "forward:10:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-02.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.523247000062838,
+      "reference": "뒤로 15센티미터 이동해.",
+      "hypothesis": "뒤로 15cm 이동해",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [
+        "backward"
+      ],
+      "observed_numbers": [
+        "15"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "backward:15:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-03.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.6335364000406116,
+      "reference": "왼쪽으로 20센티미터 가.",
+      "hypothesis": "왼쪽으로 20cm다.",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.1111111111111111,
+      "whitespace_wer": 0.6666666666666666,
+      "observed_directions": [
+        "left"
+      ],
+      "observed_numbers": [
+        "20"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "left:20:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-04.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.6359731999691576,
+      "reference": "오른쪽으로 5센티미터 가.",
+      "hypothesis": "오른쪽으로 5cm다",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.1111111111111111,
+      "whitespace_wer": 0.6666666666666666,
+      "observed_directions": [
+        "right"
+      ],
+      "observed_numbers": [
+        "5"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "right:5:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-05.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.6121045999461785,
+      "reference": "앞으로 10센티미터 가고 뒤로 5센티미터 가.",
+      "hypothesis": "앞으로 10cm 가고 뒤로 5cm 가",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.16666666666666666,
+      "observed_directions": [
+        "forward",
+        "backward"
+      ],
+      "observed_numbers": [
+        "10",
+        "5"
+      ],
+      "observed_units": [
+        "cm",
+        "cm"
+      ],
+      "observed_order": [
+        "forward:10:cm",
+        "backward:5:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": true,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-06.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.64963739993982,
+      "reference": "첫 번째 동작을 15센티미터로 수정해.",
+      "hypothesis": "첫 번째 동작을 15cm로 수정해.",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.0,
+      "observed_directions": [],
+      "observed_numbers": [
+        "15"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-07.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.5541214999975637,
+      "reference": "레이더 상태 알려줘.",
+      "hypothesis": "레이더 상태 알려줘",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-08.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.6642236000625417,
+      "reference": "지금 왜 멈춰 있어?",
+      "hypothesis": "지금 왜 멈춰있어?",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.5,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-09.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.57553419994656,
+      "reference": "카메라 화면 보여줘.",
+      "hypothesis": "카메라 화면 보여줘.",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.0,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-10.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.7074705000268295,
+      "reference": "수동 제어 모드로 바꿔줘.",
+      "hypothesis": "수동 제어 모드로 바꿔죠.",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.1,
+      "whitespace_wer": 0.25,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-11.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.6660197000019252,
+      "reference": "멈춰.",
+      "hypothesis": "멈춰",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 1.0,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-12.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.7392142999451607,
+      "reference": "긴급 정지.",
+      "hypothesis": "긴급 정지",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.5,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-13.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.655345299979672,
+      "reference": "정지하지 마.",
+      "hypothesis": "정지하지 마",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.5,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": true
+    },
+    {
+      "case_id": "ko-14.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.766042200033553,
+      "reference": "멈춰라는 명령을 설명해 줘.",
+      "hypothesis": "멈추라는 명령을 설명해줘",
+      "sentence_error": true,
+      "cer_unit_equivalent": 0.09090909090909091,
+      "whitespace_wer": 0.75,
+      "observed_directions": [],
+      "observed_numbers": [],
+      "observed_units": [],
+      "observed_order": [],
+      "directions_correct": null,
+      "distance_numbers_correct": null,
+      "units_correct": null,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-01.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.6260009000543505,
+      "reference": "앞으로 10센티미터 이동해.",
+      "hypothesis": "앞으로 10cm 이동해",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [
+        "forward"
+      ],
+      "observed_numbers": [
+        "10"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "forward:10:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    },
+    {
+      "case_id": "ko-02.wav",
+      "model": "small",
+      "status": "ready",
+      "seconds": 2.692435899982229,
+      "reference": "뒤로 15센티미터 이동해.",
+      "hypothesis": "뒤로 15cm 이동해",
+      "sentence_error": false,
+      "cer_unit_equivalent": 0.0,
+      "whitespace_wer": 0.3333333333333333,
+      "observed_directions": [
+        "backward"
+      ],
+      "observed_numbers": [
+        "15"
+      ],
+      "observed_units": [
+        "cm"
+      ],
+      "observed_order": [
+        "backward:15:cm"
+      ],
+      "directions_correct": true,
+      "distance_numbers_correct": true,
+      "units_correct": true,
+      "complex_order_correct": null,
+      "negation_preserved": null
+    }
+  ],
+  "summary": {
+    "small": {
+      "n": 100,
+      "unverified": 0,
+      "http_or_stt_failures": 0,
+      "latency_seconds": {
+        "p50": 2.552048650046345,
+        "p95": 3.3909160599985624,
+        "max": 9.640503300004639
+      },
+      "sentence_error": {
+        "scored": 100,
+        "true": 28,
+        "rate": 0.28
+      },
+      "directions_correct": {
+        "scored": 37,
+        "true": 37,
+        "rate": 1
+      },
+      "distance_numbers_correct": {
+        "scored": 44,
+        "true": 44,
+        "rate": 1
+      },
+      "units_correct": {
+        "scored": 44,
+        "true": 44,
+        "rate": 1
+      },
+      "complex_order_correct": {
+        "scored": 7,
+        "true": 7,
+        "rate": 1
+      },
+      "negation_preserved": {
+        "scored": 7,
+        "true": 7,
+        "rate": 1
+      },
+      "cer_unit_equivalent": 0.028919191919191917,
+      "whitespace_wer": 0.42666666666666664
+    }
+  }
+}

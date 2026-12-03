@@ -1,0 +1,38 @@
+{
+  "scope": "actual native microphone and Korean speech; product voice.js with component-only mocked Agent; no app.js/motor controls",
+  "voices": [
+    {
+      "name": "Microsoft Heami - Korean (Korean)",
+      "lang": "ko-KR"
+    },
+    {
+      "name": "Google 한국의",
+      "lang": "ko-KR"
+    }
+  ],
+  "speech_started": true,
+  "tts_stopped_by_recording": true,
+  "tts_suppressed_during_recording": true,
+  "native_hidden": true,
+  "hidden_released": true,
+  "hidden_state": "IDLE",
+  "reactivated_no_recording": true,
+  "permission_released": true,
+  "permission_state": "ERROR",
+  "text_preserved": true,
+  "speech_events": [
+    {
+      "type": "start",
+      "error": null,
+      "at": 4345.100000023842
+    },
+    {
+      "type": "error",
+      "error": "interrupted",
+      "at": 4497.5
+    }
+  ],
+  "devices": [
+    ""
+  ]
+}

@@ -1,0 +1,40 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+______ test_dead_idle_worker_is_reported_and_first_new_request_recovers _______
+
+    def test_dead_idle_worker_is_reported_and_first_new_request_recovers():
+        with service(timeout_s=10) as current:
+            current.transcribe(b'audio')
+            old_pid=current.worker_pid
+>           healthy=current.status()['worker']
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           KeyError: 'worker'
+
+tests\test_voice.py:277: KeyError
+___ test_forced_active_worker_death_releases_slot_and_next_request_recovers ___
+
+    def test_forced_active_worker_death_releases_slot_and_next_request_recovers():
+        current=service(timeout_s=10)
+        current.transcribe(b'audio')
+        outcomes=[]
+        def run():
+            try:current.transcribe(b'hang')
+            except voice().VoiceError as exc:outcomes.append(exc.code)
+        job=Thread(target=run);job.start()
+        deadline=time.monotonic()+2
+        while not current.status()['busy'] and time.monotonic()<deadline:time.sleep(.01)
+        current._process.terminate()
+        job.join(3)
+        assert not job.is_alive() and outcomes==['MODEL_ERROR']
+        assert not current.status()['busy']
+        assert current.transcribe(b'audio')['status']=='ready'
+        current.close()
+>       assert current.status()['worker']['state']=='closed'
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'worker'
+
+tests\test_voice.py:303: KeyError
+=========================== short test summary info ===========================
+FAILED tests/test_voice.py::test_dead_idle_worker_is_reported_and_first_new_request_recovers
+FAILED tests/test_voice.py::test_forced_active_worker_death_releases_slot_and_next_request_recovers
+2 failed, 19 deselected in 4.94s

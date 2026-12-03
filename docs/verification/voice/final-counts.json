@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-02",
+  "command": "python -m pytest -q --junitxml=.tmp/voice-final-tests/final-after-review.xml",
+  "environment": {
+    "QT_QPA_PLATFORM": "offscreen",
+    "DIG_KNOWLEDGE_CLOUD": "0",
+    "GIT_CONFIG_COUNT": "0",
+    "loopback_permission": "scoped elevated run"
+  },
+  "completed_summary": {
+    "passed": 462,
+    "failed": 1,
+    "skipped": 1,
+    "subtests_passed": 505,
+    "warnings": 1,
+    "seconds": 172.85
+  },
+  "parent_exit_code": null,
+  "exit_note": "Completed log and JUnit verified. Parent process session already closed; return code not separately recovered. This is not an all-pass run.",
+  "new_voice_files": {
+    "test_voice": {
+      "executed": 19,
+      "failed": 0,
+      "skipped": 0
+    },
+    "test_voice_api": {
+      "executed": 33,
+      "failed": 0,
+      "skipped": 0
+    },
+    "test_voice_assets": {
+      "executed": 1,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "priority_existing_files": {
+    "test_web_dashboard": {
+      "executed": 12,
+      "failed": 0,
+      "skipped": 0
+    },
+    "test_web_control_assets": {
+      "executed": 2,
+      "failed": 0,
+      "skipped": 0
+    },
+    "test_web_control_runtime": {
+      "executed": 16,
+      "failed": 0,
+      "skipped": 0
+    },
+    "test_unified_agent": {
+      "executed": 51,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "failures": [
+    {
+      "classname": "tests.test_firmware.FirmwareTests",
+      "name": "test_reference_provenance_and_no_copied_credentials",
+      "time": "0.005"
+    }
+  ],
+  "skipped": [
+    {
+      "classname": "tests.test_knowledge_rag.KnowledgeTests",
+      "name": "test_markdown_scan_does_not_follow_file_or_directory_symlinks",
+      "time": "0.036"
+    }
+  ]
+}

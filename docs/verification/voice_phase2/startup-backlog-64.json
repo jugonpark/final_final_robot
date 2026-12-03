@@ -1,0 +1,867 @@
+{
+  "scope": "ACTUAL local STT, control loop and camera attempt; SIMULATED in-memory radar; no motor/UDP",
+  "logical_cpus": 12,
+  "phases": [],
+  "blocked_network_attempts": [
+    {
+      "kind": "non_loopback_TCP",
+      "blocked": true,
+      "host": "142.250.198.46",
+      "port": 443,
+      "stack": [
+        "client.py:endheaders:1362",
+        "client.py:_send_output:1122",
+        "client.py:send:1066",
+        "client.py:connect:1501",
+        "client.py:connect:1032",
+        "socket.py:create_connection:853",
+        "runtime_measure.py:connect:73"
+      ]
+    }
+  ],
+  "cloud_llm_exercised": false,
+  "camera": {
+    "actual_status": "INFERENCING_GESTURE",
+    "actual_camera_status": "CAPTURING",
+    "error": null,
+    "tracking_error": null,
+    "actual_capture_frames": 182,
+    "actual_inference_frames": 5,
+    "measurement_mode": "actual existing VisionStream camera + MediaPipe/YOLO"
+  },
+  "actions": [
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "camera_power",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    },
+    {
+      "action": "operator_heartbeat",
+      "phase": "warmup"
+    }
+  ],
+  "test_server_backlog": 64,
+  "browser_errors": [],
+  "browser_console_errors": [
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+  ],
+  "script_responses": [
+    {
+      "url": "http://127.0.0.1:57368/voice.js",
+      "status": 200,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "url": "http://127.0.0.1:57368/app.js",
+      "status": 200,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "url": "http://127.0.0.1:57368/voice.js",
+      "status": 200,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "url": "http://127.0.0.1:57368/app.js",
+      "status": 200,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "url": "http://127.0.0.1:57368/voice.js",
+      "status": 200,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "url": "http://127.0.0.1:57368/app.js",
+      "status": 200,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "url": "http://127.0.0.1:57368/voice.js",
+      "status": 200,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "url": "http://127.0.0.1:57368/app.js",
+      "status": 200,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "url": "http://127.0.0.1:57368/voice.js",
+      "status": 200,
+      "mime": "text/javascript; charset=utf-8"
+    }
+  ],
+  "failed_requests": [
+    {
+      "url": "http://127.0.0.1:57368/icons/play.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/refresh.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/eye.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/rotate-left.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/arrow-up.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/api/control",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/file-text.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/gamepad.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/app.js",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/dig-avatar-smile.png",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/activity.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/settings.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/stop.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/shield.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/dig-avatar-thinking.png",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/send.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/lock.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/robot.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/play.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/refresh.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/camera.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/eye.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/rotate-left.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/arrow-up.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/rotate-right.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/arrow-left.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:57368/icons/arrow-right.svg",
+      "failure": "net::ERR_CONNECTION_REFUSED"
+    }
+  ],
+  "startup_checks": [
+    {
+      "attempt": 1,
+      "app_initialized": true
+    },
+    {
+      "attempt": 2,
+      "app_initialized": true
+    },
+    {
+      "attempt": 3,
+      "app_initialized": true
+    },
+    {
+      "attempt": 4,
+      "app_initialized": true
+    },
+    {
+      "attempt": 5,
+      "app_initialized": false
+    }
+  ]
+}

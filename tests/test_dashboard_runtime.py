@@ -48,6 +48,11 @@ class DashboardRuntimeTests(unittest.TestCase):
         self.assertIsNone(stream.error)
         self.assertEqual(stream.latest()['frame'].timestamp, newest[0])
         self.assertEqual(stream.latest()['metrics']['skipped_capture_frames'], 1)
+        timing=stream.latest()['timestamps']
+        self.assertEqual(timing['captured_at'],newest[0])
+        ordered=[timing[k] for k in ('captured_at','inference_started_at','yolo_completed_at',
+                                    'mediapipe_started_at','mediapipe_completed_at','published_at')]
+        self.assertEqual(ordered,sorted(ordered))
 
     def test_stopping_live_stream_releases_camera_in_capture_worker(self):
         from types import SimpleNamespace

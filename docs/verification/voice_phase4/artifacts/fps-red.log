@@ -1,0 +1,20 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+________ test_display_fps_uses_monotonic_seconds_and_retains_long_gap _________
+
+    def test_display_fps_uses_monotonic_seconds_and_retains_long_gap():
+        rates=display_rates([{'mono':10.0},{'mono':10.2},{'mono':12.2}])
+>       assert rates==pytest.approx([5,.5])
+E       assert [5000.000000000018, 500.0] == approx([5 ± 5....5 ± 5.0e-07])
+E         
+E         comparison failed. Mismatched elements: 2 / 2:
+E         Max absolute difference: 4995.000000000018
+E         Max relative difference: 0.999
+E         Index | Obtained          | Expected     
+E         0     | 5000.000000000018 | 5 ± 5.0e-06  
+E         1     | 500.0             | 0.5 ± 5.0e-07
+
+tests\test_realtime_measurements.py:12: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_realtime_measurements.py::test_display_fps_uses_monotonic_seconds_and_retains_long_gap
+1 failed in 1.38s

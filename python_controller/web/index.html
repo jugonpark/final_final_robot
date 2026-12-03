@@ -6,6 +6,7 @@
   <title>D.I.G. 중앙관제</title>
   <link rel="icon" type="image/png" href="/dig-avatar-smile.png">
   <link rel="stylesheet" href="/style.css">
+  <script src="/voice.js" defer></script>
   <script src="/app.js" defer></script>
 </head>
 <body>
@@ -69,7 +70,20 @@
             </div>
             <div class="compose">
               <div class="examples" aria-label="예시 명령"><button class="outline" id="program-example" type="button" data-example="우리 프로그램을 좀 설명해 줄래?" hidden>프로그램 소개</button><button class="outline" type="button" data-example="앞으로 5cm 가고 뒤로 5cm 가">전진 5cm → 후진 5cm</button><button class="outline" type="button" data-example="왼쪽으로 10cm 가">왼쪽 10cm</button><button class="outline" type="button" data-example="좌로 한바퀴 회전해">좌회전 360°</button></div>
-              <form id="plan-form"><label class="sr-only" for="prompt">D.I.G.에게 보내는 메시지</label><input id="prompt" maxlength="350" placeholder="예: 앞으로 5cm 이동해" required><button class="primary" type="submit"><img src="/icons/send.svg" alt=""><span id="chat-submit">계획 생성</span></button></form>
+              <div class="voice-toolbar" role="group" aria-label="음성 입력">
+                <button id="voice-record" class="outline" type="button" aria-pressed="false">마이크 시작</button>
+                <span id="voice-time" class="voice-time">0.0 / 15초</span>
+                <meter id="voice-level" min="0" max="1" value="0" aria-label="마이크 입력 음량"></meter>
+                <button id="voice-cancel" class="ghost" type="button" hidden>취소</button>
+              </div>
+              <p id="voice-state" class="muted voice-status" role="status" data-state="IDLE">음성 입력 대기</p>
+              <div id="voice-result-review" class="voice-result-review" hidden>
+                <label for="voice-result">인식 결과 확인 · 350자 이내로 수정</label>
+                <textarea id="voice-result" rows="2"></textarea>
+                <button id="voice-apply" class="outline" type="button">입력창에 적용</button>
+              </div>
+              <form id="plan-form"><label class="sr-only" for="prompt">D.I.G.에게 보내는 메시지</label><input id="prompt" maxlength="350" placeholder="예: 앞으로 5cm 이동해" required><button id="plan-submit" class="primary" type="submit"><img src="/icons/send.svg" alt=""><span id="chat-submit">계획 생성</span></button></form>
+              <p class="muted voice-hint">음성은 자동 전송하지 않습니다. 방향·거리·부정을 확인한 뒤 전송하세요.</p>
             </div>
           </article>
           <article class="card draft-panel">
@@ -193,6 +207,35 @@
       </section>
       <section data-panel="settings" hidden>
         <h1>설정</h1>
+        <article class="card voice-settings">
+          <h2>음성 입력 · 한국어 응답</h2>
+          <div class="card-body voice-settings-grid">
+            <div class="voice-settings-group">
+              <label for="voice-device">마이크</label>
+              <select id="voice-device"><option value="">시스템 기본 마이크</option></select>
+              <p id="voice-device-status" class="muted" role="status">연결된 오디오 입력 확인 중</p>
+              <div class="voice-test-row"><button id="voice-mic-test" class="outline" type="button">마이크 테스트</button><meter id="voice-test-level" min="0" max="1" value="0" aria-label="테스트 마이크 입력 음량"></meter><span id="voice-test-time" class="voice-time">0.0 / 15초</span><button id="voice-test-cancel" class="ghost" type="button" hidden>취소</button></div>
+              <p id="voice-settings-state" class="muted" role="status">음성 입력 대기</p>
+              <label for="voice-model">로컬 음성인식 모델</label>
+              <select id="voice-model"><option value="small">Small · 기본</option><option value="base">Base · 경량</option></select>
+              <p id="voice-model-status" class="muted" role="status">모델 준비 상태 확인 중</p>
+              <button id="voice-refresh" class="outline" type="button">장치·모델 상태 다시 확인</button>
+              <p class="muted">모델은 별도 설치 스크립트로 준비합니다. 관제 중 자동 다운로드하지 않습니다.</p>
+            </div>
+            <div class="voice-settings-group">
+              <label class="voice-toggle"><input id="voice-tts-enabled" type="checkbox">AI 답변 음성 재생 사용</label>
+              <label for="voice-tts-voice">한국어 음성</label>
+              <select id="voice-tts-voice"></select>
+              <label for="voice-tts-volume">음량</label>
+              <input id="voice-tts-volume" type="range" min="0" max="1" step="0.1" value="0.8">
+              <label for="voice-tts-rate">읽기 속도</label>
+              <input id="voice-tts-rate" type="range" min="0.5" max="1.5" step="0.1" value="1">
+              <button id="voice-tts-stop" class="outline" type="button">음성 재생 취소</button>
+              <p id="voice-tts-status" class="muted" role="status">한국어 음성 확인 중</p>
+              <p class="muted">녹음·인식 중에는 AI 답변을 읽지 않습니다. 이동은 기존 실행 승인 절차를 거칩니다.</p>
+            </div>
+          </div>
+        </article>
         <div class="columns equal"><div class="stack"><article class="card"><h2><img src="/icons/plug.svg" alt="">ESP32 연결</h2><div class="card-body">
           <form id="esp-ip-form" class="actions"><label for="esp-ip">ESP32 IPv4</label><input id="esp-ip" type="text" inputmode="decimal" maxlength="15" required><button class="outline">저장</button></form>
           <dl class="data" id="esp-settings"></dl><div id="web-connection" class="actions" hidden><button type="button" class="primary" id="web-connect">ESP32 연결</button><button type="button" class="outline" id="web-disconnect" data-command="disconnect_robot">정지 후 해제</button></div>

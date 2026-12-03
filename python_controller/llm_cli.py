@@ -5,6 +5,7 @@ from pathlib import Path
 import sys
 
 from dotenv import dotenv_values
+from python_controller.llm.environment import load_environment as _load_environment, motion_timeout
 
 from python_controller.execution.control_lease import ESP32_COMMAND_PORT, ESP32_TELEMETRY_PORT
 from python_controller.execution.motion_executor import HEARTBEAT_S, LLMMotionExecutor, MotionError
@@ -21,8 +22,7 @@ def _preview(plan):
 
 
 def load_environment():
-    return {**{key: value for key, value in dotenv_values(".env", interpolate=False).items()
-               if value is not None}, **os.environ}
+    return _load_environment(dotenv_values)
 
 
 def prepare_plan(command, config, emit=None):
@@ -44,21 +44,6 @@ def prepare_plan(command, config, emit=None):
         if plan.needs_clarification:
             raise PlanError("MODEL_REQUESTED_CLARIFICATION")
     return plan
-
-
-def motion_timeout(config):
-    try:
-        if (int(config.get("ESP32_COMMAND_PORT", ESP32_COMMAND_PORT)) != ESP32_COMMAND_PORT
-                or int(config.get("ESP32_TELEMETRY_PORT", ESP32_TELEMETRY_PORT)) != ESP32_TELEMETRY_PORT
-                or float(config.get("LLM_LINEAR_SPEED_CM_S", 5)) != 5
-                or float(config.get("LLM_HEARTBEAT_S", HEARTBEAT_S)) != HEARTBEAT_S):
-            raise ValueError
-        timeout = float(config.get("LLM_TELEMETRY_TIMEOUT_S", .8))
-        if not .4 <= timeout <= .8:
-            raise ValueError
-    except ValueError:
-        raise PlanError("INVALID_ESP32_OR_TIMING_SETTING") from None
-    return timeout
 
 
 def _run(args, config, log):

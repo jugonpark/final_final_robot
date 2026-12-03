@@ -1,0 +1,5776 @@
+{
+  "started_wall": 1796214421.2615592,
+  "duration_required_seconds": 1800,
+  "source_hashes": {
+    "python_controller/web_dashboard.py": "cd263add9fbe7bd31e2e5926ae14b24361044040d8625daad640c00f7d41c2a2",
+    "python_controller/voice/voice_service.py": "544bf59431e35d65333c2802daa5313b407207e48295995a4a2cd06288d512cb",
+    "python_controller/voice/transcriber.py": "887b92f043f6b935f5a65bac422acf8a1948204d35595d14b7afc8b29fde0677",
+    "python_controller/web/voice.js": "068a08efe69bb30b088076505d3bb6c0fbb4476eaae8c4cc1c059450b5fb660a",
+    "python_controller/web/app.js": "f30c48ac009d557390baf9e85076c3ac370154146772aeb2ca32b8f97e3c49bb"
+  },
+  "stt_primary": [
+    {
+      "index": 1,
+      "model": "base",
+      "case": "ko-01.wav",
+      "reference": "앞으로 10센티미터 이동해.",
+      "http": 200,
+      "seconds": 4.968991100031417,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 이동해"
+      }
+    },
+    {
+      "index": 2,
+      "model": "base",
+      "case": "ko-02.wav",
+      "reference": "뒤로 15센티미터 이동해.",
+      "http": 200,
+      "seconds": 0.9244851999683306,
+      "result": {
+        "status": "ready",
+        "text": "뒤로 15cm 이동해"
+      }
+    },
+    {
+      "index": 3,
+      "model": "base",
+      "case": "ko-03.wav",
+      "reference": "왼쪽으로 20센티미터 가.",
+      "http": 200,
+      "seconds": 1.2635082000051625,
+      "result": {
+        "status": "ready",
+        "text": "왼쪽으로 20cm다"
+      }
+    },
+    {
+      "index": 4,
+      "model": "base",
+      "case": "ko-04.wav",
+      "reference": "오른쪽으로 5센티미터 가.",
+      "http": 200,
+      "seconds": 1.582027599972207,
+      "result": {
+        "status": "ready",
+        "text": "오른쪽으로 5cm가"
+      }
+    },
+    {
+      "index": 5,
+      "model": "base",
+      "case": "ko-05.wav",
+      "reference": "앞으로 10센티미터 가고 뒤로 5센티미터 가.",
+      "http": 200,
+      "seconds": 1.5756154999835417,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 가고 뒤로 5cm가"
+      }
+    },
+    {
+      "index": 6,
+      "model": "base",
+      "case": "ko-06.wav",
+      "reference": "첫 번째 동작을 15센티미터로 수정해.",
+      "http": 200,
+      "seconds": 1.570593899989035,
+      "result": {
+        "status": "ready",
+        "text": "첫 번째 동작을 15cm로 수정해"
+      }
+    },
+    {
+      "index": 7,
+      "model": "base",
+      "case": "ko-07.wav",
+      "reference": "레이더 상태 알려줘.",
+      "http": 200,
+      "seconds": 1.4972569000092335,
+      "result": {
+        "status": "ready",
+        "text": "레이더 상태 알려줘"
+      }
+    },
+    {
+      "index": 8,
+      "model": "base",
+      "case": "ko-08.wav",
+      "reference": "지금 왜 멈춰 있어?",
+      "http": 200,
+      "seconds": 1.4960574000142515,
+      "result": {
+        "status": "ready",
+        "text": "지금 왜 멈춰 있어?"
+      }
+    },
+    {
+      "index": 9,
+      "model": "base",
+      "case": "ko-09.wav",
+      "reference": "카메라 화면 보여줘.",
+      "http": 200,
+      "seconds": 1.4767268999712542,
+      "result": {
+        "status": "ready",
+        "text": "다메라 화면 보여줘."
+      }
+    },
+    {
+      "index": 10,
+      "model": "base",
+      "case": "ko-10.wav",
+      "reference": "수동 제어 모드로 바꿔줘.",
+      "http": 200,
+      "seconds": 1.4706446999916807,
+      "result": {
+        "status": "ready",
+        "text": "수동 제어 모드로 바꿔줘."
+      }
+    },
+    {
+      "index": 11,
+      "model": "base",
+      "case": "ko-11.wav",
+      "reference": "멈춰.",
+      "http": 200,
+      "seconds": 1.5311076999641955,
+      "result": {
+        "status": "ready",
+        "text": "멈추어"
+      }
+    },
+    {
+      "index": 12,
+      "model": "base",
+      "case": "ko-12.wav",
+      "reference": "긴급 정지.",
+      "http": 200,
+      "seconds": 1.3931830000365153,
+      "result": {
+        "status": "ready",
+        "text": "긴급 정지"
+      }
+    },
+    {
+      "index": 13,
+      "model": "base",
+      "case": "ko-13.wav",
+      "reference": "정지하지 마.",
+      "http": 200,
+      "seconds": 1.5741352000040933,
+      "result": {
+        "status": "ready",
+        "text": "청지하지 마"
+      }
+    },
+    {
+      "index": 14,
+      "model": "base",
+      "case": "ko-14.wav",
+      "reference": "멈춰라는 명령을 설명해 줘.",
+      "http": 200,
+      "seconds": 1.479764299991075,
+      "result": {
+        "status": "ready",
+        "text": "멈출하는 명령을 설명해줘"
+      }
+    },
+    {
+      "index": 15,
+      "model": "base",
+      "case": "ko-01.wav",
+      "reference": "앞으로 10센티미터 이동해.",
+      "http": 200,
+      "seconds": 1.5068425000063144,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 이동해"
+      }
+    },
+    {
+      "index": 16,
+      "model": "base",
+      "case": "ko-02.wav",
+      "reference": "뒤로 15센티미터 이동해.",
+      "http": 200,
+      "seconds": 1.42504259996349,
+      "result": {
+        "status": "ready",
+        "text": "뒤로 15cm 이동해"
+      }
+    },
+    {
+      "index": 17,
+      "model": "base",
+      "case": "ko-03.wav",
+      "reference": "왼쪽으로 20센티미터 가.",
+      "http": 200,
+      "seconds": 1.4269008000264876,
+      "result": {
+        "status": "ready",
+        "text": "왼쪽으로 20cm다"
+      }
+    },
+    {
+      "index": 18,
+      "model": "base",
+      "case": "ko-04.wav",
+      "reference": "오른쪽으로 5센티미터 가.",
+      "http": 200,
+      "seconds": 1.5698493999661878,
+      "result": {
+        "status": "ready",
+        "text": "오른쪽으로 5cm가"
+      }
+    },
+    {
+      "index": 19,
+      "model": "base",
+      "case": "ko-05.wav",
+      "reference": "앞으로 10센티미터 가고 뒤로 5센티미터 가.",
+      "http": 200,
+      "seconds": 1.4739642000058666,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 가고 뒤로 5cm가"
+      }
+    },
+    {
+      "index": 20,
+      "model": "base",
+      "case": "ko-06.wav",
+      "reference": "첫 번째 동작을 15센티미터로 수정해.",
+      "http": 200,
+      "seconds": 1.4637642999878153,
+      "result": {
+        "status": "ready",
+        "text": "첫 번째 동작을 15cm로 수정해"
+      }
+    },
+    {
+      "index": 21,
+      "model": "base",
+      "case": "ko-07.wav",
+      "reference": "레이더 상태 알려줘.",
+      "http": 200,
+      "seconds": 1.3631251000333577,
+      "result": {
+        "status": "ready",
+        "text": "레이더 상태 알려줘"
+      }
+    },
+    {
+      "index": 22,
+      "model": "base",
+      "case": "ko-08.wav",
+      "reference": "지금 왜 멈춰 있어?",
+      "http": 200,
+      "seconds": 1.6484294999972917,
+      "result": {
+        "status": "ready",
+        "text": "지금 왜 멈춰 있어?"
+      }
+    },
+    {
+      "index": 23,
+      "model": "base",
+      "case": "ko-09.wav",
+      "reference": "카메라 화면 보여줘.",
+      "http": 200,
+      "seconds": 1.3935822999919765,
+      "result": {
+        "status": "ready",
+        "text": "다메라 화면 보여줘."
+      }
+    },
+    {
+      "index": 24,
+      "model": "base",
+      "case": "ko-10.wav",
+      "reference": "수동 제어 모드로 바꿔줘.",
+      "http": 200,
+      "seconds": 1.5124513999908231,
+      "result": {
+        "status": "ready",
+        "text": "수동 제어 모드로 바꿔줘."
+      }
+    },
+    {
+      "index": 25,
+      "model": "base",
+      "case": "ko-11.wav",
+      "reference": "멈춰.",
+      "http": 200,
+      "seconds": 1.7101797999930568,
+      "result": {
+        "status": "ready",
+        "text": "멈추어"
+      }
+    },
+    {
+      "index": 26,
+      "model": "base",
+      "case": "ko-12.wav",
+      "reference": "긴급 정지.",
+      "http": 200,
+      "seconds": 1.446100800007116,
+      "result": {
+        "status": "ready",
+        "text": "긴급 정지"
+      }
+    },
+    {
+      "index": 27,
+      "model": "base",
+      "case": "ko-13.wav",
+      "reference": "정지하지 마.",
+      "http": 200,
+      "seconds": 1.5781373999780044,
+      "result": {
+        "status": "ready",
+        "text": "청지하지 마"
+      }
+    },
+    {
+      "index": 28,
+      "model": "base",
+      "case": "ko-14.wav",
+      "reference": "멈춰라는 명령을 설명해 줘.",
+      "http": 200,
+      "seconds": 1.650606199982576,
+      "result": {
+        "status": "ready",
+        "text": "멈출하는 명령을 설명해줘"
+      }
+    },
+    {
+      "index": 29,
+      "model": "base",
+      "case": "ko-01.wav",
+      "reference": "앞으로 10센티미터 이동해.",
+      "http": 200,
+      "seconds": 1.501657300046645,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 이동해"
+      }
+    },
+    {
+      "index": 30,
+      "model": "base",
+      "case": "ko-02.wav",
+      "reference": "뒤로 15센티미터 이동해.",
+      "http": 200,
+      "seconds": 1.629660699982196,
+      "result": {
+        "status": "ready",
+        "text": "뒤로 15cm 이동해"
+      }
+    },
+    {
+      "index": 31,
+      "model": "base",
+      "case": "ko-03.wav",
+      "reference": "왼쪽으로 20센티미터 가.",
+      "http": 200,
+      "seconds": 1.4395103999995627,
+      "result": {
+        "status": "ready",
+        "text": "왼쪽으로 20cm다"
+      }
+    },
+    {
+      "index": 32,
+      "model": "base",
+      "case": "ko-04.wav",
+      "reference": "오른쪽으로 5센티미터 가.",
+      "http": 200,
+      "seconds": 1.600251899973955,
+      "result": {
+        "status": "ready",
+        "text": "오른쪽으로 5cm가"
+      }
+    },
+    {
+      "index": 33,
+      "model": "base",
+      "case": "ko-05.wav",
+      "reference": "앞으로 10센티미터 가고 뒤로 5센티미터 가.",
+      "http": 200,
+      "seconds": 1.3599719000048935,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 가고 뒤로 5cm가"
+      }
+    },
+    {
+      "index": 34,
+      "model": "base",
+      "case": "ko-06.wav",
+      "reference": "첫 번째 동작을 15센티미터로 수정해.",
+      "http": 200,
+      "seconds": 1.5683988999808207,
+      "result": {
+        "status": "ready",
+        "text": "첫 번째 동작을 15cm로 수정해"
+      }
+    },
+    {
+      "index": 35,
+      "model": "base",
+      "case": "ko-07.wav",
+      "reference": "레이더 상태 알려줘.",
+      "http": 200,
+      "seconds": 1.588637100008782,
+      "result": {
+        "status": "ready",
+        "text": "레이더 상태 알려줘"
+      }
+    },
+    {
+      "index": 36,
+      "model": "base",
+      "case": "ko-08.wav",
+      "reference": "지금 왜 멈춰 있어?",
+      "http": 200,
+      "seconds": 1.4545743000344373,
+      "result": {
+        "status": "ready",
+        "text": "지금 왜 멈춰 있어?"
+      }
+    },
+    {
+      "index": 37,
+      "model": "base",
+      "case": "ko-09.wav",
+      "reference": "카메라 화면 보여줘.",
+      "http": 200,
+      "seconds": 0.9317245000274852,
+      "result": {
+        "status": "ready",
+        "text": "다메라 화면 보여줘."
+      }
+    },
+    {
+      "index": 38,
+      "model": "base",
+      "case": "ko-10.wav",
+      "reference": "수동 제어 모드로 바꿔줘.",
+      "http": 200,
+      "seconds": 0.8911580999847502,
+      "result": {
+        "status": "ready",
+        "text": "수동 제어 모드로 바꿔줘."
+      }
+    },
+    {
+      "index": 39,
+      "model": "base",
+      "case": "ko-11.wav",
+      "reference": "멈춰.",
+      "http": 200,
+      "seconds": 0.8183488000067882,
+      "result": {
+        "status": "ready",
+        "text": "멈추어"
+      }
+    },
+    {
+      "index": 40,
+      "model": "base",
+      "case": "ko-12.wav",
+      "reference": "긴급 정지.",
+      "http": 200,
+      "seconds": 0.8241491999942809,
+      "result": {
+        "status": "ready",
+        "text": "긴급 정지"
+      }
+    },
+    {
+      "index": 41,
+      "model": "base",
+      "case": "ko-13.wav",
+      "reference": "정지하지 마.",
+      "http": 200,
+      "seconds": 0.87714599998435,
+      "result": {
+        "status": "ready",
+        "text": "청지하지 마"
+      }
+    },
+    {
+      "index": 42,
+      "model": "base",
+      "case": "ko-14.wav",
+      "reference": "멈춰라는 명령을 설명해 줘.",
+      "http": 200,
+      "seconds": 0.8946212999871932,
+      "result": {
+        "status": "ready",
+        "text": "멈출하는 명령을 설명해줘"
+      }
+    },
+    {
+      "index": 43,
+      "model": "base",
+      "case": "ko-01.wav",
+      "reference": "앞으로 10센티미터 이동해.",
+      "http": 200,
+      "seconds": 0.83959310001228,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 이동해"
+      }
+    },
+    {
+      "index": 44,
+      "model": "base",
+      "case": "ko-02.wav",
+      "reference": "뒤로 15센티미터 이동해.",
+      "http": 200,
+      "seconds": 0.8668226000154391,
+      "result": {
+        "status": "ready",
+        "text": "뒤로 15cm 이동해"
+      }
+    },
+    {
+      "index": 45,
+      "model": "base",
+      "case": "ko-03.wav",
+      "reference": "왼쪽으로 20센티미터 가.",
+      "http": 200,
+      "seconds": 0.9810904999612831,
+      "result": {
+        "status": "ready",
+        "text": "왼쪽으로 20cm다"
+      }
+    },
+    {
+      "index": 46,
+      "model": "base",
+      "case": "ko-04.wav",
+      "reference": "오른쪽으로 5센티미터 가.",
+      "http": 200,
+      "seconds": 0.9132557999691926,
+      "result": {
+        "status": "ready",
+        "text": "오른쪽으로 5cm가"
+      }
+    },
+    {
+      "index": 47,
+      "model": "base",
+      "case": "ko-05.wav",
+      "reference": "앞으로 10센티미터 가고 뒤로 5센티미터 가.",
+      "http": 200,
+      "seconds": 0.9453840999631211,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 가고 뒤로 5cm가"
+      }
+    },
+    {
+      "index": 48,
+      "model": "base",
+      "case": "ko-06.wav",
+      "reference": "첫 번째 동작을 15센티미터로 수정해.",
+      "http": 200,
+      "seconds": 0.9316803999827243,
+      "result": {
+        "status": "ready",
+        "text": "첫 번째 동작을 15cm로 수정해"
+      }
+    },
+    {
+      "index": 49,
+      "model": "base",
+      "case": "ko-07.wav",
+      "reference": "레이더 상태 알려줘.",
+      "http": 200,
+      "seconds": 0.8344517999794334,
+      "result": {
+        "status": "ready",
+        "text": "레이더 상태 알려줘"
+      }
+    },
+    {
+      "index": 50,
+      "model": "base",
+      "case": "ko-08.wav",
+      "reference": "지금 왜 멈춰 있어?",
+      "http": 200,
+      "seconds": 0.9071735999896191,
+      "result": {
+        "status": "ready",
+        "text": "지금 왜 멈춰 있어?"
+      }
+    },
+    {
+      "index": 51,
+      "model": "small",
+      "case": "ko-01.wav",
+      "reference": "앞으로 10센티미터 이동해.",
+      "http": 200,
+      "seconds": 5.072972199996002,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 이동해"
+      }
+    },
+    {
+      "index": 52,
+      "model": "small",
+      "case": "ko-02.wav",
+      "reference": "뒤로 15센티미터 이동해.",
+      "http": 200,
+      "seconds": 2.980260099982843,
+      "result": {
+        "status": "ready",
+        "text": "뒤로 15cm 이동해"
+      }
+    },
+    {
+      "index": 53,
+      "model": "small",
+      "case": "ko-03.wav",
+      "reference": "왼쪽으로 20센티미터 가.",
+      "http": 200,
+      "seconds": 2.824364500003867,
+      "result": {
+        "status": "ready",
+        "text": "왼쪽으로 20cm다."
+      }
+    },
+    {
+      "index": 54,
+      "model": "small",
+      "case": "ko-04.wav",
+      "reference": "오른쪽으로 5센티미터 가.",
+      "http": 200,
+      "seconds": 2.797876600001473,
+      "result": {
+        "status": "ready",
+        "text": "오른쪽으로 5cm다"
+      }
+    },
+    {
+      "index": 55,
+      "model": "small",
+      "case": "ko-05.wav",
+      "reference": "앞으로 10센티미터 가고 뒤로 5센티미터 가.",
+      "http": 200,
+      "seconds": 2.7540884999907576,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 가고 뒤로 5cm 가"
+      }
+    },
+    {
+      "index": 56,
+      "model": "small",
+      "case": "ko-06.wav",
+      "reference": "첫 번째 동작을 15센티미터로 수정해.",
+      "http": 200,
+      "seconds": 2.749928200035356,
+      "result": {
+        "status": "ready",
+        "text": "첫 번째 동작을 15cm로 수정해."
+      }
+    },
+    {
+      "index": 57,
+      "model": "small",
+      "case": "ko-07.wav",
+      "reference": "레이더 상태 알려줘.",
+      "http": 200,
+      "seconds": 2.6591408000094816,
+      "result": {
+        "status": "ready",
+        "text": "레이더 상태 알려줘"
+      }
+    },
+    {
+      "index": 58,
+      "model": "small",
+      "case": "ko-08.wav",
+      "reference": "지금 왜 멈춰 있어?",
+      "http": 200,
+      "seconds": 2.609204399981536,
+      "result": {
+        "status": "ready",
+        "text": "지금 왜 멈춰있어?"
+      }
+    },
+    {
+      "index": 59,
+      "model": "small",
+      "case": "ko-09.wav",
+      "reference": "카메라 화면 보여줘.",
+      "http": 200,
+      "seconds": 2.7846856999676675,
+      "result": {
+        "status": "ready",
+        "text": "카메라 화면 보여줘."
+      }
+    },
+    {
+      "index": 60,
+      "model": "small",
+      "case": "ko-10.wav",
+      "reference": "수동 제어 모드로 바꿔줘.",
+      "http": 200,
+      "seconds": 2.8648390999878757,
+      "result": {
+        "status": "ready",
+        "text": "수동 제어 모드로 바꿔죠."
+      }
+    },
+    {
+      "index": 61,
+      "model": "small",
+      "case": "ko-11.wav",
+      "reference": "멈춰.",
+      "http": 200,
+      "seconds": 2.6022624999750406,
+      "result": {
+        "status": "ready",
+        "text": "멈춰"
+      }
+    },
+    {
+      "index": 62,
+      "model": "small",
+      "case": "ko-12.wav",
+      "reference": "긴급 정지.",
+      "http": 200,
+      "seconds": 2.612829000048805,
+      "result": {
+        "status": "ready",
+        "text": "긴급 정지"
+      }
+    },
+    {
+      "index": 63,
+      "model": "small",
+      "case": "ko-13.wav",
+      "reference": "정지하지 마.",
+      "http": 200,
+      "seconds": 2.5717618000344373,
+      "result": {
+        "status": "ready",
+        "text": "정지하지 마"
+      }
+    },
+    {
+      "index": 64,
+      "model": "small",
+      "case": "ko-14.wav",
+      "reference": "멈춰라는 명령을 설명해 줘.",
+      "http": 200,
+      "seconds": 2.8414519000216387,
+      "result": {
+        "status": "ready",
+        "text": "멈추라는 명령을 설명해줘"
+      }
+    },
+    {
+      "index": 65,
+      "model": "small",
+      "case": "ko-01.wav",
+      "reference": "앞으로 10센티미터 이동해.",
+      "http": 200,
+      "seconds": 2.6233054000185803,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 이동해"
+      }
+    },
+    {
+      "index": 66,
+      "model": "small",
+      "case": "ko-02.wav",
+      "reference": "뒤로 15센티미터 이동해.",
+      "http": 200,
+      "seconds": 2.6723314999835566,
+      "result": {
+        "status": "ready",
+        "text": "뒤로 15cm 이동해"
+      }
+    },
+    {
+      "index": 67,
+      "model": "small",
+      "case": "ko-03.wav",
+      "reference": "왼쪽으로 20센티미터 가.",
+      "http": 200,
+      "seconds": 2.655344899976626,
+      "result": {
+        "status": "ready",
+        "text": "왼쪽으로 20cm다."
+      }
+    },
+    {
+      "index": 68,
+      "model": "small",
+      "case": "ko-04.wav",
+      "reference": "오른쪽으로 5센티미터 가.",
+      "http": 200,
+      "seconds": 2.683781099971384,
+      "result": {
+        "status": "ready",
+        "text": "오른쪽으로 5cm다"
+      }
+    },
+    {
+      "index": 69,
+      "model": "small",
+      "case": "ko-05.wav",
+      "reference": "앞으로 10센티미터 가고 뒤로 5센티미터 가.",
+      "http": 200,
+      "seconds": 2.8404453999828547,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 가고 뒤로 5cm 가"
+      }
+    },
+    {
+      "index": 70,
+      "model": "small",
+      "case": "ko-06.wav",
+      "reference": "첫 번째 동작을 15센티미터로 수정해.",
+      "http": 200,
+      "seconds": 2.860075299977325,
+      "result": {
+        "status": "ready",
+        "text": "첫 번째 동작을 15cm로 수정해."
+      }
+    },
+    {
+      "index": 71,
+      "model": "small",
+      "case": "ko-07.wav",
+      "reference": "레이더 상태 알려줘.",
+      "http": 200,
+      "seconds": 2.8838332000304945,
+      "result": {
+        "status": "ready",
+        "text": "레이더 상태 알려줘"
+      }
+    },
+    {
+      "index": 72,
+      "model": "small",
+      "case": "ko-08.wav",
+      "reference": "지금 왜 멈춰 있어?",
+      "http": 200,
+      "seconds": 2.7511922999983653,
+      "result": {
+        "status": "ready",
+        "text": "지금 왜 멈춰있어?"
+      }
+    },
+    {
+      "index": 73,
+      "model": "small",
+      "case": "ko-09.wav",
+      "reference": "카메라 화면 보여줘.",
+      "http": 200,
+      "seconds": 2.885890300036408,
+      "result": {
+        "status": "ready",
+        "text": "카메라 화면 보여줘."
+      }
+    },
+    {
+      "index": 74,
+      "model": "small",
+      "case": "ko-10.wav",
+      "reference": "수동 제어 모드로 바꿔줘.",
+      "http": 200,
+      "seconds": 2.7724564999807626,
+      "result": {
+        "status": "ready",
+        "text": "수동 제어 모드로 바꿔죠."
+      }
+    },
+    {
+      "index": 75,
+      "model": "small",
+      "case": "ko-11.wav",
+      "reference": "멈춰.",
+      "http": 200,
+      "seconds": 2.8027195000322536,
+      "result": {
+        "status": "ready",
+        "text": "멈춰"
+      }
+    },
+    {
+      "index": 76,
+      "model": "small",
+      "case": "ko-12.wav",
+      "reference": "긴급 정지.",
+      "http": 200,
+      "seconds": 2.9071630999678746,
+      "result": {
+        "status": "ready",
+        "text": "긴급 정지"
+      }
+    },
+    {
+      "index": 77,
+      "model": "small",
+      "case": "ko-13.wav",
+      "reference": "정지하지 마.",
+      "http": 200,
+      "seconds": 2.771389800007455,
+      "result": {
+        "status": "ready",
+        "text": "정지하지 마"
+      }
+    },
+    {
+      "index": 78,
+      "model": "small",
+      "case": "ko-14.wav",
+      "reference": "멈춰라는 명령을 설명해 줘.",
+      "http": 200,
+      "seconds": 2.974320199980866,
+      "result": {
+        "status": "ready",
+        "text": "멈추라는 명령을 설명해줘"
+      }
+    },
+    {
+      "index": 79,
+      "model": "small",
+      "case": "ko-01.wav",
+      "reference": "앞으로 10센티미터 이동해.",
+      "http": 200,
+      "seconds": 2.9300384999951348,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 이동해"
+      }
+    },
+    {
+      "index": 80,
+      "model": "small",
+      "case": "ko-02.wav",
+      "reference": "뒤로 15센티미터 이동해.",
+      "http": 200,
+      "seconds": 2.914171800017357,
+      "result": {
+        "status": "ready",
+        "text": "뒤로 15cm 이동해"
+      }
+    },
+    {
+      "index": 81,
+      "model": "small",
+      "case": "ko-03.wav",
+      "reference": "왼쪽으로 20센티미터 가.",
+      "http": 200,
+      "seconds": 2.9178621000028215,
+      "result": {
+        "status": "ready",
+        "text": "왼쪽으로 20cm다."
+      }
+    },
+    {
+      "index": 82,
+      "model": "small",
+      "case": "ko-04.wav",
+      "reference": "오른쪽으로 5센티미터 가.",
+      "http": 200,
+      "seconds": 2.9591667000204325,
+      "result": {
+        "status": "ready",
+        "text": "오른쪽으로 5cm다"
+      }
+    },
+    {
+      "index": 83,
+      "model": "small",
+      "case": "ko-05.wav",
+      "reference": "앞으로 10센티미터 가고 뒤로 5센티미터 가.",
+      "http": 200,
+      "seconds": 2.9251425999682397,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 가고 뒤로 5cm 가"
+      }
+    },
+    {
+      "index": 84,
+      "model": "small",
+      "case": "ko-06.wav",
+      "reference": "첫 번째 동작을 15센티미터로 수정해.",
+      "http": 200,
+      "seconds": 2.9910859999945387,
+      "result": {
+        "status": "ready",
+        "text": "첫 번째 동작을 15cm로 수정해."
+      }
+    },
+    {
+      "index": 85,
+      "model": "small",
+      "case": "ko-07.wav",
+      "reference": "레이더 상태 알려줘.",
+      "http": 200,
+      "seconds": 2.8558256999822333,
+      "result": {
+        "status": "ready",
+        "text": "레이더 상태 알려줘"
+      }
+    },
+    {
+      "index": 86,
+      "model": "small",
+      "case": "ko-08.wav",
+      "reference": "지금 왜 멈춰 있어?",
+      "http": 200,
+      "seconds": 2.8770241999882273,
+      "result": {
+        "status": "ready",
+        "text": "지금 왜 멈춰있어?"
+      }
+    },
+    {
+      "index": 87,
+      "model": "small",
+      "case": "ko-09.wav",
+      "reference": "카메라 화면 보여줘.",
+      "http": 200,
+      "seconds": 2.8704312999616377,
+      "result": {
+        "status": "ready",
+        "text": "카메라 화면 보여줘."
+      }
+    },
+    {
+      "index": 88,
+      "model": "small",
+      "case": "ko-10.wav",
+      "reference": "수동 제어 모드로 바꿔줘.",
+      "http": 200,
+      "seconds": 3.00261759996647,
+      "result": {
+        "status": "ready",
+        "text": "수동 제어 모드로 바꿔죠."
+      }
+    },
+    {
+      "index": 89,
+      "model": "small",
+      "case": "ko-11.wav",
+      "reference": "멈춰.",
+      "http": 200,
+      "seconds": 2.855727299989667,
+      "result": {
+        "status": "ready",
+        "text": "멈춰"
+      }
+    },
+    {
+      "index": 90,
+      "model": "small",
+      "case": "ko-12.wav",
+      "reference": "긴급 정지.",
+      "http": 200,
+      "seconds": 2.885816199996043,
+      "result": {
+        "status": "ready",
+        "text": "긴급 정지"
+      }
+    },
+    {
+      "index": 91,
+      "model": "small",
+      "case": "ko-13.wav",
+      "reference": "정지하지 마.",
+      "http": 200,
+      "seconds": 2.771705400024075,
+      "result": {
+        "status": "ready",
+        "text": "정지하지 마"
+      }
+    },
+    {
+      "index": 92,
+      "model": "small",
+      "case": "ko-14.wav",
+      "reference": "멈춰라는 명령을 설명해 줘.",
+      "http": 200,
+      "seconds": 2.995182999991812,
+      "result": {
+        "status": "ready",
+        "text": "멈추라는 명령을 설명해줘"
+      }
+    },
+    {
+      "index": 93,
+      "model": "small",
+      "case": "ko-01.wav",
+      "reference": "앞으로 10센티미터 이동해.",
+      "http": 200,
+      "seconds": 2.9157380999531597,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 이동해"
+      }
+    },
+    {
+      "index": 94,
+      "model": "small",
+      "case": "ko-02.wav",
+      "reference": "뒤로 15센티미터 이동해.",
+      "http": 200,
+      "seconds": 2.8662917999899946,
+      "result": {
+        "status": "ready",
+        "text": "뒤로 15cm 이동해"
+      }
+    },
+    {
+      "index": 95,
+      "model": "small",
+      "case": "ko-03.wav",
+      "reference": "왼쪽으로 20센티미터 가.",
+      "http": 200,
+      "seconds": 2.8061574999592267,
+      "result": {
+        "status": "ready",
+        "text": "왼쪽으로 20cm다."
+      }
+    },
+    {
+      "index": 96,
+      "model": "small",
+      "case": "ko-04.wav",
+      "reference": "오른쪽으로 5센티미터 가.",
+      "http": 200,
+      "seconds": 2.815050999983214,
+      "result": {
+        "status": "ready",
+        "text": "오른쪽으로 5cm다"
+      }
+    },
+    {
+      "index": 97,
+      "model": "small",
+      "case": "ko-05.wav",
+      "reference": "앞으로 10센티미터 가고 뒤로 5센티미터 가.",
+      "http": 200,
+      "seconds": 2.9044209999847226,
+      "result": {
+        "status": "ready",
+        "text": "앞으로 10cm 가고 뒤로 5cm 가"
+      }
+    },
+    {
+      "index": 98,
+      "model": "small",
+      "case": "ko-06.wav",
+      "reference": "첫 번째 동작을 15센티미터로 수정해.",
+      "http": 200,
+      "seconds": 2.979708800034132,
+      "result": {
+        "status": "ready",
+        "text": "첫 번째 동작을 15cm로 수정해."
+      }
+    },
+    {
+      "index": 99,
+      "model": "small",
+      "case": "ko-07.wav",
+      "reference": "레이더 상태 알려줘.",
+      "http": 200,
+      "seconds": 2.834681099979207,
+      "result": {
+        "status": "ready",
+        "text": "레이더 상태 알려줘"
+      }
+    },
+    {
+      "index": 100,
+      "model": "small",
+      "case": "ko-08.wav",
+      "reference": "지금 왜 멈춰 있어?",
+      "http": 200,
+      "seconds": 2.8878802999970503,
+      "result": {
+        "status": "ready",
+        "text": "지금 왜 멈춰있어?"
+      }
+    }
+  ],
+  "loads": [
+    {
+      "attempt": 1,
+      "seconds": 0.25696830003289506,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512145.841159,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.547999986447394
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512145.854458,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 30.371000000741333
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512145.85453,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 178.40599996270612
+        }
+      ]
+    },
+    {
+      "attempt": 2,
+      "seconds": 0.32525479997275397,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512146.889453,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.890999989584088
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512146.903625,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 181.8800000473857
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512146.90371,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 187.86900001578033
+        }
+      ]
+    },
+    {
+      "attempt": 3,
+      "seconds": 0.24314989999402314,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512147.410026,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.194999976083636
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512147.424566,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 107.60799999115989
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512147.424629,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 113.41200000606477
+        }
+      ]
+    },
+    {
+      "attempt": 4,
+      "seconds": 1.1276686000055633,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512147.818077,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.15900005120784
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512147.831835,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 107.8039999702014
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512147.831909,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 606.1580000096001
+        }
+      ]
+    },
+    {
+      "attempt": 5,
+      "seconds": 0.23281089996453375,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512149.129263,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.491000028792769
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512149.140373,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 101.87600000062957
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512149.140558,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 122.20599997090176
+        }
+      ]
+    },
+    {
+      "attempt": 6,
+      "seconds": 0.23244419996626675,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512149.997564,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.759999970905483
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512150.009163,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 25.520000024698675
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512150.009246,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 150.08500003023073
+        }
+      ]
+    },
+    {
+      "attempt": 7,
+      "seconds": 0.20448219997342676,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512150.371842,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 6.472999986726791
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512150.388056,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 112.33299999730662
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512150.388217,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 119.72700001206249
+        }
+      ]
+    },
+    {
+      "attempt": 8,
+      "seconds": 0.856613699987065,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512150.746684,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.339999984949827
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512150.758697,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 92.41300000576302
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512150.758887,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 97.77700004633516
+        }
+      ]
+    },
+    {
+      "attempt": 9,
+      "seconds": 0.29332009999779984,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512151.773165,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.103999981656671
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512151.786646,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 20.600999996531755
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512151.786896,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 120.85600005229935
+        }
+      ]
+    },
+    {
+      "attempt": 10,
+      "seconds": 0.26773059996776283,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512152.246986,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 10.152000002563
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512152.264206,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 28.35499995853752
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512152.264289,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 121.13400001544505
+        }
+      ]
+    },
+    {
+      "attempt": 11,
+      "seconds": 0.3812006000080146,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512153.021636,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 163.28400000929832
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512153.192023,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 20.641000010073185
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512153.192158,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 139.70199995674193
+        }
+      ]
+    },
+    {
+      "attempt": 12,
+      "seconds": 0.20984699996188283,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512153.556317,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 6.156999967060983
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512153.570665,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 124.70799998845905
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512153.570964,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 129.9579999758862
+        }
+      ]
+    },
+    {
+      "attempt": 13,
+      "seconds": 0.3664291999884881,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512153.926827,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 18.803999992087483
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512153.958202,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 113.22800000198185
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512153.958311,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 119.18399995192885
+        }
+      ]
+    },
+    {
+      "attempt": 14,
+      "seconds": 0.2747698999592103,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512154.796736,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.9100000178441405
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512154.809751,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 126.75399996805936
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512154.809831,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 132.49200000427663
+        }
+      ]
+    },
+    {
+      "attempt": 15,
+      "seconds": 0.265159800008405,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512155.240137,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.196000041905791
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512155.260444,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 153.2839999999851
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512155.260678,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 160.4689999949187
+        }
+      ]
+    },
+    {
+      "attempt": 16,
+      "seconds": 0.6196991999750026,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512155.667293,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.538000026717782
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512155.683619,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 135.20600000629202
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512155.683701,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 140.31200000317767
+        }
+      ]
+    },
+    {
+      "attempt": 17,
+      "seconds": 0.2258542999625206,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512156.435716,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.743000026792288
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512156.449804,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 133.2970000221394
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512156.449911,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 139.234000002034
+        }
+      ]
+    },
+    {
+      "attempt": 18,
+      "seconds": 0.2702729000011459,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512156.813417,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.554999992251396
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512156.826766,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 77.97300000675023
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512156.826902,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 102.67699998803437
+        }
+      ]
+    },
+    {
+      "attempt": 19,
+      "seconds": 0.6416277000098489,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512157.252503,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.418999946210533
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512157.264047,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 29.553000000305474
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512157.26414,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 519.4839999894612
+        }
+      ]
+    },
+    {
+      "attempt": 20,
+      "seconds": 0.22990859998390079,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512158.048355,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 10.108000016771257
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512158.065433,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 26.727000018581748
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512158.065552,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 136.23499998357147
+        }
+      ]
+    },
+    {
+      "attempt": 21,
+      "seconds": 0.22412880003685132,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512158.433066,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.238000023178756
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512158.444693,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 135.91599999926984
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512158.444778,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 142.1390000032261
+        }
+      ]
+    },
+    {
+      "attempt": 22,
+      "seconds": 0.6618142999941483,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512158.796437,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.303000041749328
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512158.810806,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 537.1469999663532
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512158.810969,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 563.003999995999
+        }
+      ]
+    },
+    {
+      "attempt": 23,
+      "seconds": 0.21089909999864176,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512159.607018,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.336000001989305
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512159.623651,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 120.07500004256144
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512159.62386,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 126.08700001146644
+        }
+      ]
+    },
+    {
+      "attempt": 24,
+      "seconds": 0.24181669997051358,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512159.973063,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.167000006418675
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512159.985383,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 117.31300002429634
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512159.985508,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 122.4429999710992
+        }
+      ]
+    },
+    {
+      "attempt": 25,
+      "seconds": 0.29170100000919774,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512160.76273,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 113.32499998388812
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512160.88242,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 107.79000003822148
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512160.882481,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 113.35200001485646
+        }
+      ]
+    },
+    {
+      "attempt": 26,
+      "seconds": 0.22047529998235404,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512161.203095,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.562999984249473
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512161.217903,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 120.51599996630102
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512161.218117,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 126.1279999744147
+        }
+      ]
+    },
+    {
+      "attempt": 27,
+      "seconds": 0.22061999997822568,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512161.562535,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.144000053405762
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512161.576391,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 123.97000001510605
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512161.576565,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 129.52100002439693
+        }
+      ]
+    },
+    {
+      "attempt": 28,
+      "seconds": 0.31715060002170503,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512162.285714,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 92.69800002221018
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512162.385629,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 134.06199996825308
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512162.385771,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 141.50000002700835
+        }
+      ]
+    },
+    {
+      "attempt": 29,
+      "seconds": 0.22199709998676553,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512162.757302,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 6.376000004820526
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512162.771234,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 133.4970000316389
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512162.771328,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 138.94899998558685
+        }
+      ]
+    },
+    {
+      "attempt": 30,
+      "seconds": 0.22523059998638928,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512163.113579,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.254000017885119
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512163.131582,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 23.262000002432615
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512163.131786,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 134.19900002190843
+        }
+      ]
+    },
+    {
+      "attempt": 31,
+      "seconds": 0.27037530002417043,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512163.794254,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 84.28999996976927
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512163.884404,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 121.27699999837205
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512163.884473,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 126.31199997849762
+        }
+      ]
+    },
+    {
+      "attempt": 32,
+      "seconds": 0.23528909997548908,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512164.209071,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.020999989937991
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512164.221984,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 140.09399997303262
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512164.222085,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 147.51999999862164
+        }
+      ]
+    },
+    {
+      "attempt": 33,
+      "seconds": 0.27076470002066344,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512164.599431,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.253000010270625
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512164.615718,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 133.41100001707673
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512164.615867,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 138.4470000048168
+        }
+      ]
+    },
+    {
+      "attempt": 34,
+      "seconds": 0.1898837999906391,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512165.427664,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 6.456999981310219
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512165.440726,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 109.16200000792742
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512165.440835,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 115.23999995552003
+        }
+      ]
+    },
+    {
+      "attempt": 35,
+      "seconds": 0.22543779999250546,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512165.763761,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.059999995864928
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512165.777668,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 131.18599995505065
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512165.77779,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 137.58499996038154
+        }
+      ]
+    },
+    {
+      "attempt": 36,
+      "seconds": 0.23180169996339828,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512166.148388,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.927000020164996
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512166.164654,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 132.43699999293312
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512166.164787,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 137.7760000177659
+        }
+      ]
+    },
+    {
+      "attempt": 37,
+      "seconds": 0.2055873000063002,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512166.907984,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.231000028084964
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512166.919559,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 126.10699998913333
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512166.919656,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 131.95100001757964
+        }
+      ]
+    },
+    {
+      "attempt": 38,
+      "seconds": 0.20305339997867122,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512167.269244,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.217999987304211
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512167.282278,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 86.66499995160848
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512167.282474,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 92.84900000784546
+        }
+      ]
+    },
+    {
+      "attempt": 39,
+      "seconds": 0.24350040004355833,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512167.642956,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 3.818000026512891
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512167.65351,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 81.0670000500977
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512167.653584,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 93.59800000675023
+        }
+      ]
+    },
+    {
+      "attempt": 40,
+      "seconds": 0.2572374999872409,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512168.414464,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 55.98100001225248
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512168.476695,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 122.83000000752509
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512168.476814,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 129.27299999864772
+        }
+      ]
+    },
+    {
+      "attempt": 41,
+      "seconds": 0.1926448000012897,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512168.813131,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.8460000436753035
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512168.826884,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 119.07499999506399
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512168.826982,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 123.88400000054389
+        }
+      ]
+    },
+    {
+      "attempt": 42,
+      "seconds": 0.21596279996447265,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512169.170637,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 3.671000013127923
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512169.183531,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 20.19599999766797
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512169.183617,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 131.70600001467392
+        }
+      ]
+    },
+    {
+      "attempt": 43,
+      "seconds": 0.41934560000663623,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512169.703154,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 241.4130000397563
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512169.949894,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 114.63199998252094
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512169.949941,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 119.99399994965643
+        }
+      ]
+    },
+    {
+      "attempt": 44,
+      "seconds": 0.22785040002781898,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512170.283362,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.862000001594424
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512170.297066,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 137.59400002891198
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512170.29721,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 143.08400003938004
+        }
+      ]
+    },
+    {
+      "attempt": 45,
+      "seconds": 0.20925590000115335,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512170.661971,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 7.138999993912876
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512170.676497,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 122.10400000913069
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512170.676605,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 127.68500001402572
+        }
+      ]
+    },
+    {
+      "attempt": 46,
+      "seconds": 0.3196289000334218,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512171.346671,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 109.82499999227002
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512171.463443,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 127.91300000390038
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512171.463507,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 134.37200000043958
+        }
+      ]
+    },
+    {
+      "attempt": 47,
+      "seconds": 0.24917660001665354,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512171.813958,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 6.296000035945326
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512171.83041,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 140.10000001871958
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512171.830571,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 145.0920000206679
+        }
+      ]
+    },
+    {
+      "attempt": 48,
+      "seconds": 0.22838570002932101,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512172.222041,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.273000046145171
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512172.238125,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 130.9130000299774
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512172.238381,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 137.3850000090897
+        }
+      ]
+    },
+    {
+      "attempt": 49,
+      "seconds": 0.23848010000074282,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512172.938026,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 31.798999989405274
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512172.975806,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 123.06999997235835
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512172.975915,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 129.6710000024177
+        }
+      ]
+    },
+    {
+      "attempt": 50,
+      "seconds": 0.20260550000239164,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512173.324894,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.9569999682717025
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512173.336569,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 125.46800001291558
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512173.336674,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 129.85099997604266
+        }
+      ]
+    },
+    {
+      "attempt": 51,
+      "seconds": 0.22508179995929822,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512173.688797,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 6.511000043246895
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512173.702804,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 135.38900000276044
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512173.702919,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 141.92600001115352
+        }
+      ]
+    },
+    {
+      "attempt": 52,
+      "seconds": 0.3258489000145346,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512174.381122,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 123.0269999941811
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512174.510348,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 131.59500004258007
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512174.510402,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 136.9890000205487
+        }
+      ]
+    },
+    {
+      "attempt": 53,
+      "seconds": 0.22984469996299595,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512174.875552,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 12.688999995589256
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512174.895248,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 132.18900002539158
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512174.895323,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 139.0190000529401
+        }
+      ]
+    },
+    {
+      "attempt": 54,
+      "seconds": 0.22843489999650046,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512175.261029,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.4499999969266355
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512175.274472,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 136.98899996234104
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512175.274551,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 142.76700001209974
+        }
+      ]
+    },
+    {
+      "attempt": 55,
+      "seconds": 0.3305662000202574,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512175.940656,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 118.63500002073124
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512176.065876,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 131.976000033319
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512176.065954,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 141.079000022728
+        }
+      ]
+    },
+    {
+      "attempt": 56,
+      "seconds": 0.2199780999799259,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512176.4228,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 7.000999990850687
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512176.437091,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 127.7229999541305
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512176.43728,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 133.39099998120219
+        }
+      ]
+    },
+    {
+      "attempt": 57,
+      "seconds": 0.2141140999738127,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512176.785598,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.540999991353601
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512176.799408,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 125.16299996059388
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512176.799511,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 130.77099999645725
+        }
+      ]
+    },
+    {
+      "attempt": 58,
+      "seconds": 0.25740100000984967,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512177.503033,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 61.8360000080429
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512177.571805,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 122.8339999797754
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512177.572079,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 127.87399999797344
+        }
+      ]
+    },
+    {
+      "attempt": 59,
+      "seconds": 0.24155659996904433,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512177.910123,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 3.8690000073984265
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512177.923547,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 89.864999987185
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512177.923646,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 95.44000000460073
+        }
+      ]
+    },
+    {
+      "attempt": 60,
+      "seconds": 0.19667410000693053,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512178.299398,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.864000016823411
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512178.312485,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 122.90600000414997
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512178.312629,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 128.46700003137812
+        }
+      ]
+    },
+    {
+      "attempt": 61,
+      "seconds": 0.3282739000278525,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512178.998463,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 119.96500001987442
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512179.126049,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 125.46099995961413
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512179.126146,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 131.1190000269562
+        }
+      ]
+    },
+    {
+      "attempt": 62,
+      "seconds": 0.2179440999752842,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512179.487453,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.9960000324063
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512179.500893,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 116.74600001424551
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512179.501127,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 123.37099999422207
+        }
+      ]
+    },
+    {
+      "attempt": 63,
+      "seconds": 0.2195705000194721,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512179.840064,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 7.119000016245991
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512179.855047,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 120.41700002737343
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512179.855205,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 126.05499994242564
+        }
+      ]
+    },
+    {
+      "attempt": 64,
+      "seconds": 0.3910374999977648,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512180.459558,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 193.43100005062297
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512180.659973,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 106.96699999971315
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512180.660113,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 121.62099999841303
+        }
+      ]
+    },
+    {
+      "attempt": 65,
+      "seconds": 0.21791619999567047,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512181.005841,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 9.091000014450401
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512181.024699,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 123.35299997357652
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512181.024835,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 128.30400001257658
+        }
+      ]
+    },
+    {
+      "attempt": 66,
+      "seconds": 0.2274123999522999,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512181.362194,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 15.448999998625368
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512181.385619,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 29.17300001718104
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512181.385805,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 138.11199995689094
+        }
+      ]
+    },
+    {
+      "attempt": 67,
+      "seconds": 0.2608026000089012,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512182.089969,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 57.39400000311434
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512182.155106,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 122.17399996006861
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512182.155252,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 127.69299995852634
+        }
+      ]
+    },
+    {
+      "attempt": 68,
+      "seconds": 0.21081719995709136,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512182.485851,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 6.31899997824803
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512182.500783,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 124.66499995207414
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512182.500894,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 129.6299999812618
+        }
+      ]
+    },
+    {
+      "attempt": 69,
+      "seconds": 0.23684039997169748,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512182.877629,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.736000031698495
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512182.893356,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 117.11299995658919
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512182.893457,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 128.41999996453524
+        }
+      ]
+    },
+    {
+      "attempt": 70,
+      "seconds": 0.2893644000287168,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512183.831419,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.8340000212192535
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512183.843978,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 175.2379999961704
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512183.844094,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 183.2130000111647
+        }
+      ]
+    },
+    {
+      "attempt": 71,
+      "seconds": 0.2773388000205159,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512184.282735,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.683999974280596
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512184.298391,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 31.676999991759658
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512184.298463,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 150.23299999302253
+        }
+      ]
+    },
+    {
+      "attempt": 72,
+      "seconds": 0.6847983000334352,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512184.733234,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.325999994762242
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512184.744983,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 85.5660000233911
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512184.745065,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 96.06299997540191
+        }
+      ]
+    },
+    {
+      "attempt": 73,
+      "seconds": 0.23967109998920932,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512185.575018,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.58700000308454
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512185.587825,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 141.0840000025928
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512185.588104,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 146.50400000391528
+        }
+      ]
+    },
+    {
+      "attempt": 74,
+      "seconds": 0.24709349998738617,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512185.972581,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.064999975729734
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512185.98785,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 138.26900004642084
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512185.987949,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 145.4910000320524
+        }
+      ]
+    },
+    {
+      "attempt": 75,
+      "seconds": 0.34374969999771565,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512186.781927,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 131.28300005337223
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512186.919494,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 125.63300004694611
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512186.919635,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 130.84200001321733
+        }
+      ]
+    },
+    {
+      "attempt": 76,
+      "seconds": 0.20836039999267086,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512187.272907,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.064000026322901
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512187.28498,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 98.33300003083423
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512187.285122,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 122.7360000484623
+        }
+      ]
+    },
+    {
+      "attempt": 77,
+      "seconds": 0.21566390001680702,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512187.629664,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.584999987855554
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512187.640555,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 123.63400001777336
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512187.640698,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 123.29499999759719
+        }
+      ]
+    },
+    {
+      "attempt": 78,
+      "seconds": 0.501791599963326,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512188.421612,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 178.31400001887232
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512188.60674,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 102.32999996514991
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512188.606966,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 106.72799998428673
+        }
+      ]
+    },
+    {
+      "attempt": 79,
+      "seconds": 0.26122480002231896,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512189.097747,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 15.041000035125762
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512189.1213,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 116.45199998747557
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512189.121463,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 122.56499996874481
+        }
+      ]
+    },
+    {
+      "attempt": 80,
+      "seconds": 0.7699038999853656,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512189.54323,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.200999963562936
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512189.55787,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 89.70599999884143
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512189.558463,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 94.61500000907108
+        }
+      ]
+    },
+    {
+      "attempt": 81,
+      "seconds": 0.20887900004163384,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512190.468785,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 3.786000015679747
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512190.47914,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 120.7869999925606
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512190.479218,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 131.23299996368587
+        }
+      ]
+    },
+    {
+      "attempt": 82,
+      "seconds": 0.2162256999872625,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512190.81996,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 6.617999984882772
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512190.836198,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 127.86900001810864
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512190.836488,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 132.73200002731755
+        }
+      ]
+    },
+    {
+      "attempt": 83,
+      "seconds": 0.7125831000157632,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512191.188382,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.350999952293932
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512191.203422,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 105.87700002361089
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512191.203703,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 110.62700004549697
+        }
+      ]
+    },
+    {
+      "attempt": 84,
+      "seconds": 0.22777910000877455,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512192.06896,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.415999970864505
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512192.082423,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 134.1139999567531
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512192.082534,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 140.4140000231564
+        }
+      ]
+    },
+    {
+      "attempt": 85,
+      "seconds": 0.2258041999884881,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512192.437515,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.4510000152513385
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512192.452159,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 125.66800002241507
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512192.452244,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 130.95900003099814
+        }
+      ]
+    },
+    {
+      "attempt": 86,
+      "seconds": 0.6983823999762535,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512192.798095,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.126000032760203
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512192.810763,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 92.90700004203245
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512192.810905,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 97.56899997591972
+        }
+      ]
+    },
+    {
+      "attempt": 87,
+      "seconds": 0.24700079998001456,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512193.668341,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 6.530000013299286
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512193.684115,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 139.28800000576302
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512193.684255,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 145.89100005105138
+        }
+      ]
+    },
+    {
+      "attempt": 88,
+      "seconds": 0.22907159995520487,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512194.078218,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.8880000142380595
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512194.093242,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 120.01100002089515
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512194.093398,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 130.09099999908358
+        }
+      ]
+    },
+    {
+      "attempt": 89,
+      "seconds": 0.24469169997610152,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512194.908488,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 31.53000003658235
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512194.946575,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 128.73900000704452
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512194.946836,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 134.96299996040761
+        }
+      ]
+    },
+    {
+      "attempt": 90,
+      "seconds": 0.22068410000065342,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512195.294585,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.862999998498708
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512195.309106,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 129.59799997042865
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512195.309227,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 134.79400001233444
+        }
+      ]
+    },
+    {
+      "attempt": 91,
+      "seconds": 0.23013999999966472,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512195.645382,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.010999972000718
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512195.658952,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 130.0809999811463
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512195.659099,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 136.1330000218004
+        }
+      ]
+    },
+    {
+      "attempt": 92,
+      "seconds": 0.28551759995752946,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512196.351161,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 87.08299999125302
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512196.445551,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 117.97299998579547
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512196.445684,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 123.85600002016872
+        }
+      ]
+    },
+    {
+      "attempt": 93,
+      "seconds": 0.23778570001013577,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512196.784525,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 5.7749999687075615
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512196.798548,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 132.69200001377612
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512196.798651,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 144.3219999782741
+        }
+      ]
+    },
+    {
+      "attempt": 94,
+      "seconds": 0.22907430003397167,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512197.167808,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 12.240000010933727
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512197.187348,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 26.465000002644956
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512197.18741,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 138.08399997651577
+        }
+      ]
+    },
+    {
+      "attempt": 95,
+      "seconds": 0.3308833999908529,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512197.814704,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 129.5739999623038
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512197.950566,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 127.45999998878688
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512197.95068,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 133.86499998159707
+        }
+      ]
+    },
+    {
+      "attempt": 96,
+      "seconds": 0.20631640002829954,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512198.302227,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.293999983929098
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512198.314195,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 26.270000031217933
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512198.3143,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 132.48199998633936
+        }
+      ]
+    },
+    {
+      "attempt": 97,
+      "seconds": 0.20142980001401156,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512198.651257,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 6.502999982330948
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512198.665192,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 30.17899999395013
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512198.66529,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 118.9750000485219
+        }
+      ]
+    },
+    {
+      "attempt": 98,
+      "seconds": 0.21051730000181124,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512199.494016,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.723999998532236
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512199.505565,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 127.4449999909848
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512199.505645,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 133.46899999305606
+        }
+      ]
+    },
+    {
+      "attempt": 99,
+      "seconds": 0.21849469997687265,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512199.854381,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 4.835000028833747
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512199.866352,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 31.62500000325963
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512199.866441,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 141.31400000769645
+        }
+      ]
+    },
+    {
+      "attempt": 100,
+      "seconds": 0.2319658999913372,
+      "initialized": true,
+      "navigation_error": null,
+      "javascript_errors": [],
+      "network": [
+        {
+          "url": "http://127.0.0.1:65073/",
+          "start": 512200.212467,
+          "type": "Document",
+          "initiator": {
+            "type": "other"
+          },
+          "status": 200,
+          "headers_ms": 3.963999974075705
+        },
+        {
+          "url": "http://127.0.0.1:65073/voice.js",
+          "start": 512200.225861,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 8,
+            "columnNumber": 32
+          },
+          "status": 200,
+          "headers_ms": 135.60699997469783
+        },
+        {
+          "url": "http://127.0.0.1:65073/app.js",
+          "start": 512200.225971,
+          "type": "Script",
+          "initiator": {
+            "type": "parser",
+            "url": "http://127.0.0.1:65073/",
+            "lineNumber": 9,
+            "columnNumber": 30
+          },
+          "status": 200,
+          "headers_ms": 142.7870000479743
+        }
+      ]
+    }
+  ],
+  "faults_complete": "FAILED",
+  "errors": [
+    {
+      "stage": "faults",
+      "stack": "Traceback (most recent call last):\n  File \"C:\\Users\\jugon\\Desktop\\LAST_DANCE\\docs\\verification\\voice_phase3\\stress_run.py\", line 145, in main\n    fault_checks(lab,raw[4]);summary['browser_faults']=browser_fault_checks(lab)\n                                                       ~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"C:\\Users\\jugon\\Desktop\\LAST_DANCE\\docs\\verification\\voice_phase3\\stress_run.py\", line 78, in browser_fault_checks\n    assert wait(\"document.getElementById('voice-state').dataset.state==='RECORDING'\")\n           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "stage": "soak_stt",
+      "http": 429,
+      "seconds": 0.0059275999665260315,
+      "result": {
+        "status": "error",
+        "code": "BUSY",
+        "error": "다른 음성을 인식 중입니다. 잠시 후 다시 시도해 주세요."
+      }
+    }
+  ],
+  "elapsed_seconds": 1800.3414278000128,
+  "final_state": {
+    "client_none": true,
+    "executing": false,
+    "control_error": null,
+    "worker": {
+      "status": "ready",
+      "busy": false,
+      "default_model": "small",
+      "models": {
+        "small": {
+          "installed": true,
+          "ready": true,
+          "reason": "로컬 파일 준비 완료 · 첫 사용 시 모델 로딩"
+        },
+        "base": {
+          "installed": true,
+          "ready": true,
+          "reason": "로컬 파일 준비 완료 · 첫 사용 시 모델 로딩"
+        }
+      },
+      "worker": {
+        "pid": 296564,
+        "alive": true,
+        "state": "idle"
+      }
+    },
+    "camera": {
+      "status": "INFERENCING_GESTURE",
+      "error": null,
+      "capture_version": 53060,
+      "inference_version": 23776,
+      "frame_age_ms": 156.41840000171214
+    },
+    "actions": {
+      "operator_heartbeat": 19656,
+      "camera_power": 1,
+      "estop": 62,
+      "agent_message": 60
+    },
+    "audit_blocks": {
+      "external_TCP": 178
+    }
+  }
+}

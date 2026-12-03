@@ -1,0 +1,1 @@
+fastembed 0.9.1 has requirement huggingface-hub<2.0,>=0.20, but you have huggingface-hub 2.5.0.

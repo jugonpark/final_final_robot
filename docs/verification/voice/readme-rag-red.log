@@ -1,0 +1,138 @@
+.FF                                                                [100%]
+================================== FAILURES ===================================
+_ ConversationalRecoveryTests.test_all_overview_scopes_work_in_actual_graph_without_model (question='�츮 ���α׷��� �� ������ �ٷ�?') _
+
+self = <test_conversational_recovery.ConversationalRecoveryTests testMethod=test_all_overview_scopes_work_in_actual_graph_without_model>
+
+    def test_all_overview_scopes_work_in_actual_graph_without_model(self):
+        model=ForbiddenModel();graph=ConversationGraph(model,self.library,model)
+        for q in ('�츮 ���α׷��� �� ������ �ٷ�?','�츮 �ý����� �� �ϴ� �ž�?','� ����� �־�?','D.I.G.�� ��� �۵���?','AI�� ESP32�� ��� �����?','���α׷� ������ ���� ������ ��.'):
+            with self.subTest(question=q),patch('python_controller.llm_cli.load_environment',return_value={'DIG_KNOWLEDGE_CLOUD':'0'}):
+                result=graph.turn(q,[],None)
+>               self.assertEqual(result['rag']['verification_status'],'structured')
+E               AssertionError: 'partial' != 'structured'
+E               - partial
+E               + structured
+
+tests\test_conversational_recovery.py:54: AssertionError
+_ ConversationalRecoveryTests.test_all_overview_scopes_work_in_actual_graph_without_model (question='�츮 �ý����� �� �ϴ� �ž�?') _
+
+self = <test_conversational_recovery.ConversationalRecoveryTests testMethod=test_all_overview_scopes_work_in_actual_graph_without_model>
+
+    def test_all_overview_scopes_work_in_actual_graph_without_model(self):
+        model=ForbiddenModel();graph=ConversationGraph(model,self.library,model)
+        for q in ('�츮 ���α׷��� �� ������ �ٷ�?','�츮 �ý����� �� �ϴ� �ž�?','� ����� �־�?','D.I.G.�� ��� �۵���?','AI�� ESP32�� ��� �����?','���α׷� ������ ���� ������ ��.'):
+            with self.subTest(question=q),patch('python_controller.llm_cli.load_environment',return_value={'DIG_KNOWLEDGE_CLOUD':'0'}):
+                result=graph.turn(q,[],None)
+>               self.assertEqual(result['rag']['verification_status'],'structured')
+E               AssertionError: 'partial' != 'structured'
+E               - partial
+E               + structured
+
+tests\test_conversational_recovery.py:54: AssertionError
+_ ConversationalRecoveryTests.test_all_overview_scopes_work_in_actual_graph_without_model (question='� ����� �־�?') _
+
+self = <test_conversational_recovery.ConversationalRecoveryTests testMethod=test_all_overview_scopes_work_in_actual_graph_without_model>
+
+    def test_all_overview_scopes_work_in_actual_graph_without_model(self):
+        model=ForbiddenModel();graph=ConversationGraph(model,self.library,model)
+        for q in ('�츮 ���α׷��� �� ������ �ٷ�?','�츮 �ý����� �� �ϴ� �ž�?','� ����� �־�?','D.I.G.�� ��� �۵���?','AI�� ESP32�� ��� �����?','���α׷� ������ ���� ������ ��.'):
+            with self.subTest(question=q),patch('python_controller.llm_cli.load_environment',return_value={'DIG_KNOWLEDGE_CLOUD':'0'}):
+                result=graph.turn(q,[],None)
+>               self.assertEqual(result['rag']['verification_status'],'structured')
+E               AssertionError: 'partial' != 'structured'
+E               - partial
+E               + structured
+
+tests\test_conversational_recovery.py:54: AssertionError
+_ ConversationalRecoveryTests.test_all_overview_scopes_work_in_actual_graph_without_model (question='D.I.G.�� ��� �۵���?') _
+
+self = <test_conversational_recovery.ConversationalRecoveryTests testMethod=test_all_overview_scopes_work_in_actual_graph_without_model>
+
+    def test_all_overview_scopes_work_in_actual_graph_without_model(self):
+        model=ForbiddenModel();graph=ConversationGraph(model,self.library,model)
+        for q in ('�츮 ���α׷��� �� ������ �ٷ�?','�츮 �ý����� �� �ϴ� �ž�?','� ����� �־�?','D.I.G.�� ��� �۵���?','AI�� ESP32�� ��� �����?','���α׷� ������ ���� ������ ��.'):
+            with self.subTest(question=q),patch('python_controller.llm_cli.load_environment',return_value={'DIG_KNOWLEDGE_CLOUD':'0'}):
+                result=graph.turn(q,[],None)
+>               self.assertEqual(result['rag']['verification_status'],'structured')
+E               AssertionError: 'partial' != 'structured'
+E               - partial
+E               + structured
+
+tests\test_conversational_recovery.py:54: AssertionError
+_ ConversationalRecoveryTests.test_all_overview_scopes_work_in_actual_graph_without_model (question='AI�� ESP32�� ��� �����?') _
+
+self = <test_conversational_recovery.ConversationalRecoveryTests testMethod=test_all_overview_scopes_work_in_actual_graph_without_model>
+
+    def test_all_overview_scopes_work_in_actual_graph_without_model(self):
+        model=ForbiddenModel();graph=ConversationGraph(model,self.library,model)
+        for q in ('�츮 ���α׷��� �� ������ �ٷ�?','�츮 �ý����� �� �ϴ� �ž�?','� ����� �־�?','D.I.G.�� ��� �۵���?','AI�� ESP32�� ��� �����?','���α׷� ������ ���� ������ ��.'):
+            with self.subTest(question=q),patch('python_controller.llm_cli.load_environment',return_value={'DIG_KNOWLEDGE_CLOUD':'0'}):
+                result=graph.turn(q,[],None)
+>               self.assertEqual(result['rag']['verification_status'],'structured')
+E               AssertionError: 'partial' != 'structured'
+E               - partial
+E               + structured
+
+tests\test_conversational_recovery.py:54: AssertionError
+_ ConversationalRecoveryTests.test_all_overview_scopes_work_in_actual_graph_without_model (question='���α׷� ������ ���� ������ ��.') _
+
+self = <test_conversational_recovery.ConversationalRecoveryTests testMethod=test_all_overview_scopes_work_in_actual_graph_without_model>
+
+    def test_all_overview_scopes_work_in_actual_graph_without_model(self):
+        model=ForbiddenModel();graph=ConversationGraph(model,self.library,model)
+        for q in ('�츮 ���α׷��� �� ������ �ٷ�?','�츮 �ý����� �� �ϴ� �ž�?','� ����� �־�?','D.I.G.�� ��� �۵���?','AI�� ESP32�� ��� �����?','���α׷� ������ ���� ������ ��.'):
+            with self.subTest(question=q),patch('python_controller.llm_cli.load_environment',return_value={'DIG_KNOWLEDGE_CLOUD':'0'}):
+                result=graph.turn(q,[],None)
+>               self.assertEqual(result['rag']['verification_status'],'structured')
+E               AssertionError: 'partial' != 'structured'
+E               - partial
+E               + structured
+
+tests\test_conversational_recovery.py:54: AssertionError
+_ AgentIntegrationTests.test_program_and_qt_questions_use_sources_without_control_calls _
+
+self = <test_unified_agent.AgentIntegrationTests testMethod=test_program_and_qt_questions_use_sources_without_control_calls>
+
+    def test_program_and_qt_questions_use_sources_without_control_calls(self):
+        agent = self.agent()
+        agent.knowledge.register('architecture.md', '# �츮 ���α׷�\n�츮 ���α׷��� 3WD �κ��� ���� Windows �߾Ӱ����Դϴ�.\n# Qt ����\nQt ������ PySide6 ����ũ�� ȭ���̸� �� ������ �ٸ� ����� �������̽��Դϴ�.'.encode())
+        with patch.object(self.engine,'start_natural_motion') as start, patch.object(self.engine,'select_control_mode') as mode:
+            answers=[]
+            for question in ('�츮 ���α׷� ������ ��','Qt ������ ����?'):
+                agent.submit(question)
+                self.drain(agent)
+                response=agent.view()['messages'][-1]
+                self.assertTrue(response.get('citations'))
+                answers.append(response['content'])
+            self.assertIn('D.I.G.',answers[0])
+>           self.assertIn('PySide6',answers[1])
+E           AssertionError: 'PySide6' not found in '���� �ڷ�� ã������, ���� ���������� �ܺ� AI�� ���� ���� �ؼ��� ������� �ʾƿ�. Ȯ�ε� ���� ���� ���������� ���� �� ������, �� ������ �߰� �ؼ��� �����߾��.'
+
+tests\test_unified_agent.py:301: AssertionError
+_ AgentIntegrationTests.test_program_explanation_waits_for_document_worker_and_cites_source _
+
+self = <test_unified_agent.AgentIntegrationTests testMethod=test_program_explanation_waits_for_document_worker_and_cites_source>
+
+    def test_program_explanation_waits_for_document_worker_and_cites_source(self):
+        agent = self.agent()
+        agent.knowledge.register('architecture.md', '# �츮 ���α׷�\n�츮 ���α׷��� 3WD �κ��� Python �߾Ӱ����̸� Qt �� �� ����� �������̽��� �����մϴ�.'.encode())
+        agent.submit('�ƴ� ���� �츮 ���α׷��� �� �������ٷ�?')
+        self.drain(agent)
+        response=agent.view()['messages'][-1]
+>       self.assertEqual(response['answer_mode'],'template')
+E       AssertionError: 'partial' != 'template'
+E       - partial
+E       + template
+
+tests\test_unified_agent.py:659: AssertionError
+=========================== short test summary info ===========================
+SUBFAILED(question='�츮 ���α׷��� �� ������ �ٷ�?') tests/test_conversational_recovery.py::ConversationalRecoveryTests::test_all_overview_scopes_work_in_actual_graph_without_model
+SUBFAILED(question='�츮 �ý����� �� �ϴ� �ž�?') tests/test_conversational_recovery.py::ConversationalRecoveryTests::test_all_overview_scopes_work_in_actual_graph_without_model
+SUBFAILED(question='� ����� �־�?') tests/test_conversational_recovery.py::ConversationalRecoveryTests::test_all_overview_scopes_work_in_actual_graph_without_model
+SUBFAILED(question='D.I.G.�� ��� �۵���?') tests/test_conversational_recovery.py::ConversationalRecoveryTests::test_all_overview_scopes_work_in_actual_graph_without_model
+SUBFAILED(question='AI�� ESP32�� ��� �����?') tests/test_conversational_recovery.py::ConversationalRecoveryTests::test_all_overview_scopes_work_in_actual_graph_without_model
+SUBFAILED(question='���α׷� ������ ���� ������ ��.') tests/test_conversational_recovery.py::ConversationalRecoveryTests::test_all_overview_scopes_work_in_actual_graph_without_model
+FAILED tests/test_unified_agent.py::AgentIntegrationTests::test_program_and_qt_questions_use_sources_without_control_calls
+FAILED tests/test_unified_agent.py::AgentIntegrationTests::test_program_explanation_waits_for_document_worker_and_cites_source
+8 failed, 1 passed, 56 deselected in 23.04s

@@ -1,0 +1,9 @@
+{
+  "compared_to_phase1_final": 14,
+  "changed_product_or_test_files": [
+    "requirements-voice.txt"
+  ],
+  "safety_or_protocol_changes": false,
+  "secrets_content_read_or_written": false,
+  "github_push": false
+}

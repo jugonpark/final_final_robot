@@ -210,7 +210,7 @@ class NaturalControl:
     def _execute(self, host, plan):
         from python_controller.execution.motion_executor import LLMMotionExecutor, MotionError
         from python_controller.execution.run_log import RunLog
-        from python_controller.llm_cli import load_environment, motion_timeout
+        from python_controller.llm.environment import load_environment, motion_timeout
         from python_controller.planning.validator import PlanError, POLICY_VERSION
 
         log = RunLog(self.folder)

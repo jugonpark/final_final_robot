@@ -1,0 +1,1 @@
+{"result": "PASS", "scope": "synthetic WAV/WebM decode, corruption/duration/playlist rejection; no STT model", "versions": {"faster_whisper": "1.2.1", "av": "19.0.2", "ctranslate2": "4.9.1", "onnxruntime": "1.32.0", "tokenizers": "0.23.3", "huggingface_hub": "2.5.0", "numpy": "2.5.3"}}

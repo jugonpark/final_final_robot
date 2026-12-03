@@ -1,0 +1,939 @@
+{
+  "source": ".tmp\\voice-phase3\\pilot\\events.jsonl",
+  "events": 1352,
+  "observed_seconds": 25.405630199995358,
+  "browser": {
+    "attempts": 10,
+    "initialized": 8,
+    "load_seconds": {
+      "n": 10,
+      "p50": 0.21449645000393502,
+      "p95": 3.5012783100391967,
+      "max": 3.7368489000364207
+    },
+    "js_errors": [],
+    "navigation_errors": [],
+    "network_failures": [
+      {
+        "url": "http://127.0.0.1:54615/icons/settings.svg",
+        "start": 511586.109049,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 24,
+          "columnNumber": 87
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/stop.svg",
+        "start": 511586.109094,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 30,
+          "columnNumber": 263
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/shield.svg",
+        "start": 511586.109129,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 38,
+          "columnNumber": 91
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/dig-avatar-thinking.png",
+        "start": 511586.109196,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 66,
+          "columnNumber": 107
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/lock.svg",
+        "start": 511586.10928,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 103,
+          "columnNumber": 86
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/robot.svg",
+        "start": 511586.109322,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 110,
+          "columnNumber": 82
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/play.svg",
+        "start": 511586.109356,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 130,
+          "columnNumber": 113
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/refresh.svg",
+        "start": 511586.1094,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 152,
+          "columnNumber": 204
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/camera.svg",
+        "start": 511586.109447,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 162,
+          "columnNumber": 99
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/eye.svg",
+        "start": 511586.109497,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 165,
+          "columnNumber": 99
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/rotate-left.svg",
+        "start": 511586.109551,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 195,
+          "columnNumber": 238
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/arrow-up.svg",
+        "start": 511586.109614,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 195,
+          "columnNumber": 338
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/radar.svg",
+        "start": 511586.109908,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 242,
+          "columnNumber": 243
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/app.js",
+        "start": 511586.510361,
+        "type": "Script",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 9,
+          "columnNumber": 30
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/dig-avatar-smile.png",
+        "start": 511586.51046,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 14,
+          "columnNumber": 84
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/file-text.svg",
+        "start": 511586.51089,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 21,
+          "columnNumber": 89
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/gamepad.svg",
+        "start": 511586.510993,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 22,
+          "columnNumber": 84
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/activity.svg",
+        "start": 511586.511037,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 23,
+          "columnNumber": 90
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/settings.svg",
+        "start": 511586.511068,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 24,
+          "columnNumber": 87
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/stop.svg",
+        "start": 511586.511119,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 30,
+          "columnNumber": 263
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/shield.svg",
+        "start": 511586.511158,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 38,
+          "columnNumber": 91
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/dig-avatar-thinking.png",
+        "start": 511586.511211,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 66,
+          "columnNumber": 107
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/send.svg",
+        "start": 511586.511324,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 84,
+          "columnNumber": 257
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/lock.svg",
+        "start": 511586.511415,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 103,
+          "columnNumber": 86
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/robot.svg",
+        "start": 511586.511457,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 110,
+          "columnNumber": 82
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/play.svg",
+        "start": 511586.511492,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 130,
+          "columnNumber": 113
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/refresh.svg",
+        "start": 511586.511532,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 152,
+          "columnNumber": 204
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/camera.svg",
+        "start": 511586.511583,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 162,
+          "columnNumber": 99
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/eye.svg",
+        "start": 511586.511697,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 165,
+          "columnNumber": 99
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/rotate-left.svg",
+        "start": 511586.51183,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 195,
+          "columnNumber": 238
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/arrow-up.svg",
+        "start": 511586.511874,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 195,
+          "columnNumber": 338
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/rotate-right.svg",
+        "start": 511586.511928,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 195,
+          "columnNumber": 444
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/arrow-left.svg",
+        "start": 511586.511966,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 195,
+          "columnNumber": 543
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/arrow-right.svg",
+        "start": 511586.51201,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 195,
+          "columnNumber": 746
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/arrow-down.svg",
+        "start": 511586.512041,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 195,
+          "columnNumber": 861
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/plug.svg",
+        "start": 511586.512098,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 203,
+          "columnNumber": 95
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/radar.svg",
+        "start": 511586.512165,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 242,
+          "columnNumber": 243
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/app.js",
+        "start": 511590.096027,
+        "type": "Script",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 9,
+          "columnNumber": 30
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/dig-avatar-smile.png",
+        "start": 511590.096119,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 14,
+          "columnNumber": 84
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/gamepad.svg",
+        "start": 511590.096453,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 22,
+          "columnNumber": 84
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/activity.svg",
+        "start": 511590.096488,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 23,
+          "columnNumber": 90
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/settings.svg",
+        "start": 511590.096523,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 24,
+          "columnNumber": 87
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/stop.svg",
+        "start": 511590.096565,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 30,
+          "columnNumber": 263
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      },
+      {
+        "url": "http://127.0.0.1:54615/icons/robot.svg",
+        "start": 511593.622494,
+        "type": "Image",
+        "initiator": {
+          "type": "parser",
+          "url": "http://127.0.0.1:54615/",
+          "lineNumber": 110,
+          "columnNumber": 82
+        },
+        "failure": "net::ERR_CONNECTION_REFUSED",
+        "blocked_reason": null,
+        "canceled": false
+      }
+    ],
+    "app_statuses": {
+      "200": 8,
+      "NO_HTTP_RESPONSE": 2
+    },
+    "app_headers_ms": {
+      "n": 8,
+      "p50": 71.91099997726269,
+      "p95": 138.60975001589392,
+      "max": 152.18800003640354
+    }
+  },
+  "resources": {
+    "samples": 9,
+    "cpu_tree_host_percent": {
+      "n": 9,
+      "p50": 55.47259855493839,
+      "p95": 68.53908854603142,
+      "max": 70.26948294632679
+    },
+    "rss_tree_MiB": {
+      "n": 9,
+      "p50": 1366.265625,
+      "p95": 1453.97578125,
+      "max": 1487.01171875
+    },
+    "capture_fps_from_version": {
+      "n": 8,
+      "p50": 25.510563240552727,
+      "p95": 30.22106469909304,
+      "max": 31.700020837603937
+    },
+    "inference_fps_from_version": {
+      "n": 8,
+      "p50": 9.749798641084169,
+      "p95": 12.284470553440642,
+      "max": 12.829723904071523
+    }
+  },
+  "primary_model_resources": {
+    "base": {
+      "samples": 0,
+      "cpu_tree_host_percent": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "rss_tree_MiB": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "capture_fps_from_version": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "inference_fps_from_version": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "control_tick_period_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "frame_age_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "perception_fresh_rate": null
+    },
+    "small": {
+      "samples": 0,
+      "cpu_tree_host_percent": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "rss_tree_MiB": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "capture_fps_from_version": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "inference_fps_from_version": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "control_tick_period_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "frame_age_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "perception_fresh_rate": null
+    }
+  },
+  "http": {
+    "/app.js": {
+      "statuses": {
+        "200": 10
+      },
+      "handler_ms": {
+        "n": 10,
+        "p50": 3.143100009765476,
+        "p95": 7.204390014521774,
+        "max": 8.66590003715828
+      }
+    },
+    "/voice.js": {
+      "statuses": {
+        "200": 10
+      },
+      "handler_ms": {
+        "n": 10,
+        "p50": 1.6239499964285642,
+        "p95": 4.306959998211823,
+        "max": 4.372299998067319
+      }
+    },
+    "/style.css": {
+      "statuses": {
+        "200": 10
+      },
+      "handler_ms": {
+        "n": 10,
+        "p50": 3.84029999258928,
+        "p95": 171.10955000389336,
+        "max": 302.3669000249356
+      }
+    },
+    "/api/state": {
+      "statuses": {
+        "200": 10
+      },
+      "handler_ms": {
+        "n": 10,
+        "p50": 1.391000027069822,
+        "p95": 5.315874979714858,
+        "max": 7.5372999999672174
+      }
+    },
+    "/api/control": {
+      "statuses": {
+        "200": 258
+      },
+      "handler_ms": {
+        "n": 258,
+        "p50": 0.8346500108018517,
+        "p95": 7.561389994225442,
+        "max": 248.00570000661537
+      }
+    },
+    "/api/camera": {
+      "statuses": {
+        "200": 131
+      },
+      "handler_ms": {
+        "n": 131,
+        "p50": 1.7475999775342643,
+        "p95": 8.111249975627288,
+        "max": 119.5838000276126
+      }
+    },
+    "/api/voice/transcribe": {
+      "statuses": {},
+      "handler_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      }
+    }
+  },
+  "control": {
+    "tick_period_ms": {
+      "n": 192,
+      "p50": 56.27309999545105,
+      "p95": 96.98327498626895,
+      "max": 259.4880999531597
+    },
+    "tick_work_ms": {
+      "n": 193,
+      "p50": 0.23980002151802182,
+      "p95": 0.35410003038123217,
+      "max": 1.359799993224442
+    },
+    "lock_wait_ms": {
+      "n": 974,
+      "p50": 0.002800021320581436,
+      "p95": 0.011899994569830596,
+      "max": 0.9483000030741096
+    },
+    "errors": [],
+    "frame_age_ms": {
+      "n": 193,
+      "p50": 185.63969997921959,
+      "p95": 741.4897000300696,
+      "max": 1014.1986000235192
+    },
+    "perception_fresh_count": 140,
+    "ticks": 193,
+    "new_inference_observed_interval_ms": {
+      "n": 110,
+      "p50": 57.371500006411225,
+      "p95": 384.8131800157713,
+      "max": 704.5723999617621
+    }
+  },
+  "heartbeat": {
+    "probe_interval_ms": {
+      "n": 244,
+      "p50": 97.94955002143979,
+      "p95": 157.39134998002555,
+      "max": 578.710499976296
+    },
+    "all_server_action_interval_ms": {
+      "n": 256,
+      "p50": 97.22429999965243,
+      "p95": 158.01197499968112,
+      "max": 549.5904999552295
+    },
+    "probe_response_ms": {
+      "n": 245,
+      "p50": 2.883800014387816,
+      "p95": 32.637940009590224,
+      "max": 414.51380000216886
+    },
+    "statuses": {
+      "200": 245
+    }
+  },
+  "threads": {
+    "python": {
+      "n": 9,
+      "p50": 12.0,
+      "p95": 15.6,
+      "max": 16
+    },
+    "native_tree": {
+      "n": 9,
+      "p50": 363.0,
+      "p95": 369.2,
+      "max": 370
+    },
+    "active_http": {
+      "n": 9,
+      "p50": 1.0,
+      "p95": 3.0,
+      "max": 3
+    }
+  },
+  "soak_stt": {
+    "n": 0,
+    "statuses": {}
+  },
+  "periodic_estop": {
+    "n": 0,
+    "statuses": {}
+  },
+  "periodic_agent": {
+    "n": 0,
+    "statuses": {}
+  },
+  "server_exceptions": [],
+  "end": [],
+  "closed": [
+    {
+      "event": "closed",
+      "mono": 511596.4550823,
+      "wall": 1796213875.7964997,
+      "actions": {
+        "operator_heartbeat": 257,
+        "camera_power": 1
+      },
+      "audit_blocks": {
+        "external_TCP": 1
+      },
+      "client_none": true,
+      "executing": false
+    }
+  ]
+}

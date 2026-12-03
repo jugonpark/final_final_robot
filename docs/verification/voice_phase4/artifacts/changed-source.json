@@ -1,0 +1,11 @@
+{
+  "changed_since_phase4_start": [
+    "python_controller/dashboard_runtime.py",
+    "python_controller/vision/person_detector.py"
+  ],
+  "planned": [
+    "python_controller/dashboard_runtime.py",
+    "python_controller/vision/person_detector.py"
+  ],
+  "safety_config_changed": false
+}

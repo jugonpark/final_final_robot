@@ -1,0 +1,65 @@
+{"scope": "real microphone and native visibility/speech; physical robot forbidden by test server", "events": [], "minimize": {"hidden": false, "state": "RECORDING", "tracks_ended": false}, "restored": {"hidden": false, "state": "RECORDING"}, "korean_voices": [{"name": "Microsoft Heami - Korean (Korean)", "lang": "ko-KR"}]}
+Traceback (most recent call last):
+  File "C:\Users\jugon\Desktop\LAST_DANCE\docs\verification\voice_phase3\interactive_checks.py", line 52, in <module>
+    page.locator('#phase3-speech-test').click()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\jugon\Desktop\LAST_DANCE\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 11045, in click
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.click(
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\Users\jugon\Desktop\LAST_DANCE\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 124, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\jugon\Desktop\LAST_DANCE\.venv\Lib\site-packages\playwright\_impl\locator.py", line 222, in click
+    return await self._frame.click(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<13 lines>...
+    )
+    ^
+  File "C:\Users\jugon\Desktop\LAST_DANCE\.venv\Lib\site-packages\playwright\_impl\frame.py", line 587, in click
+    return await self._channel.click(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<13 lines>...
+    )
+    ^
+  File "C:\Users\jugon\Desktop\LAST_DANCE\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 387, in finish
+    raise e from None
+  File "C:\Users\jugon\Desktop\LAST_DANCE\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jugon\Desktop\LAST_DANCE\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#phase3-speech-test")
+    - locator resolved to <button id="phase3-speech-test">한국어 재생 테스트</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <aside class="sidebar">…</aside> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <aside class="sidebar">…</aside> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <aside class="sidebar">…</aside> intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+

@@ -1,0 +1,95 @@
+[
+  {
+    "attempt": 1,
+    "action": "state",
+    "stt_busy_before": true,
+    "http": 200,
+    "seconds": 0.0035128999734297395
+  },
+  {
+    "attempt": 1,
+    "action": "estop",
+    "stt_busy_before": true,
+    "http": 200,
+    "seconds": 0.008076399972196668
+  },
+  {
+    "attempt": 1,
+    "action": "agent_message",
+    "stt_busy_before": true,
+    "http": 200,
+    "seconds": 0.011668899969663471
+  },
+  {
+    "attempt": 1,
+    "action": "transcribe",
+    "http": 200,
+    "seconds": 3.1277306000120007,
+    "result": {
+      "status": "ready",
+      "text": "앞으로 10cm 가고 뒤로 5cm 가"
+    }
+  },
+  {
+    "attempt": 2,
+    "action": "state",
+    "stt_busy_before": true,
+    "http": 200,
+    "seconds": 0.002464099961798638
+  },
+  {
+    "attempt": 2,
+    "action": "estop",
+    "stt_busy_before": true,
+    "http": 200,
+    "seconds": 0.0023287999792955816
+  },
+  {
+    "attempt": 2,
+    "action": "agent_message",
+    "stt_busy_before": true,
+    "http": 200,
+    "seconds": 0.003176200028974563
+  },
+  {
+    "attempt": 2,
+    "action": "transcribe",
+    "http": 200,
+    "seconds": 3.0885068000061437,
+    "result": {
+      "status": "ready",
+      "text": "앞으로 10cm 가고 뒤로 5cm 가"
+    }
+  },
+  {
+    "attempt": 3,
+    "action": "state",
+    "stt_busy_before": true,
+    "http": 200,
+    "seconds": 0.02466429997002706
+  },
+  {
+    "attempt": 3,
+    "action": "estop",
+    "stt_busy_before": true,
+    "http": 200,
+    "seconds": 0.0035307000507600605
+  },
+  {
+    "attempt": 3,
+    "action": "agent_message",
+    "stt_busy_before": true,
+    "http": 200,
+    "seconds": 0.0026996000087819993
+  },
+  {
+    "attempt": 3,
+    "action": "transcribe",
+    "http": 200,
+    "seconds": 2.9779681999934837,
+    "result": {
+      "status": "ready",
+      "text": "앞으로 10cm 가고 뒤로 5cm 가"
+    }
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "python_controller/dashboard_runtime.py": "9133fa2490752293bc13c1fcb409290efe891f6c09cffd8070fd96c620e461f4",
+  "python_controller/web_dashboard.py": "cd263add9fbe7bd31e2e5926ae14b24361044040d8625daad640c00f7d41c2a2",
+  "python_controller/web/app.js": "f30c48ac009d557390baf9e85076c3ac370154146772aeb2ca32b8f97e3c49bb",
+  "python_controller/vision/person_detector.py": "42ce97bd5f8f0715a96cfeea3cc849df6a43077d2b71c8fde4ecd4c26bc35496",
+  "python_controller/vision/camera.py": "9abe50dfbe47468b7db286ff34aa54f2f3709142ea66714601c31c388e916116",
+  "python_controller/vision/gesture_recognizer.py": "2eb4c3b6e75c483e53d6a3b9ad113f54c1da7b5c288b8e43bea341cb3f9dd849",
+  "python_controller/voice/voice_service.py": "544bf59431e35d65333c2802daa5313b407207e48295995a4a2cd06288d512cb",
+  "python_controller/voice/transcriber.py": "887b92f043f6b935f5a65bac422acf8a1948204d35595d14b7afc8b29fde0677",
+  "python_controller/control/safety_supervisor.py": "03f8baea70623a292ea241e5e2a86dc993d5394e335e34dedc615f0984779c57",
+  "python_controller/communication/robot_session.py": "fbd66a8c9d9f0944bed001cf272229ad4582626592485564574e5c7ac81dcfeb",
+  "python_controller/communication/timing.py": "df3299391075c35b699a062bb4a89a26511447687a47e089fed2dda0542adc93",
+  "python_controller/config/default.json": "b679b56ad012b9d170fa17293de4de494d7b06c017581078ee0f5518073cb765"
+}

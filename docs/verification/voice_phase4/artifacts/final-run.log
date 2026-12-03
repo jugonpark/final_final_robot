@@ -1,0 +1,145 @@
+I0000 00:00:1796229123.403288  315364 hand_gesture_recognizer_graph.cc:257] Custom gesture classifier is not defined.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1796229123.420967  321452 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796229123.430388  317400 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796229123.431386  320580 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796229123.431549  320580 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796229129.688856  320580 landmark_projection_calculator.cc:81] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+BROWSER 1 True 0.711
+BROWSER 2 True 1.367
+BROWSER 3 True 0.334
+BROWSER 4 True 2.635
+BROWSER 5 True 0.259
+BROWSER 6 True 0.238
+BROWSER 7 True 1.169
+BROWSER 8 True 0.535
+BROWSER 9 True 1.044
+BROWSER 10 True 0.243
+BROWSER 11 True 2.319
+BROWSER 12 True 0.277
+BROWSER 13 True 1.13
+BROWSER 14 True 0.25
+BROWSER 15 True 1.339
+BROWSER 16 True 0.366
+BROWSER 17 True 1.336
+BROWSER 18 True 0.444
+BROWSER 19 True 1.372
+BROWSER 20 True 0.277
+STT 10
+BROWSER 21 True 2.699
+BROWSER 22 True 3.712
+BROWSER 23 True 0.241
+BROWSER 24 True 1.188
+BROWSER 25 True 0.296
+BROWSER 26 True 2.229
+BROWSER 27 True 0.263
+BROWSER 28 True 0.212
+BROWSER 29 True 0.961
+BROWSER 30 True 0.249
+BROWSER 31 True 1.7
+BROWSER 32 True 0.319
+BROWSER 33 True 0.218
+BROWSER 34 True 1.083
+BROWSER 35 True 0.25
+BROWSER 36 True 0.214
+BROWSER 37 True 1.323
+BROWSER 38 True 0.215
+BROWSER 39 True 0.211
+BROWSER 40 True 1.207
+BROWSER 41 True 0.229
+BROWSER 42 True 0.227
+BROWSER 43 True 0.992
+BROWSER 44 True 0.208
+BROWSER 45 True 0.532
+STT 20
+BROWSER 46 True 0.228
+BROWSER 47 True 0.246
+BROWSER 48 True 1.199
+BROWSER 49 True 0.21
+BROWSER 50 True 0.226
+BROWSER 51 True 2.142
+BROWSER 52 True 0.242
+BROWSER 53 True 0.234
+BROWSER 54 True 1.98
+BROWSER 55 True 0.22
+BROWSER 56 True 0.225
+BROWSER 57 True 1.193
+BROWSER 58 True 0.203
+BROWSER 59 True 0.206
+BROWSER 60 True 0.697
+BROWSER 61 True 0.213
+BROWSER 62 True 0.261
+BROWSER 63 True 1.351
+BROWSER 64 True 0.213
+BROWSER 65 True 0.195
+BROWSER 66 True 1.466
+BROWSER 67 True 1.357
+BROWSER 68 True 0.194
+BROWSER 69 True 0.223
+BROWSER 70 True 0.749
+BROWSER 71 True 0.224
+BROWSER 72 True 0.181
+BROWSER 73 True 0.805
+STT 30
+BROWSER 74 True 0.189
+BROWSER 75 True 0.199
+BROWSER 76 True 0.21
+BROWSER 77 True 0.479
+BROWSER 78 True 0.21
+BROWSER 79 True 0.191
+BROWSER 80 True 1.325
+BROWSER 81 True 0.24
+BROWSER 82 True 0.209
+BROWSER 83 True 0.993
+BROWSER 84 True 0.227
+BROWSER 85 True 0.198
+BROWSER 86 True 1.374
+BROWSER 87 True 0.25
+BROWSER 88 True 0.211
+BROWSER 89 True 0.796
+BROWSER 90 True 0.22
+BROWSER 91 True 0.195
+E0000 00:00:1796229244.141818  320384 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T16:48:04.103230138+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+BROWSER 92 True 0.769
+BROWSER 93 True 0.232
+BROWSER 94 True 0.524
+BROWSER 95 True 0.221
+BROWSER 96 True 0.226
+BROWSER 97 True 0.209
+BROWSER 98 True 1.34
+BROWSER 99 True 0.209
+BROWSER 100 True 0.212
+SOAK 124 follow STT 39 ERRORS 0
+STT 40
+STT 50
+SOAK 155 follow STT 51 ERRORS 0
+E0000 00:00:1796229304.160978  320384 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T16:48:04.103230138+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+STT 60
+SOAK 185 follow STT 63 ERRORS 0
+E0000 00:00:1796229317.458948  320384 portable_clearcut_uploader.cc:90] Failed to send to clearcut: FAILED_PRECONDITION: Not valid for uploading until: 2026-12-02T16:48:04.103230138+00:00
+=== Source Location Trace: === 
+wireless/android/play/playlog/cplusplus/portable_clearcut_uploader.cc:180
+STT 70
+SOAK 215 follow STT 71 ERRORS 0
+STT 80
+SOAK 245 follow STT 84 ERRORS 0
+STT 90
+SOAK 275 follow STT 97 ERRORS 0
+STT 100
+SOAK 307 follow STT 100 ERRORS 0
+SOAK 337 follow STT 100 ERRORS 0
+SOAK 367 follow STT 100 ERRORS 0
+SOAK 397 follow STT 100 ERRORS 0
+SOAK 428 follow STT 100 ERRORS 0
+SOAK 458 follow STT 100 ERRORS 0
+SOAK 489 follow STT 100 ERRORS 0
+SOAK 520 follow STT 100 ERRORS 0
+SOAK 550 follow STT 100 ERRORS 0
+SOAK 580 follow STT 100 ERRORS 0
+SOAK 610 follow STT 100 ERRORS 0
+SOAK 642 follow STT 100 ERRORS 0
+SOAK 673 follow STT 100 ERRORS 0

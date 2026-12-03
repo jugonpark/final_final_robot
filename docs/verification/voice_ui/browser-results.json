@@ -1,0 +1,15 @@
+{
+  "mode": "SYNTHETIC ONLY; generated audio and fake STT/control, no physical microphone or robot",
+  "checks": [
+    "real MediaRecorder with generated audio, actual analyser level, track release before STT, heartbeat while pending, explicit submit only",
+    "settings device choice and no-upload microphone test, Korean opt-in speech once per completed message",
+    "AI and settings captures: 1320x920, 940x680, 1600x980; no horizontal overflow, visible estop/safety; AI send scroll-reachable and unobscured at compact height",
+    "actual app estop fetch succeeds during deferred STT, voice cancels; no approval calls"
+  ],
+  "console_errors": [],
+  "commands": {
+    "agent_message": 1,
+    "estop": 1,
+    "operator_heartbeat": 58
+  }
+}

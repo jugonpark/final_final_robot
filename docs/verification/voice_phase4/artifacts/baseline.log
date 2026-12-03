@@ -1,0 +1,31 @@
+..................................................... [ 11%]
+............................................F...................s....................................................................... [ 40%]
+...................................................................................... [ 58%]
+............................................................................................................. [ 81%]
+............................................................. [ 94%]
+..........................                                 [100%]
+================================== FAILURES ===================================
+______ FirmwareTests.test_reference_provenance_and_no_copied_credentials ______
+
+self = <test_firmware.FirmwareTests testMethod=test_reference_provenance_and_no_copied_credentials>
+
+    def test_reference_provenance_and_no_copied_credentials(self):
+        root=Path(__file__).resolve().parents[1]
+        manifest=json.loads((root/'esp32_firmware/source_manifest.json').read_text(encoding='utf-8'))
+        archive=root/manifest['source_archive']
+        if not archive.exists(): self.skipTest('Original private archive intentionally not distributed')
+        self.assertEqual(hashlib.sha256(archive.read_bytes()).hexdigest(),manifest['archive_sha256'])
+        reference=root/'esp32_firmware/esp32_omni_controller'
+>       self.assertFalse((reference/'secrets.h').exists())
+E       AssertionError: True is not false
+
+tests\test_firmware.py:17: AssertionError
+============================== warnings summary ===============================
+python_controller\monitoring.py:32
+  C:\Users\jugon\Desktop\LAST_DANCE\python_controller\monitoring.py:32: PytestCollectionWarning: cannot collect test class 'TestBook' because it has a __init__ constructor (from: tests/test_dashboard_core.py)
+    class TestBook:
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_firmware.py::FirmwareTests::test_reference_provenance_and_no_copied_credentials
+1 failed, 469 passed, 1 skipped, 1 warning, 505 subtests passed in 176.72s (0:02:56)
